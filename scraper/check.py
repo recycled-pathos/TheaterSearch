@@ -179,6 +179,8 @@ def load_targets() -> list[dict]:
                and v.get("homepage_verified") and not v.get("exclude")]
     if JOBBOARDS.exists():
         for b in yaml.safe_load(JOBBOARDS.read_text(encoding="utf-8")) or []:
+            if not b.get("source"):
+                continue                           # same rule as venues: no independent source, no fetch
             targets.append({"id": "board-" + b["id"], "name": b["name"], "city": b.get("city"), "state": b.get("state"),
                             "type": "job board", "jobs_url": b["url"], "homepage": b.get("homepage", b["url"])})
     return targets
@@ -265,10 +267,11 @@ def main():
         vid = t["id"]
         items, err = results[vid]
         st = state.setdefault(vid, {"items": {}, "baseline": None, "errors": 0})
-        if st.get("url") and st["url"] != t["jobs_url"]:
+        if (st.get("url") and st["url"] != t["jobs_url"]) or ("ats" in st and st["ats"] != t.get("ats_url")):
             # job page moved (rediscovery or manual fix): start a fresh baseline instead of flagging everything
             st.update(items={}, baseline=None, errors=0)
         st["url"] = t["jobs_url"]
+        st["ats"] = t.get("ats_url")
         st["last_check"] = now
         if items is not None and not items and st["items"]:
             err = "page returned no items (layout change or temporary problem) - kept previous snapshot"

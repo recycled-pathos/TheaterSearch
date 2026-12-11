@@ -327,7 +327,8 @@ def discover(v: dict) -> dict:
             rec["ats_url"] = detect_ats(jd, jr.url, ctoks) if not is_ats(jr.url, ctoks) else None
             rec["status"] = "jobs_page_found"
         except FetchError as e:
-            rec["status"] = "jobs_page_error"; rec["note"] = str(e)
+            rec["status"] = "jobs_page_error"; rec["note"] = f"{href}: {e}"
+            rec["jobs_url"] = None; rec["jobs_found_via"] = None
     else:
         rec["status"] = "no_jobs_page_found"
     return rec
@@ -364,6 +365,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="only venues whose name contains this text (for testing)")
     ap.add_argument("--workers", type=int, default=24)
+    ap.add_argument("--fresh", action="store_true", help="ignore the previous venues.json (no carry-forward)")
     args = ap.parse_args()
 
     cands = json.loads(CANDIDATES.read_text(encoding="utf-8"))
@@ -401,17 +403,21 @@ def main():
             if n % 50 == 0:
                 print(f"{n}/{len(cands)}", file=sys.stderr, flush=True)
     # a site that is down or relaunched during rediscovery should not lose its known job page
-    if OUT.exists() and not args.only:
+    if OUT.exists() and not args.only and not args.fresh:
         prev = {v["id"]: v for v in json.loads(OUT.read_text(encoding="utf-8"))["venues"]}
         for v in out:
             p = prev.get(v["id"])
             transient = v["status"] in ("homepage_unreachable", "jobs_page_error", "no_jobs_page_found", "error")
-            if (transient and p and p.get("jobs_url") and p.get("homepage_verified")
+            if (transient and p and p.get("status") == "jobs_page_found" and p.get("jobs_url")
+                    and p.get("homepage_verified") and not (p.get("note") or "").startswith("kept from previous")
                     and p.get("jobs_found_via") != "manual override"):
                 v.update(jobs_url=p["jobs_url"], ats_url=p.get("ats_url"), status="jobs_page_found",
                          homepage_verified=True, homepage_final=p.get("homepage_final"),
                          jobs_found_via=p.get("jobs_found_via"),
                          note=f"kept from previous discovery (now: {v['status']})")
+    for v in out:
+        if v["status"] == "homepage_unverified" and re.match(r"(parked|spam|obfuscated|redirects to another)", v.get("note") or ""):
+            v["homepage"] = v["homepage_final"] = None       # do not republish a bad domain
     apply_overrides(out)
     out.sort(key=lambda v: (not v.get("in_top100"), v.get("city") or "~", v["name"].lower()))
     if args.only:
