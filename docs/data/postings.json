@@ -1,4 +1,65 @@
 {
-"updated": "2026-12-11T19:48:16+00:00",
-"postings": []
+"updated": "2026-12-11T19:55:55+00:00",
+"postings": [
+{
+"venue_id": "deutsches-theater-goettingen-goettingen",
+"venue": "Deutsches Theater Göttingen",
+"city": "Göttingen",
+"state": "Niedersachsen",
+"type": "public/established theatre",
+"jobs_url": "https://www.dt-goettingen.de/haus/karriere",
+"key": "t:auszubildende n",
+"title": "Auszubildende*n",
+"url": "https://www.dt-goettingen.de/haus/karriere",
+"first_seen": "2026-12-11",
+"found_at": "2026-12-11T19:55:55+00:00",
+"likely_job": true,
+"still_listed": true
+},
+{
+"venue_id": "deutsches-theater-goettingen-goettingen",
+"venue": "Deutsches Theater Göttingen",
+"city": "Göttingen",
+"state": "Niedersachsen",
+"type": "public/established theatre",
+"jobs_url": "https://www.dt-goettingen.de/haus/karriere",
+"key": "t:zum zur maskenbildner in",
+"title": "zum/zur Maskenbildner*in",
+"url": "https://www.dt-goettingen.de/haus/karriere",
+"first_seen": "2026-12-11",
+"found_at": "2026-12-11T19:55:55+00:00",
+"likely_job": true,
+"still_listed": true
+},
+{
+"venue_id": "deutsches-theater-goettingen-goettingen",
+"venue": "Deutsches Theater Göttingen",
+"city": "Göttingen",
+"state": "Niedersachsen",
+"type": "public/established theatre",
+"jobs_url": "https://www.dt-goettingen.de/haus/karriere",
+"key": "t:inhalt der ausbildung",
+"title": "Inhalt der Ausbildung",
+"url": "https://www.dt-goettingen.de/haus/karriere",
+"first_seen": "2026-12-11",
+"found_at": "2026-12-11T19:55:55+00:00",
+"likely_job": true,
+"still_listed": true
+},
+{
+"venue_id": "deutsches-theater-goettingen-goettingen",
+"venue": "Deutsches Theater Göttingen",
+"city": "Göttingen",
+"state": "Niedersachsen",
+"type": "public/established theatre",
+"jobs_url": "https://www.dt-goettingen.de/haus/karriere",
+"key": "t:ihre stärken",
+"title": "Ihre Stärken",
+"url": "https://www.dt-goettingen.de/haus/karriere",
+"first_seen": "2026-12-11",
+"found_at": "2026-12-11T19:55:55+00:00",
+"likely_job": true,
+"still_listed": true
+}
+]
 }
