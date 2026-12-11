@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:41:43+00:00",
+ "generated": "2026-12-11T19:55:19+00:00",
  "venues": [
   {
    "name": "Das-Da-Theater",
@@ -1794,13 +1794,13 @@
    ],
    "in_top100": true,
    "id": "mehringhof-berlin",
-   "homepage_final": null,
-   "homepage_verified": false,
+   "homepage_final": "https://www.mehringhof.de/",
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.mehringhof.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mehringhof.d"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Mehringhof-Theater",
@@ -2124,7 +2124,7 @@
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: homepage_unreachable)"
+   "note": null
   },
   {
    "name": "Schlosspark Theater",
@@ -5838,13 +5838,13 @@
    ],
    "in_top100": true,
    "id": "flensborghus-flensburg",
-   "homepage_final": "https://graenseforeningen.dk/leksikon/flensborghus",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "homepage_unreachable",
+   "note": "ConnectTimeout: HTTPSConnectionPool(host='graenseforeningen.dk', port=443): Max retries exceeded with url: /om-graenselandet/leksikon/flensborghus (Caused by ConnectTimeoutErro"
   },
   {
    "name": "Niederdeutsche Bühne Flensburg",
@@ -7894,13 +7894,13 @@
    ],
    "in_top100": true,
    "id": "theater-das-zimmer-hamburg",
-   "homepage_final": "https://www.theater-das-zimmer.de/",
-   "homepage_verified": true,
+   "homepage_final": null,
+   "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "no_jobs_page_found",
-   "note": null
+   "status": "homepage_unreachable",
+   "note": "HTTP 500"
   },
   {
    "name": "Theater „Haus im Park“",
@@ -11283,13 +11283,13 @@
    ],
    "in_top100": true,
    "id": "gaertnerplatztheater-muenchen",
-   "homepage_final": null,
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_final": "https://www.gaertnerplatztheater.de/de/start/index.html",
+   "homepage_verified": true,
+   "jobs_url": "https://www.gaertnerplatztheater.de/de/seiten/jobs.html",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.gaertnerplatztheater.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ga"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "HochX",
@@ -15852,13 +15852,13 @@
    ],
    "in_top100": false,
    "id": "stadthalle-friedberg-friedberg",
-   "homepage_final": null,
-   "homepage_verified": false,
+   "homepage_final": "https://www.stadthalle-friedberg.de/",
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle-friedberg.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.st"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Graf-Zeppelin-Haus",
@@ -17047,7 +17047,7 @@
    "city": "Putbus",
    "state": "Mecklenburg-Vorpommern",
    "type": "venue (Theatergebäude)",
-   "homepage": "http://www.putbus-festspiele.com/",
+   "homepage": null,
    "sources": [
     "wikidata:Q46811062"
    ],
@@ -17058,8 +17058,8 @@
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectionError: HTTPSConnectionPool(host='www.putbus-festspiele.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.putbu"
+   "status": "homepage_unverified",
+   "note": "redirects to another site: theater-putbus.de"
   },
   {
    "name": "Schützenhaus Pößneck",
@@ -17951,13 +17951,13 @@
    ],
    "in_top100": false,
    "id": "meta-theater",
-   "homepage_final": "https://www.meta-theater.com/",
-   "homepage_verified": true,
+   "homepage_final": null,
+   "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "no_jobs_page_found",
-   "note": null
+   "status": "homepage_unreachable",
+   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.meta-theater.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.meta-thea"
   },
   {
    "name": "Metropoltheater",
