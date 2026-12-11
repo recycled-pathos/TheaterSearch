@@ -1,0 +1,744 @@
+[
+ {
+  "name": "Acker Stadt Palast",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ackerstadtpalast.de",
+  "source": "performingarts-guide.de/venues/acker-stadt-palast-5/"
+ },
+ {
+  "name": "Acud Macht Neu",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://acudmachtneu.de",
+  "source": "performingarts-guide.de/venues/acud-macht-neu-168/"
+ },
+ {
+  "name": "Acud Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://acud-theater.de",
+  "source": "performingarts-guide.de/venues/acud-theater-24/"
+ },
+ {
+  "name": "ada Studio",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ada-studio.de",
+  "source": "performingarts-guide.de/venues/ada-studio-26/"
+ },
+ {
+  "name": "Alte Feuerwache",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://alte-feuerwache-friedrichshain.de",
+  "source": "performingarts-guide.de/venues/alte-feuerwache-28/"
+ },
+ {
+  "name": "Alte Münze Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://alte-muenze-berlin.de",
+  "source": "performingarts-guide.de/venues/alte-muenze-berlin-166/"
+ },
+ {
+  "name": "Astrid Lindgren Bühne",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://astrid-lindgren-buehne.fez-berlin.de",
+  "source": "performingarts-guide.de/venues/astrid-lindgren-buehne-30/"
+ },
+ {
+  "name": "Atze Musiktheater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://atzeberlin.de",
+  "source": "performingarts-guide.de/venues/atze-musiktheater-32/"
+ },
+ {
+  "name": "Ausland",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ausland.berlin",
+  "source": "performingarts-guide.de/venues/ausland-16/"
+ },
+ {
+  "name": "Ballhaus Naunynstraße",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ballhausnaunynstrasse.de",
+  "source": "performingarts-guide.de/venues/ballhaus-naunynstrasse-34/"
+ },
+ {
+  "name": "Ballhaus Ost",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ballhausost.de",
+  "source": "performingarts-guide.de/venues/ballhaus-ost-36/"
+ },
+ {
+  "name": "Ballhaus Prinzenallee",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ballhausprinzenallee.de",
+  "source": "performingarts-guide.de/venues/ballhaus-prinzenallee-170/"
+ },
+ {
+  "name": "bat Studiotheater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://hfs-berlin.de/buehnen/bat-studiotheater",
+  "source": "performingarts-guide.de/venues/bat-studiotheater-202/"
+ },
+ {
+  "name": "Berliner Ringtheater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://berlinerringtheater.de",
+  "source": "performingarts-guide.de/venues/berliner-ringtheater-38/"
+ },
+ {
+  "name": "BKA Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://bka-theater.de",
+  "source": "performingarts-guide.de/venues/bka-theater-172/"
+ },
+ {
+  "name": "Brotfabrik Bühne",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://brotfabrik-berlin.de",
+  "source": "performingarts-guide.de/venues/brotfabrik-buehne-74/"
+ },
+ {
+  "name": "CFB Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://centre-francais.de",
+  "source": "performingarts-guide.de/venues/cfb-berlin-178/"
+ },
+ {
+  "name": "Chamäleon Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://chamaeleonberlin.com",
+  "source": "performingarts-guide.de/venues/chamaeleon-theater-160/"
+ },
+ {
+  "name": "Circus Schatzinsel",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://circus-schatzinsel.de",
+  "source": "performingarts-guide.de/venues/circus-schatzinsel-180/"
+ },
+ {
+  "name": "Club der Polnischen Versager",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://polnischeversager.de",
+  "source": "performingarts-guide.de/venues/club-der-polnischen-versager-76/"
+ },
+ {
+  "name": "Cordillera -  Raum für Körper und Utopien",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://diekg.org/cordilleraberlin",
+  "source": "performingarts-guide.de/venues/cordillera-raum-fuer-koerper-und-utopien-264/"
+ },
+ {
+  "name": "Das Weite Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://das-weite-theater.de",
+  "source": "performingarts-guide.de/venues/das-weite-theater-78/"
+ },
+ {
+  "name": "Die Wiesenburg",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://diewiesenburg.berlin",
+  "source": "performingarts-guide.de/venues/die-wiesenburg-256/"
+ },
+ {
+  "name": "DOCK 11 / DOCK ART",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://dock11-berlin.de",
+  "source": "performingarts-guide.de/venues/dock-11-dock-art-80/"
+ },
+ {
+  "name": "DOCK 11 | EDEN*****",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://dock11-berlin.de",
+  "source": "performingarts-guide.de/venues/dock-11-eden-140/"
+ },
+ {
+  "name": "English Theatre Berlin | International Performing Arts Center",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://etberlin.de",
+  "source": "performingarts-guide.de/venues/english-theatre-berlin-international-performing-arts-center-84/"
+ },
+ {
+  "name": "Fabriktheater Moabit",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://kulturfabrik-moabit.de",
+  "source": "performingarts-guide.de/venues/fabriktheater-moabit-186/"
+ },
+ {
+  "name": "FELD Theater für junges Publikum",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://jungesfeld.de",
+  "source": "performingarts-guide.de/venues/feld-theater-fuer-junges-publikum-188/"
+ },
+ {
+  "name": "Figurentheater Grashüpfer",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "https://theater-treptower-park.de/",
+  "source": "performingarts-guide.de/venues/figurentheater-grashuepfer-86/"
+ },
+ {
+  "name": "Fliegendes Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://fliegendes-theater.de",
+  "source": "performingarts-guide.de/venues/fliegendes-theater-70/"
+ },
+ {
+  "name": "Galli Theater Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://galli-berlin.de",
+  "source": "performingarts-guide.de/venues/galli-theater-berlin-190/"
+ },
+ {
+  "name": "Gemeinschaftshaus Gropiusstadt",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://berlin.de/kunst-und-kultur-neukoelln/kulturorte/gemeinschaftshaus/",
+  "source": "performingarts-guide.de/venues/gemeinschaftshaus-gropiusstadt-192/"
+ },
+ {
+  "name": "Globe Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://globe.berlin",
+  "source": "performingarts-guide.de/venues/globe-berlin-194/"
+ },
+ {
+  "name": "GRIPS Hansaplatz",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://grips-theater.de",
+  "source": "performingarts-guide.de/venues/grips-hansaplatz-196/"
+ },
+ {
+  "name": "GRIPS Podewil",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://grips-theater.de",
+  "source": "performingarts-guide.de/venues/grips-podewil-198/"
+ },
+ {
+  "name": "Halle Tanzbühne Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://www.toula.de",
+  "source": "performingarts-guide.de/venues/halle-tanzbuehne-berlin-90/"
+ },
+ {
+  "name": "HAU Hebbel am Ufer - HAU 1",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://hebbel-am-ufer.de",
+  "source": "performingarts-guide.de/venues/hau-hebbel-am-ufer-hau-1-162/"
+ },
+ {
+  "name": "HAU Hebbel am Ufer - HAU 2",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://hebbel-am-ufer.de",
+  "source": "performingarts-guide.de/venues/hau-hebbel-am-ufer-hau-2-142/"
+ },
+ {
+  "name": "HAU Hebbel am Ufer - HAU 3",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://hebbel-am-ufer.de",
+  "source": "performingarts-guide.de/venues/hau-hebbel-am-ufer-hau-3-144/"
+ },
+ {
+  "name": "HAU Hebbel am Ufer - HAU 4",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://www.hau4.de",
+  "source": "performingarts-guide.de/venues/hau-hebbel-am-ufer-hau-4-92/"
+ },
+ {
+  "name": "Heimathafen Neukölln",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://heimathafen-neukoelln.de",
+  "source": "performingarts-guide.de/venues/heimathafen-neukoelln-94/"
+ },
+ {
+  "name": "HfS UNTEN | HfS OBEN | HfS Probebühnen",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://hfs-berlin.de/buehnen/hfs-ernst-busch-unten-oben",
+  "source": "performingarts-guide.de/venues/hfs-unten-hfs-oben-hfs-probebuehnen-200/"
+ },
+ {
+  "name": "Hotel Continental - Art Space in Exile",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://www.artspaceinexile.org",
+  "source": "performingarts-guide.de/venues/hotel-continental-art-space-in-exile-266/"
+ },
+ {
+  "name": "Jugendtheaterwerkstatt Spandau",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://jtw-spandau.de",
+  "source": "performingarts-guide.de/venues/jugendtheaterwerkstatt-spandau-96/"
+ },
+ {
+  "name": "Junges Tanzhaus Berlin | TanzZeit e.V.",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://junges-tanzhaus-berlin.de",
+  "source": "performingarts-guide.de/venues/junges-tanzhaus-berlin-tanzzeit-ev-268/"
+ },
+ {
+  "name": "K77 Studio",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://k77studio.org",
+  "source": "performingarts-guide.de/venues/k77-studio-98/"
+ },
+ {
+  "name": "Katapult",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://katapult.berlin",
+  "source": "performingarts-guide.de/venues/katapult-204/"
+ },
+ {
+  "name": "Kleines Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://kleines-theater.de",
+  "source": "performingarts-guide.de/venues/kleines-theater-206/"
+ },
+ {
+  "name": "KOBALT Figurentheater Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://kobalt-berlin.de",
+  "source": "performingarts-guide.de/venues/kobalt-figurentheater-berlin-208/"
+ },
+ {
+  "name": "KungerKiezTheater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "https://theater.kungerkiez.de",
+  "source": "performingarts-guide.de/venues/kungerkieztheater-272/"
+ },
+ {
+  "name": "Kuringa — Space for theatre of the oppressed",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "https://kuringa.de",
+  "source": "performingarts-guide.de/venues/kuringa-space-for-theatre-of-the-oppressed-274/"
+ },
+ {
+  "name": "LAKE Studios Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://lakestudiosberlin.de",
+  "source": "performingarts-guide.de/venues/lake-studios-berlin-40/"
+ },
+ {
+  "name": "Liebig12",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://liebig12.net",
+  "source": "performingarts-guide.de/venues/liebig12-210/"
+ },
+ {
+  "name": "Luftschloss Tempelhofer Feld | Atze Musiktheater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://luftschloss-tempelhoferfeld.de",
+  "source": "performingarts-guide.de/venues/luftschloss-tempelhofer-feld-atze-musiktheater-270/"
+ },
+ {
+  "name": "Mehringhof-Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://mehringhoftheater.de",
+  "source": "performingarts-guide.de/venues/mehringhof-theater-212/"
+ },
+ {
+  "name": "Monbijou Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "https://monbijou-theater.com/",
+  "source": "performingarts-guide.de/venues/monbijou-theater-214/"
+ },
+ {
+  "name": "Morgenstern - Theater im Rathaus Friedenau",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-morgenstern.de",
+  "source": "performingarts-guide.de/venues/morgenstern-theater-im-rathaus-friedenau-238/"
+ },
+ {
+  "name": "Neuköllner Oper",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://neukoellneroper.de",
+  "source": "performingarts-guide.de/venues/neukoellner-oper-100/"
+ },
+ {
+  "name": "Pfefferberg Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://pfefferberg-theater.de",
+  "source": "performingarts-guide.de/venues/pfefferberg-theater-102/"
+ },
+ {
+  "name": "Prime Time Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://primetimetheater.de",
+  "source": "performingarts-guide.de/venues/prime-time-theater-66/"
+ },
+ {
+  "name": "Puppentheater Felicio",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://felicio.de/",
+  "source": "performingarts-guide.de/venues/puppentheater-felicio-148/"
+ },
+ {
+  "name": "Q Space",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://q-space.berlin",
+  "source": "performingarts-guide.de/venues/q-space-138/"
+ },
+ {
+  "name": "R100",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": null,
+  "source": "performingarts-guide.de/venues/r100-276/"
+ },
+ {
+  "name": "radialsystem",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://radialsystem.de",
+  "source": "performingarts-guide.de/venues/radialsystem-104/"
+ },
+ {
+  "name": "RambaZamba Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://rambazamba-theater.de",
+  "source": "performingarts-guide.de/venues/rambazamba-theater-120/"
+ },
+ {
+  "name": "Ratibor Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ratibortheater.de",
+  "source": "performingarts-guide.de/venues/ratibor-theater-106/"
+ },
+ {
+  "name": "Schaubude Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://schaubude.berlin",
+  "source": "performingarts-guide.de/venues/schaubude-berlin-22/"
+ },
+ {
+  "name": "Schlossplatztheater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://schlossplatztheater.de",
+  "source": "performingarts-guide.de/venues/schlossplatztheater-222/"
+ },
+ {
+  "name": "Shakespeare Company Berlin | Theater am Insulaner",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://shakespeare-company.de",
+  "source": "performingarts-guide.de/venues/shakespeare-company-berlin-theater-am-insulaner-224/"
+ },
+ {
+  "name": "Sophiensæle",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://sophiensaele.com",
+  "source": "performingarts-guide.de/venues/sophiensaele-108/"
+ },
+ {
+  "name": "Spreehalle Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://spreehalle.berlin",
+  "source": "performingarts-guide.de/venues/spreehalle-berlin-161/"
+ },
+ {
+  "name": "STUDIO2 des Internationalen Theaterinstituts",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://studio2.iti-germany.de",
+  "source": "performingarts-guide.de/venues/studio2-des-internationalen-theaterinstituts-68/"
+ },
+ {
+  "name": "tak Theater Aufbau Kreuzberg",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://tak-berlin.org",
+  "source": "performingarts-guide.de/venues/tak-theater-aufbau-kreuzberg-112/"
+ },
+ {
+  "name": "Tanzfabrik Berlin Bühne",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://tanzfabrik-berlin.de",
+  "source": "performingarts-guide.de/venues/tanzfabrik-berlin-buehne-114/"
+ },
+ {
+  "name": "TATWERK | Performative Forschung",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://tatwerk-berlin.de",
+  "source": "performingarts-guide.de/venues/tatwerk-performative-forschung-116/"
+ },
+ {
+  "name": "TD Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://td.berlin",
+  "source": "performingarts-guide.de/venues/td-berlin-128/"
+ },
+ {
+  "name": "Theater der kleinen Form",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-der-kleinen-form.de",
+  "source": "performingarts-guide.de/venues/theater-der-kleinen-form-150/"
+ },
+ {
+  "name": "Theater Expedition Metropolis (ExMe)",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://expedition-metropolis.de",
+  "source": "performingarts-guide.de/venues/theater-expedition-metropolis-exme-184/"
+ },
+ {
+  "name": "Theater im Delphi",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-im-delphi.de",
+  "source": "performingarts-guide.de/venues/theater-im-delphi-82/"
+ },
+ {
+  "name": "Theater im Keller Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "https://www.travestieshow.info/",
+  "source": "performingarts-guide.de/venues/theater-im-keller-berlin-232/"
+ },
+ {
+  "name": "Theater im Kino",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-im-kino.de",
+  "source": "performingarts-guide.de/venues/theater-im-kino-118/"
+ },
+ {
+  "name": "Theater im Palais",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-im-palais.de",
+  "source": "performingarts-guide.de/venues/theater-im-palais-242/"
+ },
+ {
+  "name": "Theater Jaro",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-jaro.de",
+  "source": "performingarts-guide.de/venues/theater-jaro-58/"
+ },
+ {
+  "name": "Theater Mirakulum",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://mirakulum.de",
+  "source": "performingarts-guide.de/venues/theater-mirakulum-236/"
+ },
+ {
+  "name": "Theater o.N.",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-on.de",
+  "source": "performingarts-guide.de/venues/theater-on-20/"
+ },
+ {
+  "name": "Theater Strahl",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-strahl.de",
+  "source": "performingarts-guide.de/venues/theater-strahl-154/"
+ },
+ {
+  "name": "Theater Strahl, Kulturhaus Schöneberg",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-strahl.de",
+  "source": "performingarts-guide.de/venues/theater-strahl-kulturhaus-schoeneberg-152/"
+ },
+ {
+  "name": "Theater Thikwa",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://thikwa.de",
+  "source": "performingarts-guide.de/venues/theater-thikwa-124/"
+ },
+ {
+  "name": "Theater unterm Dach",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theateruntermdach-berlin.de",
+  "source": "performingarts-guide.de/venues/theater-unterm-dach-126/"
+ },
+ {
+  "name": "Theater Verlängertes Wohnzimmer",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-verlaengertes-wohnzimmer.de",
+  "source": "performingarts-guide.de/venues/theater-verlaengertes-wohnzimmer-54/"
+ },
+ {
+  "name": "Theater X",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-x.de",
+  "source": "performingarts-guide.de/venues/theater-x-52/"
+ },
+ {
+  "name": "Theater Zitadelle",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theater-zitadelle.de",
+  "source": "performingarts-guide.de/venues/theater-zitadelle-244/"
+ },
+ {
+  "name": "Theaterforum Kreuzberg",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://tfk-berlin.de",
+  "source": "performingarts-guide.de/venues/theaterforum-kreuzberg-48/"
+ },
+ {
+  "name": "Theaterhaus Berlin | Mitte",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theaterhaus-berlin.com",
+  "source": "performingarts-guide.de/venues/theaterhaus-berlin-mitte-130/"
+ },
+ {
+  "name": "Theaterhaus Berlin | Schöneweide",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://theaterhaus-berlin.com",
+  "source": "performingarts-guide.de/venues/theaterhaus-berlin-schoeneweide-246/"
+ },
+ {
+  "name": "Tiyatrom — Türkisches Theater Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://tiyatrom.de",
+  "source": "performingarts-guide.de/venues/tiyatrom-tuerkisches-theater-berlin-280/"
+ },
+ {
+  "name": "ufaFabrik IKC",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://ufafabrik.de",
+  "source": "performingarts-guide.de/venues/ufafabrik-ikc-132/"
+ },
+ {
+  "name": "Uferstudios für zeitgenössischen Tanz",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://uferstudios.com",
+  "source": "performingarts-guide.de/venues/uferstudios-fuer-zeitgenoessischen-tanz-134/"
+ },
+ {
+  "name": "UNI.T - Theater der UdK Berlin",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://udk-berlin.de/unit",
+  "source": "performingarts-guide.de/venues/unit-theater-der-udk-berlin-248/"
+ },
+ {
+  "name": "Vaganten Bühne",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://vaganten.de",
+  "source": "performingarts-guide.de/venues/vaganten-buehne-250/"
+ },
+ {
+  "name": "Vierte Welt",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://viertewelt.de",
+  "source": "performingarts-guide.de/venues/vierte-welt-136/"
+ },
+ {
+  "name": "Villa Elisabeth | St. Elisabeth",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://elisabeth.berlin",
+  "source": "performingarts-guide.de/venues/villa-elisabeth-st-elisabeth-252/"
+ },
+ {
+  "name": "Villa Kuriosum",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://villakuriosum.net",
+  "source": "performingarts-guide.de/venues/villa-kuriosum-278/"
+ },
+ {
+  "name": "Zebrano Theater",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://zebrano-theater.de",
+  "source": "performingarts-guide.de/venues/zebrano-theater-258/"
+ },
+ {
+  "name": "Zirkus Mond",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://zirkusmond.de",
+  "source": "performingarts-guide.de/venues/zirkus-mond-260/"
+ },
+ {
+  "name": "ZK/U Zentrum für Kunst und Urbanistik",
+  "city": "Berlin",
+  "state": "Berlin",
+  "homepage": "http://zku-berlin.org",
+  "source": "performingarts-guide.de/venues/zku-zentrum-fuer-kunst-und-urbanistik-262/"
+ }
+]

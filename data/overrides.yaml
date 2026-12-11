@@ -1,0 +1,17 @@
+# Manual corrections, applied after automatic discovery (python -m scraper.discover).
+# Key = venue id (see docs/data/venues.json). Examples:
+#
+# theater-bremen-bremen:
+#   jobs_url: https://theaterbremen.jobs.personio.de/     # set or correct the job page
+# some-venue-id:
+#   exclude: true                                         # stop watching this venue
+#   note: "closed in 2026"
+# my-new-venue:                                           # add a venue that no source knows
+#   new: true
+#   name: Theater Beispiel
+#   city: Musterstadt
+#   state: Bayern
+#   type: independent venue
+#   homepage: https://example.org
+#   jobs_url: https://example.org/jobs
+#   in_top100: false

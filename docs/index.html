@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bühnenjobs – new job postings at German theatres</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Bühnenjobs <span class="sub">new postings at German theatres &amp; performance spaces</span></h1>
+    <p class="meta" id="meta">Loading…</p>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="postings" aria-selected="true">New postings</button>
+      <button role="tab" data-tab="venues" aria-selected="false">Venues <span id="venue-count"></span></button>
+      <button role="tab" data-tab="about" aria-selected="false">About</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="tab-postings" class="tab">
+    <form class="filters" id="pf" onsubmit="return false">
+      <input type="search" id="p-q" placeholder="Search title, venue, city…" aria-label="Search postings">
+      <select id="p-days" aria-label="Time range">
+        <option value="1">Last 24 hours</option>
+        <option value="3">Last 3 days</option>
+        <option value="7" selected>Last 7 days</option>
+        <option value="30">Last 30 days</option>
+        <option value="120">Last 120 days</option>
+      </select>
+      <select id="p-state" aria-label="State"><option value="">All states</option></select>
+      <select id="p-city" aria-label="City"><option value="">All cities</option></select>
+      <select id="p-type" aria-label="Venue type"><option value="">All venue types</option></select>
+      <label class="check"><input type="checkbox" id="p-likely" checked> Likely jobs only</label>
+      <label class="check"><input type="checkbox" id="p-open"> Still listed only</label>
+    </form>
+    <p class="count" id="p-count"></p>
+    <div id="postings"></div>
+  </section>
+
+  <section id="tab-venues" class="tab" hidden>
+    <form class="filters" onsubmit="return false">
+      <input type="search" id="v-q" placeholder="Search venue or city…" aria-label="Search venues">
+      <select id="v-state" aria-label="State"><option value="">All states</option></select>
+      <select id="v-status" aria-label="Status">
+        <option value="">Any status</option>
+        <option value="watched">Job page watched</option>
+        <option value="failing">Job page currently failing</option>
+        <option value="none">No job page found</option>
+      </select>
+      <label class="check"><input type="checkbox" id="v-top" checked> Top-100 cities</label>
+      <label class="check"><input type="checkbox" id="v-outside" checked> Outside top-100</label>
+    </form>
+    <p class="count" id="v-count"></p>
+    <div class="table-wrap">
+      <table class="venues">
+        <thead><tr><th>Venue</th><th>City</th><th>Type</th><th>Job page</th><th>Status</th></tr></thead>
+        <tbody id="venues"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tab-about" class="tab prose" hidden>
+    <h2>How it works</h2>
+    <p>Twice a day a GitHub Action loads the job page of every venue in the list, extracts the postings
+      (links, headings, PDFs, applicant-system feeds) and compares them with the previous check. Anything that was not
+      there before appears under <em>New postings</em> with the date it was first seen.</p>
+    <ul>
+      <li><strong>Likely jobs only</strong> hides new items that do not look like a job (e.g. a new show teaser on a page
+        that mixes jobs and news). Untick it to see every change.</li>
+      <li><strong>Still listed</strong> means the item was on the page at the most recent successful check.</li>
+      <li>The first check of a page is a baseline: postings that were already online then are not shown as new.</li>
+      <li>Highlighted rows were found since your last visit.</li>
+    </ul>
+    <h2>The venue list</h2>
+    <p>Built from the member list of the Deutscher Bühnenverein (public and established private theatres, all of
+      Germany), Wikidata (theatre buildings, opera houses, performing-arts centres; culture centres in the 100 largest
+      cities), the Performing Arts Programm Berlin venue guide, and a hand-curated list of independent, experimental,
+      dance, children's, puppet, cabaret/variety and musical venues in the 100 largest cities. Job pages were found
+      automatically and can be corrected in <code>data/overrides.yaml</code>. Venue data © Wikidata contributors (CC0)
+      and © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p>
+    <p>Missing a venue, or a wrong job page? See the README in the repository.</p>
+  </section>
+</main>
+
+<template id="posting-row">
+  <article class="post">
+    <div class="post-main">
+      <a class="title" target="_blank" rel="noopener"></a>
+      <div class="sub"><a class="venue" target="_blank" rel="noopener"></a> · <span class="city"></span>
+        <span class="badge type"></span><span class="badge gone" hidden>no longer listed</span></div>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

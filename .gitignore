@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/bv/js/
+data/raw/*.log
+data/raw/bv/*.html
+data/raw/osm_venues.json
+data/raw/discover_partial.jsonl
+data/raw/wd_cities.json
+data/raw/corroboration.json
+data/raw/wd_lookup.json
+data/raw/osm_match.json

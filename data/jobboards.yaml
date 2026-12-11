@@ -1,0 +1,7 @@
+# Sector job boards that aggregate postings from many venues/groups (checked like venue job pages).
+- {id: pap-berlin, name: "Performing Arts Programm Berlin – Jobs & Ausschreibungen", city: Berlin, state: Berlin,
+   url: "https://pap-berlin.de/de/ueber-uns/jobs-ausschreibungen"}
+- {id: dachverband-tanz, name: "Dachverband Tanz Deutschland – Stellenangebote",
+   url: "https://www.dachverband-tanz.de/kontakt/stellenangebote"}
+- {id: bfdk, name: "Bundesverband Freie Darstellende Künste – Jobs", url: "https://darstellende-kuenste.de/verband/jobs"}
+- {id: tanznetz, name: "tanznetz.de – Job & Börse", url: "https://www.tanznetz.de/de/offer"}
