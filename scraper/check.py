@@ -186,7 +186,15 @@ def check_one(v: dict) -> tuple[dict | None, str | None]:
     try:
         items = personio_items(url)
         if items is None:
-            r = fetch(url)
+            try:
+                r = fetch(url)
+            except FetchError as e:
+                # some theatre CMSs answer 404/403 unless the visitor already has the session cookie
+                # that the homepage sets: visit the homepage once, then retry
+                if not re.search(r"HTTP 40[34]", str(e)) or not t.get("homepage_final"):
+                    raise
+                fetch(t["homepage_final"], retries=0)
+                r = fetch(url, retries=0)
             if site_root(host(r.url)) != site_root(host(url)) and not ATS_VENDOR.search(host(r.url)):
                 return None, "job page now redirects to another site: " + host(r.url)
             items = extract_items(r.text, r.url)
