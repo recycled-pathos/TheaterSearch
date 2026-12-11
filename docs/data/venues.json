@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:27:59+00:00",
+ "generated": "2026-12-11T19:41:43+00:00",
  "venues": [
   {
    "name": "Das-Da-Theater",
@@ -590,11 +590,11 @@
    "id": "ballhaus-ost-berlin",
    "homepage_final": "https://www.ballhausost.de/",
    "homepage_verified": true,
-   "jobs_url": "https://www.ballhausost.de/jobs/",
+   "jobs_url": null,
    "ats_url": null,
-   "jobs_found_via": "link on https://www.ballhausost.de/kontakt/ ('Aktuelle Stellenausschreibungen')",
-   "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "jobs_found_via": null,
+   "status": "jobs_page_error",
+   "note": "https://www.ballhausost.de/jobs/: HTTP 404"
   },
   {
    "name": "Ballhaus Prinzenallee",
@@ -893,13 +893,13 @@
    "city": "Berlin",
    "state": "Berlin",
    "type": "independent venue",
-   "homepage": "http://diekg.org/cordilleraberlin",
+   "homepage": null,
    "sources": [
     "performingarts-guide.de/venues/cordillera-raum-fuer-koerper-und-utopien-264/"
    ],
    "in_top100": true,
    "id": "cordillera-raum-fuer-koerper-und-utopien-berlin",
-   "homepage_final": "https://diekg.org/cordilleraberlin/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
@@ -1794,13 +1794,13 @@
    ],
    "in_top100": true,
    "id": "mehringhof-berlin",
-   "homepage_final": "https://www.mehringhof.de/",
-   "homepage_verified": true,
+   "homepage_final": null,
+   "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "no_jobs_page_found",
-   "note": null
+   "status": "homepage_unreachable",
+   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.mehringhof.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mehringhof.d"
   },
   {
    "name": "Mehringhof-Theater",
@@ -2124,7 +2124,7 @@
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": null
+   "note": "kept from previous discovery (now: homepage_unreachable)"
   },
   {
    "name": "Schlosspark Theater",
@@ -3276,11 +3276,11 @@
    "id": "jahrhunderthalle-bochum",
    "homepage_final": "https://www.jahrhunderthalle-bochum.de/",
    "homepage_verified": true,
-   "jobs_url": "https://www.bochum-veranstaltungen.de/karriere",
+   "jobs_url": null,
    "ats_url": null,
-   "jobs_found_via": "common path",
-   "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "jobs_found_via": null,
+   "status": "jobs_page_error",
+   "note": "https://www.bochum-veranstaltungen.de/karriere: job link leads to an untrusted site: bochum-veranstaltungen.de"
   },
   {
    "name": "PRINZ REGENT THEATER",
@@ -3391,10 +3391,10 @@
    "id": "starlight-express-gmbh-bochum",
    "homepage_final": "https://www.atgtickets.de/musicals-shows/starlight-express/",
    "homepage_verified": true,
-   "jobs_url": null,
+   "jobs_url": "https://www.atgentertainment.de/karriere/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "no_jobs_page_found",
+   "jobs_found_via": "manual override",
+   "status": "jobs_page_found",
    "note": null
   },
   {
@@ -5474,12 +5474,12 @@
    "in_top100": true,
    "id": "experimentiertheater-erlangen-erlangen",
    "homepage_final": "https://www.theater-medien.phil.fau.de/institut/einrichtungen/experimentiertheater/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.fau.de/fuer-forschende-und-lehrende/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not on homepage"
+   "jobs_found_via": "homepage link ('Forschende Forschungsprofil, akademische Karriere und Erfolge der FAU')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Markgrafentheater Erlangen",
@@ -8204,10 +8204,10 @@
    "id": "staatstheater-hannover-hannover",
    "homepage_final": "https://staatstheater-hannover.de/de_DE/home",
    "homepage_verified": true,
-   "jobs_url": null,
+   "jobs_url": "https://staatstheater-hannover.de/de_DE/bewerbungsportal",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "no_jobs_page_found",
+   "jobs_found_via": "homepage link ('Bewerbungsportal')",
+   "status": "jobs_page_found",
    "note": null
   },
   {
@@ -10123,13 +10123,13 @@
    "city": "Leipzig",
    "state": "Sachsen",
    "type": "independent venue",
-   "homepage": "https://neues-schauspiel-leipzig.de",
+   "homepage": null,
    "sources": [
     "curated (openstreetmap:way/41760565)"
    ],
    "in_top100": true,
    "id": "neues-schauspiel-leipzig-leipzig",
-   "homepage_final": "https://www.neues-schauspiel-leipzig.de/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
@@ -11237,13 +11237,13 @@
    "city": "München",
    "state": "Bayern",
    "type": "venue (Theatergebäude)",
-   "homepage": "https://festspielhaus.biz/",
+   "homepage": null,
    "sources": [
     "wikidata:Q1335697"
    ],
    "in_top100": true,
    "id": "festspielhaus-muenchen",
-   "homepage_final": "https://festspielhaus.biz/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
@@ -13223,11 +13223,11 @@
    "id": "fitz-zentrum-fuer-figurentheater-stuttgart",
    "homepage_final": "https://www.fitz-stuttgart.de/",
    "homepage_verified": true,
-   "jobs_url": "https://www.fitz-stuttgart.de/?page_id=8683",
+   "jobs_url": null,
    "ats_url": null,
-   "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "jobs_found_via": null,
+   "status": "jobs_page_error",
+   "note": "https://www.fitz-stuttgart.de/?page_id=8683: HTTP 404"
   },
   {
    "name": "Forum Theater",
@@ -14457,10 +14457,10 @@
    "id": "eduard-von-winterstein-theater-annaberg-buchholz",
    "homepage_final": "https://www.erzgebirgische.theater/",
    "homepage_verified": true,
-   "jobs_url": null,
+   "jobs_url": "https://www.erzgebirgische.theater/144-Jobangebote",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "no_jobs_page_found",
+   "jobs_found_via": "homepage link ('Jobangebote')",
+   "status": "jobs_page_found",
    "note": null
   },
   {
@@ -14965,13 +14965,13 @@
    "city": "Bad Wildbad",
    "state": "Baden-Württemberg",
    "type": "venue (Opernhaus, Veranstaltungsort)",
-   "homepage": "https://www.trinkhalle-wildbad.org/",
+   "homepage": null,
    "sources": [
     "wikidata:Q18820039"
    ],
    "in_top100": false,
    "id": "neue-trinkhalle-bad-wildbad",
-   "homepage_final": "https://pelicancasino-de.com/app/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
@@ -15852,13 +15852,13 @@
    ],
    "in_top100": false,
    "id": "stadthalle-friedberg-friedberg",
-   "homepage_final": "https://www.stadthalle-friedberg.de/",
-   "homepage_verified": true,
+   "homepage_final": null,
+   "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "no_jobs_page_found",
-   "note": null
+   "status": "homepage_unreachable",
+   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle-friedberg.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.st"
   },
   {
    "name": "Graf-Zeppelin-Haus",
@@ -15922,13 +15922,13 @@
    "city": "Gardelegen",
    "state": "Sachsen-Anhalt",
    "type": "venue (Theatergebäude)",
-   "homepage": "http://www.schuetzenhaus-gardelegen.de/",
+   "homepage": null,
    "sources": [
     "wikidata:Q61639711"
    ],
    "in_top100": false,
    "id": "schuetzenhaus-gardelegen-gardelegen",
-   "homepage_final": "https://www.schuetzenhaus-gardelegen.de/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
@@ -16379,13 +16379,13 @@
    "city": "Landsberg am Lech",
    "state": "Bayern",
    "type": "venue (Theatergebäude)",
-   "homepage": "http://www.filmforum-landsberg.de",
+   "homepage": null,
    "sources": [
     "wikidata:Q50802558"
    ],
    "in_top100": false,
    "id": "stadttheater-landsberg-landsberg-am-lech",
-   "homepage_final": "https://www.filmforum-landsberg.de/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
@@ -16423,13 +16423,13 @@
    ],
    "in_top100": false,
    "id": "schauplatz-langenfeld-langenfeld",
-   "homepage_final": null,
-   "homepage_verified": false,
+   "homepage_final": "https://schauplatz.de/",
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='schauplatz.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='schauplatz.de', port"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Dehnberger Hof Theater",
@@ -17053,13 +17053,13 @@
    ],
    "in_top100": false,
    "id": "theater-putbus-putbus",
-   "homepage_final": "https://www.putbus-festspiele.com/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "redirects to another site: theater-putbus.de"
+   "status": "homepage_unreachable",
+   "note": "ConnectionError: HTTPSConnectionPool(host='www.putbus-festspiele.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.putbu"
   },
   {
    "name": "Schützenhaus Pößneck",
@@ -17362,11 +17362,11 @@
    "id": "rosenthal-theater-selb",
    "homepage_final": "https://www.selb.de",
    "homepage_verified": true,
-   "jobs_url": "https://www.selb.de/stellenangebote",
+   "jobs_url": null,
    "ats_url": null,
-   "jobs_found_via": "homepage link ('Stellenangebote')",
-   "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "jobs_found_via": null,
+   "status": "jobs_page_error",
+   "note": "https://www.selb.de/stellenangebote: job link leads to an untrusted site: mein-check-in.de"
   },
   {
    "name": "neue Bühne Senftenberg",
@@ -17479,7 +17479,7 @@
    "homepage_verified": true,
    "jobs_url": "https://www.neues-schauspielhaus-uelzen.de/jobs/",
    "ats_url": null,
-   "jobs_found_via": "sitemap",
+   "jobs_found_via": "homepage link ('Jobangebote')",
    "status": "jobs_page_found",
    "note": null
   },
@@ -17659,13 +17659,13 @@
    "city": "Weißenfels",
    "state": "Sachsen-Anhalt",
    "type": "venue (Theatergebäude)",
-   "homepage": "http://www.kulturhaus-weissenfels.de/",
+   "homepage": null,
    "sources": [
     "wikidata:Q57616697"
    ],
    "in_top100": false,
    "id": "kulturhaus-der-stadt-weissenfels-weissenfels",
-   "homepage_final": "https://ts1.domainname.de/ts1domains/kulturhaus-weissenfels.de",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
@@ -17831,13 +17831,13 @@
    "city": null,
    "state": null,
    "type": "venue (Ensemble)",
-   "homepage": "https://www.comoedia-mundi.de/",
+   "homepage": null,
    "sources": [
     "wikidata:Q1120758"
    ],
    "in_top100": false,
    "id": "comoedia-mundi",
-   "homepage_final": "https://www.comoedia-mundi.de/startseite",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
