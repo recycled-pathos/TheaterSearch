@@ -68,7 +68,23 @@ brand-new-venue:
 ```
 
 Pushing a change to `data/overrides.yaml` or `data/curated.yaml` re-runs discovery automatically.
-Sector job boards, such as PAP Berlin and Dachverband Tanz, are in `data/jobboards.yaml`.
+Sector job boards, such as PAP Berlin, are in `data/jobboards.yaml`. Like venues, a board is only fetched if its
+`source` is filled in.
+
+## Workflows
+
+| Workflow | When | What |
+|---|---|---|
+| Check job pages | 05:17 and 15:17 UTC, or manually | Checks every watched page and commits new postings |
+| Rediscover job pages | 1st of the month, on pushes to `data/*.yaml`, or manually | Re-finds job pages. The **fresh** option ignores earlier results |
+| Diagnose missing job pages | Manually | Lists job-like links on Bühnenverein members' homepages where no job page was found |
+
+## Known limits
+
+* Sites that render everything with JavaScript (e.g. Anhaltisches Theater Dessau) cannot be read without a browser.
+* Some sites block automated requests (HTTP 403) or have broken TLS certificates; they show as unreachable.
+* Postings laid out as several headings can appear as several items.
+* 110 curated venues have no independently confirmed website yet (`homepage: null` in `data/curated.yaml`).
 
 ## Running locally
 
