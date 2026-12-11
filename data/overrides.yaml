@@ -15,3 +15,7 @@
 #   homepage: https://example.org
 #   jobs_url: https://example.org/jobs
 #   in_top100: false
+
+# Starlight Express (Bochum) posts jobs at its operator ATG Entertainment; the venue's verified homepage links there.
+starlight-express-gmbh-bochum:
+  jobs_url: https://www.atgentertainment.de/karriere/jobs/

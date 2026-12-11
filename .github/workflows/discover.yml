@@ -5,7 +5,12 @@ name: Rediscover job pages
 on:
   schedule:
     - cron: "40 3 1 * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      fresh:
+        description: "Ignore the previous venue list (no carry-forward of earlier job pages)"
+        type: boolean
+        default: false
   push:
     paths: ["data/overrides.yaml", "data/curated.yaml"]
 
@@ -28,7 +33,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python tools/build_candidates.py
-      - run: python -m scraper.discover
+      - run: python -m scraper.discover ${{ inputs.fresh && '--fresh' || '' }}
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"

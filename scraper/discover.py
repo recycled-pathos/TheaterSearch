@@ -36,7 +36,7 @@ OUT = ROOT / "docs" / "data" / "venues.json"
 
 # ---------------------------------------------------------------- scoring of links
 TEXT_STRONG = re.compile(
-    r"\b(jobs?|stellenangebote?|stellenanzeigen|stellenausschreibungen?|offene\s+stellen|freie\s+stellen|stellen(markt|börse)?"
+    r"\b(jobs?|job(angebote?|börse|portal)|bewerbungsportal|stellenangebote?|stellenanzeigen|stellenausschreibungen?|offene\s+stellen|freie\s+stellen|stellen(markt|börse)?"
     r"|karriere|vakanzen|jobbörse|job\s*&\s*karriere|jobs\s*(&|und)\s*(ausschreibungen|karriere|praktika)"
     r"|arbeiten\s+(bei|am|im|an|für)\s+\w+|careers?|work\s+with\s+us|join\s+(us|the\s+team)"
     r"|mitarbeiten|mitmachen\s*&\s*jobs|ausschreibungen)\b", re.I)
