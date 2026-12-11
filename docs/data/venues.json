@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:17:16+00:00",
+ "generated": "2026-12-11T19:27:59+00:00",
  "venues": [
   {
    "name": "Das-Da-Theater",
@@ -73,11 +73,11 @@
    "id": "theater-aachen-aachen",
    "homepage_final": "https://www.theateraachen.de/de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.theateraachen.de/de/start/seiten/jobs-amp-praktika.html",
+   "jobs_url": "https://www.theateraachen.de/de/seiten/jobs-amp-praktika.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Theater K",
@@ -1503,11 +1503,11 @@
    "id": "kabarett-theater-distel-berlin",
    "homepage_final": "https://distel-berlin.de/",
    "homepage_verified": true,
-   "jobs_url": "https://distel-berlin.de/kontakt/files/content/sonstiges/jobs/technische-leitung.pdf",
+   "jobs_url": "https://distel-berlin.de/files/content/sonstiges/jobs/technische-leitung.pdf",
    "ats_url": null,
    "jobs_found_via": "link on https://distel-berlin.de/kontakt/ ('Technische Leitung (m/w/d) in Vollzeit')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Katapult",
@@ -1604,11 +1604,11 @@
    "id": "komoedie-am-kurfuerstendamm-berlin",
    "homepage_final": "https://www.komoedie-berlin.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.komoedie-berlin.de/start/seiten/jobs.html",
+   "jobs_url": "https://www.komoedie-berlin.de/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Kultur- und Bildungszentrum Raoul Wallenberg",
@@ -2120,11 +2120,11 @@
    "id": "schaubuehne-am-lehniner-platz-berlin",
    "homepage_final": "https://www.schaubuehne.de/de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.schaubuehne.de/de/start/seiten/stellenangebote.html",
+   "jobs_url": "https://www.schaubuehne.de/de/seiten/stellenangebote.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Schlosspark Theater",
@@ -4006,11 +4006,11 @@
    "id": "stadttheater-bremerhaven-bremerhaven",
    "homepage_final": "https://stadttheaterbremerhaven.de/startseite/",
    "homepage_verified": true,
-   "jobs_url": "https://stadttheaterbremerhaven.de/startseite/jobs-und-ausbildung/",
-   "ats_url": null,
+   "jobs_url": "https://stadttheaterbremerhaven.de/jobs-und-ausbildung/",
+   "ats_url": "http://www.stellen.bremerhaven.de",
    "jobs_found_via": "homepage link ('Jobs & Ausbildung')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Das Chemnitzer Kabarett",
@@ -9165,7 +9165,7 @@
    "id": "theater-kiel-kiel",
    "homepage_final": "https://theater-kiel.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://theater-kiel.de/start/index.html",
+   "jobs_url": "https://theater-kiel.de/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
@@ -10478,11 +10478,11 @@
    "id": "theater-luebeck-luebeck",
    "homepage_final": "https://www.theaterluebeck.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.theaterluebeck.de/start/seiten/stellenausschreibungen-des-theater-lubeck.html",
+   "jobs_url": "https://www.theaterluebeck.de/seiten/stellenausschreibungen-des-theater-lubeck.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Theater Partout",
@@ -11887,11 +11887,11 @@
    "id": "das-rheinische-landestheater-neuss-neuss",
    "homepage_final": "https://www.rheinisches-landestheater.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.rheinisches-landestheater.de/start/seiten/reif-fuer-die-buehne.html",
+   "jobs_url": "https://www.rheinisches-landestheater.de/seiten/reif-fuer-die-buehne.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Shakespeare Festival im Globe Neuss",
@@ -12683,11 +12683,11 @@
    "id": "staatstheater-regensburg-regensburg",
    "homepage_final": "https://www.staatstheater-regensburg.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.staatstheater-regensburg.de/start/seiten/jobs.html",
+   "jobs_url": "https://www.staatstheater-regensburg.de/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Staatstheater Regensburg",
@@ -12702,11 +12702,11 @@
    "id": "staatstheater-regensburg-regensburg-2",
    "homepage_final": "https://www.staatstheater-regensburg.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.staatstheater-regensburg.de/start/seiten/jobs.html",
+   "jobs_url": "https://www.staatstheater-regensburg.de/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Statt-Theater Regensburg",
@@ -13574,11 +13574,11 @@
    "id": "theater-trier-trier",
    "homepage_final": "https://www.theater-trier.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.theater-trier.de/start/seiten/jobs.html",
-   "ats_url": null,
+   "jobs_url": "https://www.theater-trier.de/seiten/jobs.html",
+   "ats_url": "https://karriere.trier.de/jobposting/701c1cffbff245de49404335bc1c038bc605fe790?ref=homepage",
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Tuchfabrik Trier",
@@ -15356,11 +15356,11 @@
    "id": "badische-landesbuehne-bruchsal",
    "homepage_final": "https://www.badische-landesbuehne.de/de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.badische-landesbuehne.de/de/start/seiten/karriere.html",
+   "jobs_url": "https://www.badische-landesbuehne.de/de/seiten/karriere.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Karriere')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Bürgerzentrum Bruchsal",
@@ -15644,11 +15644,11 @@
    "id": "landestheater-eisenach-eisenach",
    "homepage_final": "https://landestheater-eisenach.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://landestheater-eisenach.de/start/seiten/am-landestheater-arbeiten.html",
+   "jobs_url": "https://landestheater-eisenach.de/seiten/am-landestheater-arbeiten.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Theater am Markt",
@@ -16423,13 +16423,13 @@
    ],
    "in_top100": false,
    "id": "schauplatz-langenfeld-langenfeld",
-   "homepage_final": "https://schauplatz.de/",
-   "homepage_verified": true,
+   "homepage_final": null,
+   "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "no_jobs_page_found",
-   "note": null
+   "status": "homepage_unreachable",
+   "note": "ConnectTimeout: HTTPSConnectionPool(host='schauplatz.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='schauplatz.de', port"
   },
   {
    "name": "Dehnberger Hof Theater",
@@ -16482,11 +16482,11 @@
    "id": "theater-an-der-wilhelmshoehe-lingen",
    "homepage_final": "https://www.lingen.de/tourismus-freizeit-kultur/theater-lingen-ems/theater-lingen-ems.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.lingen.de/tourismus-freizeit-kultur/theater-lingen-ems/politik-rathaus-service/beruf-karriere/beruf-karriere.html",
+   "jobs_url": "https://www.lingen.de/politik-rathaus-service/beruf-karriere/beruf-karriere.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Beruf & Karriere')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Haus des Gastes",
@@ -16578,7 +16578,7 @@
    "id": "hessisches-landestheater-marburg-marburg",
    "homepage_final": "https://www.hltm.de/de/",
    "homepage_verified": true,
-   "jobs_url": "https://www.hltm.de/de/de/jobs",
+   "jobs_url": "https://www.hltm.de/de/jobs",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
    "status": "jobs_page_found",
@@ -16673,11 +16673,11 @@
    "id": "staatstheater-meiningen-meiningen",
    "homepage_final": "https://www.staatstheater-meiningen.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.staatstheater-meiningen.de/start/seiten/das-staatstheater-meiningen-sucht.html",
+   "jobs_url": "https://www.staatstheater-meiningen.de/seiten/das-staatstheater-meiningen-sucht.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Stellenangebote')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Theater Meißen",
@@ -17015,13 +17015,13 @@
    ],
    "in_top100": false,
    "id": "theater-der-nacht-northeim",
-   "homepage_final": "https://theater-der-nacht.de/.within.website/?redir=https%3A%2F%2Ftheater-der-nacht.de%2F",
-   "homepage_verified": false,
+   "homepage_final": "https://theater-der-nacht.de/",
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater Eurodistrict BAden ALsace",
@@ -17190,11 +17190,11 @@
    "id": "schleswig-holsteinisches-landestheater-und-sinfonieorchester",
    "homepage_final": "https://www.sh-landestheater.de/start/index.html",
    "homepage_verified": true,
-   "jobs_url": "https://www.sh-landestheater.de/start/seiten/karriere.html",
+   "jobs_url": "https://www.sh-landestheater.de/seiten/karriere.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Karriere')",
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Kammeroper Schloss Rheinsberg",
@@ -17365,8 +17365,8 @@
    "jobs_url": "https://www.selb.de/stellenangebote",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Stellenangebote')",
-   "status": "jobs_page_error",
-   "note": "job link leads to an untrusted site: mein-check-in.de"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "neue Bühne Senftenberg",
