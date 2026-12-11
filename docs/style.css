@@ -46,3 +46,20 @@ table.venues { width: 100%; border-collapse: collapse; font-size: .92rem; backgr
 .prose { max-width: 720px; padding-bottom: 40px; }
 .prose h2 { margin-top: 28px; }
 code { background: var(--line); padding: 1px 5px; border-radius: 4px; }
+
+/* area / type chips */
+.facets { margin: 4px 0 6px; }
+.facet-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.facet-label { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); width: 44px; }
+.chip { border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 14px; padding: 3px 10px;
+  font: inherit; font-size: .85rem; cursor: pointer; }
+.chip .n { color: var(--muted); font-size: .78rem; }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chip.on .n { color: #fff; opacity: .85; }
+.chip.clear { border-style: dashed; color: var(--muted); }
+.badge.area { background: transparent; border: 1px solid var(--accent-soft); }
+.badge.kind { background: var(--line); color: var(--fg); }
+.since { color: var(--muted); }
+.venue-group { margin-bottom: 14px; }
+.venue-head { font-weight: 600; margin: 10px 0 4px; }
+.venue-head a { color: var(--fg); }

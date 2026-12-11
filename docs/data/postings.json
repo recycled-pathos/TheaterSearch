@@ -1,5 +1,30 @@
 {
 "updated": "2026-12-11T19:55:55+00:00",
+"labels": {
+"areas": {
+"technical": "Stage & technical",
+"workshops": "Costume, make-up & workshops",
+"artistic": "Ensemble, dance & music",
+"direction": "Direction, dramaturgy & design",
+"production": "Production & company office",
+"outreach": "Education & outreach",
+"communication": "Communication & marketing",
+"admin": "Administration & management",
+"service": "Front of house & service",
+"other": "Other"
+},
+"kinds": {
+"apprenticeship": "Apprenticeship (Ausbildung)",
+"internship": "Internship / Hospitanz",
+"volunteer": "FSJ / BFD",
+"student": "Student job / Minijob",
+"parttime": "Part-time",
+"fulltime": "Full-time",
+"temporary": "Temporary / cover",
+"opencall": "Open call",
+"unsolicited": "Unsolicited application"
+}
+},
 "postings": [
 {
 "venue_id": "deutsches-theater-goettingen-goettingen",
@@ -14,7 +39,13 @@
 "first_seen": "2026-12-11",
 "found_at": "2026-12-11T19:55:55+00:00",
 "likely_job": true,
-"still_listed": true
+"still_listed": true,
+"areas": [
+"other"
+],
+"kinds": [
+"apprenticeship"
+]
 },
 {
 "venue_id": "deutsches-theater-goettingen-goettingen",
@@ -28,8 +59,12 @@
 "url": "https://www.dt-goettingen.de/haus/karriere",
 "first_seen": "2026-12-11",
 "found_at": "2026-12-11T19:55:55+00:00",
-"likely_job": true,
-"still_listed": true
+"likely_job": false,
+"still_listed": true,
+"areas": [
+"workshops"
+],
+"kinds": []
 },
 {
 "venue_id": "deutsches-theater-goettingen-goettingen",
@@ -43,8 +78,14 @@
 "url": "https://www.dt-goettingen.de/haus/karriere",
 "first_seen": "2026-12-11",
 "found_at": "2026-12-11T19:55:55+00:00",
-"likely_job": true,
-"still_listed": true
+"likely_job": false,
+"still_listed": true,
+"areas": [
+"other"
+],
+"kinds": [
+"apprenticeship"
+]
 },
 {
 "venue_id": "deutsches-theater-goettingen-goettingen",
@@ -58,8 +99,12 @@
 "url": "https://www.dt-goettingen.de/haus/karriere",
 "first_seen": "2026-12-11",
 "found_at": "2026-12-11T19:55:55+00:00",
-"likely_job": true,
-"still_listed": true
+"likely_job": false,
+"still_listed": true,
+"areas": [
+"other"
+],
+"kinds": []
 }
 ]
 }

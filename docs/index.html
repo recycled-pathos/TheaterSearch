@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bühnenjobs – new job postings at German theatres</title>
+<title>Bühnenjobs – job postings at German theatres</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <h1>Bühnenjobs <span class="sub">new postings at German theatres &amp; performance spaces</span></h1>
+    <h1>Bühnenjobs <span class="sub">job postings at German theatres &amp; performance spaces</span></h1>
     <p class="meta" id="meta">Loading…</p>
     <nav class="tabs" role="tablist">
       <button role="tab" data-tab="postings" aria-selected="true">New postings</button>
+      <button role="tab" data-tab="current" aria-selected="false">Current listings <span id="current-count"></span></button>
       <button role="tab" data-tab="venues" aria-selected="false">Venues <span id="venue-count"></span></button>
       <button role="tab" data-tab="about" aria-selected="false">About</button>
     </nav>
@@ -20,9 +21,10 @@
 </header>
 
 <main class="wrap">
+  <!-- New postings: items that appeared since the previous check, grouped by day -->
   <section id="tab-postings" class="tab">
-    <form class="filters" id="pf" onsubmit="return false">
-      <input type="search" id="p-q" placeholder="Search title, venue, city…" aria-label="Search postings">
+    <form class="filters" onsubmit="return false">
+      <input type="search" id="p-q" placeholder="Search title, venue, city…" aria-label="Search new postings">
       <select id="p-days" aria-label="Time range">
         <option value="1">Last 24 hours</option>
         <option value="3">Last 3 days</option>
@@ -36,8 +38,27 @@
       <label class="check"><input type="checkbox" id="p-likely" checked> Likely jobs only</label>
       <label class="check"><input type="checkbox" id="p-open"> Still listed only</label>
     </form>
+    <div class="facets" id="p-facets"></div>
     <p class="count" id="p-count"></p>
     <div id="postings"></div>
+  </section>
+
+  <!-- Current listings: everything on the watched job pages right now -->
+  <section id="tab-current" class="tab" hidden>
+    <form class="filters" onsubmit="return false">
+      <input type="search" id="c-q" placeholder="Search title, venue, city…" aria-label="Search current listings">
+      <select id="c-sort" aria-label="Sort">
+        <option value="venue">By city &amp; venue</option>
+        <option value="newest">Newest first</option>
+      </select>
+      <select id="c-state" aria-label="State"><option value="">All states</option></select>
+      <select id="c-city" aria-label="City"><option value="">All cities</option></select>
+      <select id="c-type" aria-label="Venue type"><option value="">All venue types</option></select>
+      <label class="check"><input type="checkbox" id="c-likely" checked> Likely jobs only</label>
+    </form>
+    <div class="facets" id="c-facets"></div>
+    <p class="count" id="c-count"></p>
+    <div id="current"></div>
   </section>
 
   <section id="tab-venues" class="tab" hidden>
@@ -65,13 +86,17 @@
   <section id="tab-about" class="tab prose" hidden>
     <h2>How it works</h2>
     <p>Twice a day a GitHub Action loads the job page of every venue in the list, extracts the postings
-      (links, headings, PDFs, applicant-system feeds) and compares them with the previous check. Anything that was not
-      there before appears under <em>New postings</em> with the date it was first seen.</p>
+      (links, headings, PDFs, applicant-system feeds) and compares them with the previous check.</p>
     <ul>
-      <li><strong>Likely jobs only</strong> hides new items that do not look like a job (e.g. a new show teaser on a page
-        that mixes jobs and news). Untick it to see every change.</li>
-      <li><strong>Still listed</strong> means the item was on the page at the most recent successful check.</li>
-      <li>The first check of a page is a baseline: postings that were already online then are not shown as new.</li>
+      <li><strong>New postings</strong> lists items that were not there at the previous check, by the day they were
+        first seen. The first check of a page is a baseline, so postings already online then are not shown as new.</li>
+      <li><strong>Current listings</strong> lists everything on the watched job pages at their latest successful check.
+        "Listed since at least" means it was already there when that page was first checked.</li>
+      <li><strong>Likely jobs only</strong> hides items that do not look like a job, such as section headings or show
+        teasers on pages that mix jobs and news. Untick it to see everything.</li>
+      <li><strong>Area</strong> and <strong>Type</strong> are worked out from the posting title, so they are a guide,
+        not a guarantee. A posting can be in several areas, and untagged ones are under "Other". Within a row the
+        chips combine with "or"; across rows with "and".</li>
       <li>Highlighted rows were found since your last visit.</li>
     </ul>
     <h2>The venue list</h2>
@@ -84,16 +109,6 @@
     <p>Missing a venue, or a wrong job page? See the README in the repository.</p>
   </section>
 </main>
-
-<template id="posting-row">
-  <article class="post">
-    <div class="post-main">
-      <a class="title" target="_blank" rel="noopener"></a>
-      <div class="sub"><a class="venue" target="_blank" rel="noopener"></a> · <span class="city"></span>
-        <span class="badge type"></span><span class="badge gone" hidden>no longer listed</span></div>
-    </div>
-  </article>
-</template>
 
 <script src="app.js"></script>
 </body>

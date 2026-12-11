@@ -30,6 +30,7 @@ import yaml
 
 from scraper.common import FetchError, abs_links, clean_text, fetch, host, norm_url, site_root, soup
 from scraper.discover import ATS_VENDOR
+from scraper import categorize
 
 ROOT = Path(__file__).resolve().parent.parent
 VENUES = ROOT / "docs" / "data" / "venues.json"
@@ -37,6 +38,7 @@ JOBBOARDS = ROOT / "data" / "jobboards.yaml"
 STATE = ROOT / "data" / "state.json"
 POSTINGS = ROOT / "docs" / "data" / "postings.json"
 STATUS = ROOT / "docs" / "data" / "status.json"
+CURRENT = ROOT / "docs" / "data" / "current.json"
 POSTING_DAYS = 120
 FORGET_DAYS = 60
 PER_HOST_DELAY = 1.5
@@ -161,6 +163,15 @@ def personio_items(url: str) -> dict[str, dict] | None:
     return items
 
 
+def classify(title: str, url: str, page_url: str) -> dict:
+    """likely_job from the title, plus job areas and job types. (The URL is not used: links such as
+    'Seite drucken' on a /jobs page would otherwise count.)"""
+    likely = bool(LIKELY_JOB.search(title))
+    if categorize.generic(title):
+        likely = False
+    return {"likely_job": likely, "areas": categorize.area(title), "kinds": categorize.kind(title)}
+
+
 def safe_link(url: str, t: dict) -> str:
     """Only link to the venue's own site or a known applicant system; otherwise to the (verified) job page."""
     h = host(url)
@@ -225,6 +236,8 @@ def main():
     ap.add_argument("--only", help="only pages whose venue name contains this text")
     ap.add_argument("--workers", type=int, default=16)
     ap.add_argument("--dry-run", action="store_true", help="print extracted items, write nothing")
+    ap.add_argument("--rebuild", action="store_true",
+                    help="fetch nothing: regenerate the website data from data/state.json (e.g. after changing categories)")
     args = ap.parse_args()
 
     today = date.today().isoformat()
@@ -246,15 +259,17 @@ def main():
                 time.sleep(PER_HOST_DELAY)
             results[t["id"]] = check_one(t)
 
-    with ThreadPoolExecutor(args.workers) as ex:
-        list(ex.map(run_host, by_host.values()))
+    if not args.rebuild:
+        with ThreadPoolExecutor(args.workers) as ex:
+            list(ex.map(run_host, by_host.values()))
 
     if args.dry_run:
         for t in targets:
             items, err = results[t["id"]]
             print(f"== {t['name']}  {t['jobs_url']}  {err or ''}")
             for k, it in (items or {}).items():
-                print(("  * " if LIKELY_JOB.search(it["text"] + " " + it["url"]) else "    ") + it["text"][:110])
+                c = classify(it["text"], it["url"], t["jobs_url"])
+                print(("  * " if c["likely_job"] else "    ") + it["text"][:90] + f"  {c['areas']} {c['kinds']}")
         return
 
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
@@ -262,8 +277,11 @@ def main():
     known_post = {(p["venue_id"], p["key"]) for p in postings}
     status = {}
     new_count = 0
+    if args.rebuild:
+        status = json.loads(STATUS.read_text(encoding="utf-8"))["pages"] if STATUS.exists() else {}
+        now = json.loads(STATUS.read_text(encoding="utf-8"))["updated"] if STATUS.exists() else now
 
-    for t in targets:
+    for t in ([] if args.rebuild else targets):
         vid = t["id"]
         items, err = results[vid]
         st = state.setdefault(vid, {"items": {}, "baseline": None, "errors": 0})
@@ -301,7 +319,6 @@ def main():
                         "venue_id": vid, "venue": t["name"], "city": t.get("city"), "state": t.get("state"),
                         "type": t.get("type"), "jobs_url": t["jobs_url"], "key": key, "title": it["text"],
                         "url": safe_link(it["url"], t), "first_seen": today, "found_at": now,
-                        "likely_job": bool(LIKELY_JOB.search(it["text"] + " " + it["url"])),
                     })
             cutoff = (date.today() - timedelta(days=FORGET_DAYS)).isoformat()
             st["items"] = {k: x for k, x in st["items"].items() if x["last_seen"] >= cutoff}
@@ -312,16 +329,39 @@ def main():
     cutoff = (date.today() - timedelta(days=POSTING_DAYS)).isoformat()
     postings = [p for p in postings if p["first_seen"] >= cutoff]
     postings.sort(key=lambda p: (p["found_at"], p["venue"]), reverse=True)
-    # still open? (item seen in the latest successful check of its page)
+    # still open? (item seen in the latest successful check of its page); classification is recomputed every run
+    # so that improved rules also apply to older postings
     for p in postings:
         it = state.get(p["venue_id"], {}).get("items", {}).get(p["key"])
         p["still_listed"] = bool(it and it.get("last_seen_at") == state[p["venue_id"]].get("last_ok"))
+        p.update(classify(p["title"], p["url"], p["jobs_url"]))
+
+    # all postings currently on the watched pages (from each page's latest successful check)
+    current = []
+    for t in targets:
+        st = state.get(t["id"])
+        if not st or not st.get("last_ok"):
+            continue
+        for key, it in st["items"].items():
+            if it.get("last_seen_at") != st["last_ok"]:
+                continue
+            current.append({
+                "venue_id": t["id"], "venue": t["name"], "city": t.get("city"), "state": t.get("state"),
+                "type": t.get("type"), "jobs_url": t["jobs_url"], "key": key, "title": it["text"],
+                "url": safe_link(it["url"], t), "first_seen": it["first_seen"],
+                "since_baseline": it["first_seen"] == st.get("baseline"),   # was already there at the first check
+                "page_failing": st.get("errors", 0) > 0, **classify(it["text"], it["url"], t["jobs_url"]),
+            })
+    current.sort(key=lambda c: ((c["city"] or "~").lower(), c["venue"].lower(), c["title"].lower()))
 
     STATE.parent.mkdir(parents=True, exist_ok=True)
     POSTINGS.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    POSTINGS.write_text(json.dumps({"updated": now, "postings": postings}, ensure_ascii=False, indent=0), encoding="utf-8")
+    POSTINGS.write_text(json.dumps({"updated": now, "labels": categorize.LABELS, "postings": postings},
+                                   ensure_ascii=False, indent=0), encoding="utf-8")
     STATUS.write_text(json.dumps({"updated": now, "pages": status}, ensure_ascii=False, indent=0), encoding="utf-8")
+    CURRENT.write_text(json.dumps({"updated": now, "labels": categorize.LABELS, "listings": current},
+                                  ensure_ascii=False, indent=0), encoding="utf-8")
     ok = sum(1 for s in status.values() if s["errors"] == 0)
     print(f"checked {len(targets)} pages, {ok} ok, {len(targets) - ok} failing, {new_count} new items")
 

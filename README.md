@@ -47,8 +47,24 @@ Venue data © Wikidata contributors (CC0) and © OpenStreetMap contributors (ODb
 * The first check of a page is a baseline, so nothing on it is reported as new.
 * A failed fetch, or a page that suddenly yields nothing, keeps the old snapshot. That prevents a flood of false
   "new" items when a site recovers.
-* `likely_job` marks items that look like jobs, for example `(m/w/d)`, Assistenz, Technik, Praktikum, FSJ or
-  Ausschreibung. The website shows only those by default.
+* `likely_job` marks items whose title looks like a job, for example `(m/w/d)`, Assistenz, Technik, Praktikum, FSJ
+  or Ausschreibung. Section headings ("Offene Stellen"), job-ad sub-headings ("Ihre Aufgaben") and application
+  links ("Zum Bewerbungsportal") are excluded. The website shows only likely jobs by default.
+* `docs/data/current.json` lists everything on the watched pages at their latest successful check. It feeds the
+  **Current listings** tab.
+
+## Categories
+
+`scraper/categorize.py` tags each posting from its title with:
+
+* **Areas:** Stage & technical; Costume, make-up & workshops; Ensemble, dance & music; Direction, dramaturgy &
+  design; Production & company office; Education & outreach; Communication & marketing; Administration &
+  management; Front of house & service. Anything else is Other.
+* **Types:** Apprenticeship, Internship/Hospitanz, FSJ/BFD, Student job/Minijob, Part-time, Full-time,
+  Temporary/cover, Open call, Unsolicited application.
+
+These are keyword rules, so treat them as a guide. After changing them, run `python -m scraper.check --rebuild`
+to re-tag everything without fetching any page.
 
 ## Fixing or adding venues
 
