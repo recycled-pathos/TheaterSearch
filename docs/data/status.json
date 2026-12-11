@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11T19:55:55+00:00",
+"updated": "2026-12-11T20:37:26+00:00",
 "pages": {
 "theater-aachen-aachen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -11,8 +11,8 @@
 "current": 8
 },
 "augsburger-puppenkiste-augsburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -20,8 +20,8 @@
 "current": 2
 },
 "parktheater-im-kurhaus-goeggingen-augsburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -29,8 +29,8 @@
 "current": 2
 },
 "buergerhaus-bergischer-loewe-bergisch-gladbach": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -38,8 +38,8 @@
 "current": 1
 },
 "admiralspalast-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 19,
@@ -47,8 +47,8 @@
 "current": 19
 },
 "akademie-der-kuenste-hanseatenweg-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 16,
@@ -56,8 +56,8 @@
 "current": 16
 },
 "astrid-lindgren-buehne-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 17,
@@ -65,8 +65,8 @@
 "current": 17
 },
 "ballhaus-naunynstrasse-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -74,8 +74,8 @@
 "current": 9
 },
 "bar-jeder-vernunft-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -83,8 +83,8 @@
 "current": 6
 },
 "bat-studiotheater-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -92,8 +92,8 @@
 "current": 1
 },
 "berliner-ensemble-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -101,8 +101,8 @@
 "current": 4
 },
 "berliner-festspiele-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -110,8 +110,8 @@
 "current": 1
 },
 "bka-theater-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -119,8 +119,8 @@
 "current": 0
 },
 "chamaeleon-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -128,8 +128,8 @@
 "current": 5
 },
 "cirque-du-soleil-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -137,8 +137,8 @@
 "current": 6
 },
 "deutsche-oper-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -146,8 +146,8 @@
 "current": 3
 },
 "deutsches-theater-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 17,
@@ -155,8 +155,8 @@
 "current": 17
 },
 "die-wuehlmaeuse-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -164,8 +164,8 @@
 "current": 4
 },
 "friedrichstadt-palast-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 26,
@@ -173,8 +173,8 @@
 "current": 26
 },
 "gemeinschaftshaus-gropiusstadt-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 21,
@@ -182,8 +182,8 @@
 "current": 21
 },
 "grips-theater-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -191,8 +191,8 @@
 "current": 3
 },
 "hau-hebbel-am-ufer-hau-1-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -200,8 +200,8 @@
 "current": 6
 },
 "haus-der-kulturen-der-welt-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -209,8 +209,8 @@
 "current": 2
 },
 "heimathafen-neukoelln-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -218,8 +218,8 @@
 "current": 1
 },
 "huxleys-neue-welt-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -227,8 +227,8 @@
 "current": 1
 },
 "jugendtheaterwerkstatt-spandau-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -236,8 +236,8 @@
 "current": 3
 },
 "junges-tanzhaus-berlin-tanzzeit-e-v-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -245,8 +245,8 @@
 "current": 0
 },
 "kabarett-theater-distel-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -254,8 +254,8 @@
 "current": 0
 },
 "komische-oper-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 14,
@@ -263,8 +263,8 @@
 "current": 14
 },
 "komoedie-am-kurfuerstendamm-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -272,8 +272,8 @@
 "current": 0
 },
 "luftschloss-tempelhofer-feld-atze-musiktheater-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -281,8 +281,8 @@
 "current": 0
 },
 "maxim-gorki-theater-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -290,8 +290,8 @@
 "current": 2
 },
 "neukoellner-oper-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -299,8 +299,8 @@
 "current": 4
 },
 "prime-time-theater-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -308,8 +308,8 @@
 "current": 2
 },
 "radialsystem-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -317,8 +317,8 @@
 "current": 0
 },
 "renaissance-theater-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -326,8 +326,8 @@
 "current": 0
 },
 "schaubuehne-am-lehniner-platz-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -335,8 +335,8 @@
 "current": 5
 },
 "silent-green-kulturquartier-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -344,8 +344,8 @@
 "current": 0
 },
 "sophiens-le-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -353,8 +353,8 @@
 "current": 13
 },
 "spreehalle-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -362,8 +362,8 @@
 "current": 2
 },
 "staatsballett-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -371,8 +371,8 @@
 "current": 6
 },
 "staatsoper-unter-den-linden-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 23,
@@ -380,8 +380,8 @@
 "current": 23
 },
 "tatwerk-performative-forschung-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -389,8 +389,8 @@
 "current": 3
 },
 "td-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -398,8 +398,8 @@
 "current": 5
 },
 "theater-an-der-parkaue-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 11,
@@ -407,8 +407,8 @@
 "current": 11
 },
 "theater-im-delphi-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -416,8 +416,8 @@
 "current": 0
 },
 "theater-im-keller-berlin-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -425,8 +425,8 @@
 "current": 0
 },
 "theater-im-palais-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -434,8 +434,8 @@
 "current": 2
 },
 "theater-strahl-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -443,8 +443,8 @@
 "current": 1
 },
 "theater-thikwa-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -452,8 +452,8 @@
 "current": 2
 },
 "theaterhaus-berlin-mitte-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -461,8 +461,8 @@
 "current": 2
 },
 "tipi-am-kanzleramt-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -470,8 +470,8 @@
 "current": 5
 },
 "uferstudios-fuer-zeitgenoessischen-tanz-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -479,8 +479,8 @@
 "current": 1
 },
 "villa-elisabeth-st-elisabeth-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -488,8 +488,8 @@
 "current": 3
 },
 "volksbuehne-am-rosa-luxemburg-platz-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -497,8 +497,8 @@
 "current": 2
 },
 "wintergarten-variete-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -506,8 +506,8 @@
 "current": 7
 },
 "buehnen-und-orchester-der-stadt-bielefeld-bielefeld": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 48,
@@ -515,8 +515,8 @@
 "current": 48
 },
 "theater-bielefeld-bielefeld": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 48,
@@ -524,8 +524,8 @@
 "current": 48
 },
 "bola-haus-der-kulturen-bochum": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -533,8 +533,8 @@
 "current": 10
 },
 "ruhrtriennale-bochum": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -542,8 +542,8 @@
 "current": 1
 },
 "schauspielhaus-bochum-bochum": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -551,8 +551,8 @@
 "current": 13
 },
 "starlight-express-gmbh-bochum": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -560,8 +560,8 @@
 "current": 5
 },
 "haus-der-springmaus-bonn": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 35,
@@ -569,8 +569,8 @@
 "current": 35
 },
 "pantheon-theater-bonn": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -578,8 +578,8 @@
 "current": 0
 },
 "theater-bonn-bonn": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 32,
@@ -587,8 +587,8 @@
 "current": 32
 },
 "brunsviga-kulturzentrum-braunschweig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -596,8 +596,8 @@
 "current": 1
 },
 "komoedie-am-altstadtmarkt-braunschweig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -605,8 +605,8 @@
 "current": 2
 },
 "staatstheater-braunschweig-braunschweig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -614,8 +614,8 @@
 "current": 13
 },
 "schnuerschuh-theater-bremen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -623,8 +623,8 @@
 "current": 0
 },
 "schwankhalle-bremen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -632,8 +632,8 @@
 "current": 0
 },
 "theater-bremen-bremen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -641,8 +641,8 @@
 "current": 9
 },
 "stadttheater-bremerhaven-bremerhaven": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 37,
@@ -650,8 +650,8 @@
 "current": 37
 },
 "die-theater-chemnitz-chemnitz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 11,
@@ -659,8 +659,8 @@
 "current": 11
 },
 "gladhouse-cottbus": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -668,8 +668,8 @@
 "current": 7
 },
 "staatstheater-cottbus-cottbus": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -677,8 +677,8 @@
 "current": 3
 },
 "centralstation-darmstadt-darmstadt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -686,8 +686,8 @@
 "current": 8
 },
 "hoffart-theater-darmstadt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -695,8 +695,8 @@
 "current": 1
 },
 "kikeriki-theater-darmstadt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -704,8 +704,8 @@
 "current": 1
 },
 "staatstheater-darmstadt-darmstadt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -713,8 +713,8 @@
 "current": 0
 },
 "theater-dortmund-dortmund": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -722,8 +722,8 @@
 "current": 10
 },
 "theater-im-depot-dortmund": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -731,8 +731,8 @@
 "current": 0
 },
 "boulevardtheater-dresden-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -740,8 +740,8 @@
 "current": 6
 },
 "comoedie-dresden-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -749,8 +749,8 @@
 "current": 7
 },
 "hellerau-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -758,8 +758,8 @@
 "current": 5
 },
 "institut-francais-dresden-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -767,8 +767,8 @@
 "current": 3
 },
 "projekttheater-dresden-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 15,
@@ -776,8 +776,8 @@
 "current": 15
 },
 "semperoper-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -785,8 +785,8 @@
 "current": 6
 },
 "societaetstheater-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -794,8 +794,8 @@
 "current": 3
 },
 "staatsoperette-dresden-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -803,8 +803,8 @@
 "current": 1
 },
 "staatsschauspiel-dresden-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 14,
@@ -812,8 +812,8 @@
 "current": 14
 },
 "tjg-theater-junge-generation-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -821,8 +821,8 @@
 "current": 0
 },
 "zentralwerk-dresden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -830,8 +830,8 @@
 "current": 2
 },
 "theater-duisburg-duisburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -839,8 +839,8 @@
 "current": 8
 },
 "asphalt-festival-duesseldorf": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -848,8 +848,8 @@
 "current": 2
 },
 "d-haus-duesseldorfer-schauspielhaus-duesseldorf": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -857,8 +857,8 @@
 "current": 12
 },
 "deutsche-oper-am-rhein-duesseldorf": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 41,
@@ -866,8 +866,8 @@
 "current": 41
 },
 "fft-duesseldorf-duesseldorf": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 15,
@@ -875,8 +875,8 @@
 "current": 15
 },
 "tanzhaus-nrw-duesseldorf": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -884,8 +884,8 @@
 "current": 7
 },
 "theater-an-der-koe-duesseldorf": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -893,8 +893,8 @@
 "current": 3
 },
 "schauspielhaus-erfurt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -902,8 +902,8 @@
 "current": 1
 },
 "theater-erfurt-erfurt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -911,8 +911,8 @@
 "current": 10
 },
 "theater-waidspeicher-erfurt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -920,8 +920,8 @@
 "current": 10
 },
 "e-werk-erlangen-erlangen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -929,8 +929,8 @@
 "current": 3
 },
 "experimentiertheater-erlangen-erlangen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -938,8 +938,8 @@
 "current": 5
 },
 "pact-zollverein-essen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -947,8 +947,8 @@
 "current": 7
 },
 "tup-theater-und-philharmonie-essen-essen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 15,
@@ -956,8 +956,8 @@
 "current": 15
 },
 "zeche-carl-essen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -965,8 +965,8 @@
 "current": 1
 },
 "alte-oper-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -974,8 +974,8 @@
 "current": 1
 },
 "batschkapp-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -983,8 +983,8 @@
 "current": 10
 },
 "brotfabrik-frankfurt-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -992,8 +992,8 @@
 "current": 0
 },
 "internationales-theater-frankfurt-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1001,8 +1001,8 @@
 "current": 1
 },
 "kuenstlerhaus-mousonturm-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1010,8 +1010,8 @@
 "current": 5
 },
 "neues-theater-hoechst-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1019,8 +1019,8 @@
 "current": 0
 },
 "oper-frankfurt-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -1028,8 +1028,8 @@
 "current": 7
 },
 "schauspiel-frankfurt-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 24,
@@ -1037,8 +1037,8 @@
 "current": 24
 },
 "the-english-theatre-frankfurt-frankfurt-am-main": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1046,8 +1046,8 @@
 "current": 5
 },
 "e-werk-freiburg-freiburg-im-breisgau": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1055,8 +1055,8 @@
 "current": 1
 },
 "theater-freiburg-freiburg-im-breisgau": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1064,8 +1064,8 @@
 "current": 2
 },
 "wallgraben-theater-freiburg-im-breisgau": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -1073,8 +1073,8 @@
 "current": 10
 },
 "comoedie-fuerth-fuerth": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -1082,8 +1082,8 @@
 "current": 7
 },
 "musiktheater-im-revier-gelsenkirchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -1091,8 +1091,8 @@
 "current": 8
 },
 "theater-altenburg-gera-gera": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1100,8 +1100,8 @@
 "current": 1
 },
 "stadttheater-giessen-giessen-2": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 16,
@@ -1109,8 +1109,8 @@
 "current": 16
 },
 "deutsches-theater-goettingen-goettingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 24,
@@ -1118,8 +1118,8 @@
 "current": 24
 },
 "junges-theater-goettingen-goettingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1127,8 +1127,8 @@
 "current": 5
 },
 "noergelbuff-goettingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -1136,8 +1136,8 @@
 "current": 7
 },
 "theater-guetersloh-guetersloh": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -1145,8 +1145,8 @@
 "current": 12
 },
 "kulturzentrum-pelmke-hagen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1154,8 +1154,8 @@
 "current": 3
 },
 "theater-hagen-hagen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1163,8 +1163,8 @@
 "current": 2
 },
 "neues-theater-thalia-theater-halle-saale": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1172,8 +1172,8 @@
 "current": 2
 },
 "oper-halle-halle-saale": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1181,8 +1181,8 @@
 "current": 2
 },
 "steintor-variete-halle-saale": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1190,8 +1190,8 @@
 "current": 3
 },
 "allee-theater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -1199,8 +1199,8 @@
 "current": 4
 },
 "altonaer-theater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -1208,8 +1208,8 @@
 "current": 10
 },
 "buergerhaus-koralle-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1217,8 +1217,8 @@
 "current": 3
 },
 "buergerhaus-wilhelmsburg-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1226,8 +1226,8 @@
 "current": 3
 },
 "deichtorhallen-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1235,8 +1235,8 @@
 "current": 1
 },
 "deutsches-schauspielhaus-hamburg-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -1244,8 +1244,8 @@
 "current": 10
 },
 "die-hamburgische-staatsoper-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 32,
@@ -1253,8 +1253,8 @@
 "current": 32
 },
 "ernst-deutsch-theater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -1262,8 +1262,8 @@
 "current": 6
 },
 "fabrik-hamburg-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1271,8 +1271,8 @@
 "current": 0
 },
 "hamburger-kammerspiele-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1280,8 +1280,8 @@
 "current": 5
 },
 "hamburger-puppentheater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1289,8 +1289,8 @@
 "current": 2
 },
 "hamburgische-staatsoper-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 32,
@@ -1298,8 +1298,8 @@
 "current": 32
 },
 "harburger-theater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 24,
@@ -1307,8 +1307,8 @@
 "current": 24
 },
 "kampnagel-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -1316,8 +1316,8 @@
 "current": 6
 },
 "kulturpalast-hamburg-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -1325,8 +1325,8 @@
 "current": 9
 },
 "ohnsorg-theater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1334,8 +1334,8 @@
 "current": 5
 },
 "opernloft-im-alten-faehrterminal-altona-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -1343,8 +1343,8 @@
 "current": 6
 },
 "schmidt-hamburg-theater-reeperbahn-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 24,
@@ -1352,8 +1352,8 @@
 "current": 24
 },
 "st-pauli-theater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1361,8 +1361,8 @@
 "current": 2
 },
 "thalia-theater-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -1370,8 +1370,8 @@
 "current": 10
 },
 "the-english-theatre-of-hamburg-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1379,8 +1379,8 @@
 "current": 3
 },
 "the-english-theatre-of-hamburg-hamburg-2": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1388,8 +1388,8 @@
 "current": 3
 },
 "theater-haus-im-park-hamburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 11,
@@ -1397,8 +1397,8 @@
 "current": 11
 },
 "kurhaus-bad-hamm-hamm": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1406,8 +1406,8 @@
 "current": 1
 },
 "brueder-grimm-festspiele-hanau-hanau": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -1415,8 +1415,8 @@
 "current": 9
 },
 "kulturzentrum-faust-hannover": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1424,8 +1424,8 @@
 "current": 3
 },
 "kunstfestspiele-herrenhausen-hannover": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1433,8 +1433,8 @@
 "current": 1
 },
 "staatstheater-hannover-hannover": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -1442,8 +1442,8 @@
 "current": 4
 },
 "tak-hannover": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -1451,8 +1451,8 @@
 "current": 9
 },
 "theater-am-aegi-hannover": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1460,8 +1460,8 @@
 "current": 5
 },
 "karlstorbahnhof-heidelberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1469,8 +1469,8 @@
 "current": 1
 },
 "theater-und-orchester-heidelberg-heidelberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -1478,8 +1478,8 @@
 "current": 13
 },
 "theater-kino-und-konzertsaal-im-augustinum-heidelberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -1487,8 +1487,8 @@
 "current": 7
 },
 "theater-heilbronn-heilbronn": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -1496,8 +1496,8 @@
 "current": 6
 },
 "kulturzentrum-herne-herne": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -1505,8 +1505,8 @@
 "current": 7
 },
 "theater-fuer-niedersachsen-hildesheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1514,8 +1514,8 @@
 "current": 5
 },
 "theaterhaus-hildesheim-hildesheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -1523,8 +1523,8 @@
 "current": 13
 },
 "vier-linden-hildesheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1532,8 +1532,8 @@
 "current": 2
 },
 "theaterhaus-jena-jena": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1541,8 +1541,8 @@
 "current": 3
 },
 "pfalztheater-kaiserslautern": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1550,8 +1550,8 @@
 "current": 1
 },
 "das-sandkorn-karlsruhe": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1559,8 +1559,8 @@
 "current": 2
 },
 "tollhaus-karlsruhe-karlsruhe": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1568,8 +1568,8 @@
 "current": 3
 },
 "ottoneum-kassel": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 30,
@@ -1577,8 +1577,8 @@
 "current": 30
 },
 "pumpe-kiel": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1586,8 +1586,8 @@
 "current": 3
 },
 "theater-kiel-kiel": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -1595,8 +1595,8 @@
 "current": 9
 },
 "kulturfabrik-koblenz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -1604,8 +1604,8 @@
 "current": 8
 },
 "theater-koblenz-koblenz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1613,8 +1613,8 @@
 "current": 5
 },
 "theater-konstanz-konstanz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -1622,8 +1622,8 @@
 "current": 12
 },
 "theater-krefeld-und-moenchengladbach-krefeld": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1631,8 +1631,8 @@
 "current": 1
 },
 "alte-feuerwache-koeln-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1640,8 +1640,8 @@
 "current": 2
 },
 "buehnen-koeln-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 15,
@@ -1649,8 +1649,8 @@
 "current": 15
 },
 "comedia-theater-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -1658,8 +1658,8 @@
 "current": 13
 },
 "freies-werkstatt-theater-koeln-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1667,8 +1667,8 @@
 "current": 0
 },
 "haenneschen-theater-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1676,8 +1676,8 @@
 "current": 2
 },
 "kammeroper-koeln-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -1685,8 +1685,8 @@
 "current": 6
 },
 "orangerie-theater-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1694,8 +1694,8 @@
 "current": 1
 },
 "theater-am-dom-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1703,8 +1703,8 @@
 "current": 0
 },
 "theater-der-keller-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1712,8 +1712,8 @@
 "current": 2
 },
 "theater-im-bauturm-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1721,8 +1721,8 @@
 "current": 1
 },
 "urania-spiegelpalast-am-koelner-zoo-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -1730,8 +1730,8 @@
 "current": 13
 },
 "volksbuehne-am-rudolfplatz-koeln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1739,8 +1739,8 @@
 "current": 0
 },
 "felsenkeller-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -1748,8 +1748,8 @@
 "current": 4
 },
 "krystallpalast-variete-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 20,
@@ -1757,8 +1757,8 @@
 "current": 20
 },
 "leipziger-pfeffermuehle-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1766,8 +1766,8 @@
 "current": 0
 },
 "lofft-das-theater-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1775,8 +1775,8 @@
 "current": 5
 },
 "nato-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 15,
@@ -1784,8 +1784,8 @@
 "current": 15
 },
 "oper-leipzig-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 27,
@@ -1793,8 +1793,8 @@
 "current": 27
 },
 "schaubuehne-lindenfels-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1802,8 +1802,8 @@
 "current": 2
 },
 "schauspiel-leipzig-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -1811,8 +1811,8 @@
 "current": 3
 },
 "theater-der-jungen-welt-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -1820,8 +1820,8 @@
 "current": 12
 },
 "werk-2-leipzig": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -1829,8 +1829,8 @@
 "current": 8
 },
 "kulturzentrum-dashaus-ludwigshafen-am-rhein": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1838,8 +1838,8 @@
 "current": 0
 },
 "prinzregenten-theater-ludwigshafen-am-rhein": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1847,8 +1847,8 @@
 "current": 1
 },
 "theater-luebeck-luebeck": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -1856,8 +1856,8 @@
 "current": 9
 },
 "heinz-hilpert-theater-luenen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 21,
@@ -1865,8 +1865,8 @@
 "current": 21
 },
 "puppentheater-magdeburg-magdeburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -1874,8 +1874,8 @@
 "current": 12
 },
 "theater-magdeburg-magdeburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 17,
@@ -1883,8 +1883,8 @@
 "current": 17
 },
 "frankfurter-hof-mainz-mainz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 42,
@@ -1892,8 +1892,8 @@
 "current": 42
 },
 "staatstheater-mainz-mainz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 40,
@@ -1901,8 +1901,8 @@
 "current": 40
 },
 "staatstheater-mainz-mainz-2": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 40,
@@ -1910,8 +1910,8 @@
 "current": 40
 },
 "capitol-mannheim-mannheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -1919,8 +1919,8 @@
 "current": 2
 },
 "ntm-nationaltheater-mannheim-mannheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 64,
@@ -1928,8 +1928,8 @@
 "current": 64
 },
 "oststadt-theater-mannheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -1937,8 +1937,8 @@
 "current": 5
 },
 "schlosstheater-moers-moers": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -1946,8 +1946,8 @@
 "current": 1
 },
 "ringlokschuppen-ruhr-muelheim-an-der-ruhr": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -1955,8 +1955,8 @@
 "current": 12
 },
 "bahnwaerter-thiel-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1964,8 +1964,8 @@
 "current": 0
 },
 "deutsches-theater-muenchen-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -1973,8 +1973,8 @@
 "current": 9
 },
 "einstein-kultur-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -1982,8 +1982,8 @@
 "current": 0
 },
 "gasteig-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 51,
@@ -1991,17 +1991,17 @@
 "current": 51
 },
 "gaertnerplatztheater-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
 "last_ok": "2026-12-11T19:55:55+00:00",
-"errors": 0,
-"error": null,
+"errors": 1,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='www.gaertnerplatztheater.de', port=443): Max retries exceeded with url: /de/seiten/jobs.html (Caused by ConnectTimeoutError(<HTTPSConn",
 "items": 7,
 "baseline": "2026-12-11",
-"current": 7
+"current": null
 },
 "komoedie-im-bayerischen-hof-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2009,8 +2009,8 @@
 "current": 1
 },
 "muffatwerk-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2018,8 +2018,8 @@
 "current": 3
 },
 "muenchner-kammerspiele-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 25,
@@ -2027,8 +2027,8 @@
 "current": 25
 },
 "muenchner-volkstheater-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2036,8 +2036,8 @@
 "current": 3
 },
 "residenztheater-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -2045,8 +2045,8 @@
 "current": 8
 },
 "schauburg-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2054,8 +2054,8 @@
 "current": 5
 },
 "showpalast-muenchen-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2063,8 +2063,8 @@
 "current": 1
 },
 "theaterakademie-august-everding-muenchen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -2072,8 +2072,8 @@
 "current": 0
 },
 "theater-im-pumpenhaus-muenster": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -2081,8 +2081,8 @@
 "current": 6
 },
 "theater-muenster-muenster": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -2090,8 +2090,8 @@
 "current": 8
 },
 "wolfgang-borchert-theater-muenster": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -2099,8 +2099,8 @@
 "current": 8
 },
 "das-rheinische-landestheater-neuss-neuss": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2108,8 +2108,8 @@
 "current": 5
 },
 "rote-buehne-nuernberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2117,8 +2117,8 @@
 "current": 3
 },
 "staatstheater-nuernberg-nuernberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 20,
@@ -2126,8 +2126,8 @@
 "current": 20
 },
 "theater-mummpitz-im-kachelbau-nuernberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2135,8 +2135,8 @@
 "current": 2
 },
 "theater-pfuetze-nuernberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2144,8 +2144,8 @@
 "current": 4
 },
 "theater-oberhausen-oberhausen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2153,8 +2153,8 @@
 "current": 5
 },
 "kulturetage-oldenburg-oldenburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -2162,8 +2162,8 @@
 "current": 8
 },
 "oldenburgisches-staatstheater-oldenburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2171,8 +2171,8 @@
 "current": 4
 },
 "theater-osnabrueck-osnabrueck": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2180,8 +2180,8 @@
 "current": 5
 },
 "paderhalle-paderborn": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2189,8 +2189,8 @@
 "current": 5
 },
 "theater-paderborn-paderborn": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -2198,8 +2198,8 @@
 "current": 8
 },
 "kulturhaus-osterfeld-pforzheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2207,8 +2207,8 @@
 "current": 3
 },
 "theater-pforzheim-pforzheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -2216,8 +2216,8 @@
 "current": 10
 },
 "fabrik-potsdam-potsdam": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2225,8 +2225,8 @@
 "current": 3
 },
 "hans-otto-theater-potsdam": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 9,
@@ -2234,8 +2234,8 @@
 "current": 9
 },
 "t-werk-potsdam": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2243,8 +2243,8 @@
 "current": 2
 },
 "waschhaus-potsdam-ggmbh-potsdam": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2252,8 +2252,8 @@
 "current": 3
 },
 "altstadtschmiede-recklinghausen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2261,8 +2261,8 @@
 "current": 2
 },
 "ruhrfestspiele-recklinghausen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2270,8 +2270,8 @@
 "current": 3
 },
 "staatstheater-regensburg-regensburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 14,
@@ -2279,8 +2279,8 @@
 "current": 14
 },
 "staatstheater-regensburg-regensburg-2": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 14,
@@ -2288,8 +2288,8 @@
 "current": 14
 },
 "theater-reutlingen-die-tonne-reutlingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2297,8 +2297,8 @@
 "current": 1
 },
 "volkstheater-rostock-rostock": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -2306,8 +2306,8 @@
 "current": 10
 },
 "achteinhalb-saarbruecken": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2315,8 +2315,8 @@
 "current": 5
 },
 "saarlaendisches-staatstheater-saarbruecken": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -2324,8 +2324,8 @@
 "current": 7
 },
 "apollo-theater-siegen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -2333,8 +2333,8 @@
 "current": 12
 },
 "theater-und-konzerthaus-solingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -2342,8 +2342,8 @@
 "current": 12
 },
 "die-staatstheater-stuttgart-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -2351,8 +2351,8 @@
 "current": 6
 },
 "forum-theater-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2360,8 +2360,8 @@
 "current": 4
 },
 "friedrichsbau-variete-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2369,8 +2369,8 @@
 "current": 4
 },
 "jes-junges-ensemble-stuttgart-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 39,
@@ -2378,8 +2378,8 @@
 "current": 39
 },
 "renitenztheater-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2387,8 +2387,8 @@
 "current": 3
 },
 "schauspiel-stuttgart-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -2396,8 +2396,8 @@
 "current": 12
 },
 "schauspielbuehnen-in-stuttgart-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2405,8 +2405,8 @@
 "current": 4
 },
 "theater-der-altstadt-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2414,8 +2414,8 @@
 "current": 4
 },
 "theater-rampe-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2423,8 +2423,8 @@
 "current": 2
 },
 "theaterhaus-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2432,8 +2432,8 @@
 "current": 3
 },
 "treffpunkt-rotebuehlplatz-stuttgart": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2441,8 +2441,8 @@
 "current": 1
 },
 "theater-trier-trier": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 15,
@@ -2450,8 +2450,8 @@
 "current": 15
 },
 "junge-ulmer-buehne-ulm": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2459,8 +2459,8 @@
 "current": 4
 },
 "roxy-ulm-ulm": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -2468,8 +2468,8 @@
 "current": 8
 },
 "theater-ulm-ulm": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2477,8 +2477,8 @@
 "current": 4
 },
 "kammerspiele-wiesbaden-wiesbaden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2486,8 +2486,8 @@
 "current": 1
 },
 "kulturzentrum-schlachthof-wiesbaden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 178,
@@ -2495,8 +2495,8 @@
 "current": 178
 },
 "staatstheater-wiesbaden-wiesbaden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 39,
@@ -2504,8 +2504,8 @@
 "current": 39
 },
 "thalhaus-wiesbaden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2513,8 +2513,8 @@
 "current": 2
 },
 "saalbau-witten-witten": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2522,8 +2522,8 @@
 "current": 4
 },
 "werk-stadt-witten": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2531,8 +2531,8 @@
 "current": 2
 },
 "scharoun-theater-wolfsburg-wolfsburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2540,8 +2540,8 @@
 "current": 1
 },
 "das-wormser-worms": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2549,8 +2549,8 @@
 "current": 1
 },
 "nibelungenfestspiele-worms-worms": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2558,8 +2558,8 @@
 "current": 4
 },
 "tanztheater-wuppertal-wuppertal": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -2567,8 +2567,8 @@
 "current": 0
 },
 "wuppertaler-buehnen-wuppertal": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2576,8 +2576,8 @@
 "current": 5
 },
 "mainfranken-theater-wuerzburg-wuerzburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 19,
@@ -2585,8 +2585,8 @@
 "current": 19
 },
 "theater-plauen-zwickau-zwickau": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -2594,8 +2594,8 @@
 "current": 6
 },
 "theater-der-stadt-aalen-aalen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2603,8 +2603,8 @@
 "current": 5
 },
 "vorpommersche-landesbuehne-anklam": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 24,
@@ -2612,8 +2612,8 @@
 "current": 24
 },
 "eduard-von-winterstein-theater-annaberg-buchholz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2621,8 +2621,8 @@
 "current": 4
 },
 "schloss-lichtspiele-ansbach": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -2630,8 +2630,8 @@
 "current": 0
 },
 "sauerland-theater-arnsberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 48,
@@ -2639,8 +2639,8 @@
 "current": 48
 },
 "kurhaus-bad-aibling-bad-aibling": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2648,8 +2648,8 @@
 "current": 1
 },
 "kurhaus-bad-ems": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2657,8 +2657,8 @@
 "current": 4
 },
 "gandersheimer-domfestspiele-bad-gandersheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2666,8 +2666,8 @@
 "current": 1
 },
 "bad-hersfelder-festspiele-bad-hersfeld": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 18,
@@ -2675,8 +2675,8 @@
 "current": 18
 },
 "kurtheater-bad-homburg-bad-homburg-vor-der-hoehe": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -2684,8 +2684,8 @@
 "current": 10
 },
 "goethe-theater-bad-lauchstaedt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2693,8 +2693,8 @@
 "current": 3
 },
 "kurhaus-bad-oeynhausen-bad-oeynhausen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 26,
@@ -2702,8 +2702,8 @@
 "current": 26
 },
 "konzerthalle-bad-orb-bad-orb": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -2711,8 +2711,8 @@
 "current": 6
 },
 "burgfestspiele-bad-vilbel-bad-vilbel": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2720,8 +2720,8 @@
 "current": 5
 },
 "festspielhaus-baden-baden-baden-baden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -2729,8 +2729,8 @@
 "current": 0
 },
 "theater-baden-baden-baden-baden": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 72,
@@ -2738,8 +2738,8 @@
 "current": 72
 },
 "theater-baden-baden-baden-baden-2": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 72,
@@ -2747,8 +2747,8 @@
 "current": 72
 },
 "hoftheater-baienfurt-baienfurt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2756,8 +2756,8 @@
 "current": 2
 },
 "schlosstheater-ballenstedt-ballenstedt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2765,8 +2765,8 @@
 "current": 1
 },
 "eta-hoffmann-theater-bamberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2774,8 +2774,8 @@
 "current": 2
 },
 "deutsch-sorbisches-volkstheater-bautzen-bautzen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 11,
@@ -2783,8 +2783,8 @@
 "current": 11
 },
 "sorbisches-national-ensemble-bautzen-bautzen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2792,8 +2792,8 @@
 "current": 2
 },
 "bayreuther-festspiele-bayreuth": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -2801,8 +2801,8 @@
 "current": 6
 },
 "friedrichs-forum-bayreuth": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2810,8 +2810,8 @@
 "current": 4
 },
 "stadttheater-beckum-beckum": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -2819,8 +2819,8 @@
 "current": 5
 },
 "komoedienhaus-biberach-an-der-riss": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 15,
@@ -2828,8 +2828,8 @@
 "current": 15
 },
 "brandenburger-theater-brandenburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -2837,8 +2837,8 @@
 "current": 0
 },
 "badische-landesbuehne-bruchsal": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -2846,8 +2846,8 @@
 "current": 7
 },
 "buergerzentrum-bruchsal-bruchsal": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -2855,8 +2855,8 @@
 "current": 3
 },
 "westfaelisches-landestheater-castrop-rauxel": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -2864,8 +2864,8 @@
 "current": 13
 },
 "schloss-theater-celle-celle": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -2873,8 +2873,8 @@
 "current": 8
 },
 "landestheater-coburg-coburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2882,8 +2882,8 @@
 "current": 1
 },
 "landestheater-detmold-detmold": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 12,
@@ -2891,8 +2891,8 @@
 "current": 12
 },
 "landestheater-dinkelsbuehl-dinkelsbuehl": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2900,8 +2900,8 @@
 "current": 2
 },
 "burghofbuehne-dinslaken-dinslaken": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -2909,8 +2909,8 @@
 "current": 2
 },
 "landestheater-eisenach-eisenach": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -2918,8 +2918,8 @@
 "current": 1
 },
 "wlb-wuerttembergische-landesbuehne-esslingen-esslingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -2927,8 +2927,8 @@
 "current": 6
 },
 "schlossfestspiele-ettlingen-ettlingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 20,
@@ -2936,8 +2936,8 @@
 "current": 20
 },
 "mittelsaechsische-theater-und-philharmonie-freiberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -2945,8 +2945,8 @@
 "current": 4
 },
 "graf-zeppelin-haus-friedrichshafen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 33,
@@ -2954,8 +2954,8 @@
 "current": 33
 },
 "festspielhaus-neuschwanstein-fuessen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 19,
@@ -2963,8 +2963,8 @@
 "current": 19
 },
 "kleines-theater-schillerstrasse-geesthacht": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -2972,8 +2972,8 @@
 "current": 0
 },
 "ekhof-theater-gotha-gotha": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 10,
@@ -2981,8 +2981,8 @@
 "current": 10
 },
 "theater-vorpommern-greifswald": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 26,
@@ -2990,8 +2990,8 @@
 "current": 26
 },
 "gerhart-hauptmann-theater-goerlitz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -2999,8 +2999,8 @@
 "current": 13
 },
 "harztheater-halberstadt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -3008,8 +3008,8 @@
 "current": 7
 },
 "theater-hameln-hameln": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -3017,8 +3017,8 @@
 "current": 0
 },
 "opernfestspiele-heidenheim-heidenheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -3026,8 +3026,8 @@
 "current": 2
 },
 "theater-hof-hof": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -3035,8 +3035,8 @@
 "current": 1
 },
 "husumhus-husum": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -3044,8 +3044,8 @@
 "current": 3
 },
 "dehnberger-hof-theater-lauf": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -3053,8 +3053,8 @@
 "current": 5
 },
 "theater-an-der-wilhelmshoehe-lingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 8,
@@ -3062,8 +3062,8 @@
 "current": 8
 },
 "stadttheater-lippstadt-lippstadt": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 13,
@@ -3071,8 +3071,8 @@
 "current": 13
 },
 "theater-eisleben-lutherstadt-eisleben": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -3080,8 +3080,8 @@
 "current": 1
 },
 "theater-lueneburg-lueneburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -3089,8 +3089,8 @@
 "current": 5
 },
 "hessisches-landestheater-marburg-marburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -3098,8 +3098,8 @@
 "current": 4
 },
 "theater-schloss-massbach-massbach": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 27,
@@ -3107,8 +3107,8 @@
 "current": 27
 },
 "staatstheater-meiningen-meiningen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -3116,8 +3116,8 @@
 "current": 3
 },
 "theater-meissen-meissen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -3125,8 +3125,8 @@
 "current": 3
 },
 "neustadthalle-neustadt-in-sachsen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -3134,8 +3134,8 @@
 "current": 2
 },
 "theater-und-orchester-neubrandenburg-neustrelitz-neustrelitz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 5,
@@ -3143,8 +3143,8 @@
 "current": 5
 },
 "theater-nordhausen-loh-orchester-sondershausen-nordhausen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -3152,8 +3152,8 @@
 "current": 6
 },
 "theater-eurodistrict-baden-alsace-offenburg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 0,
@@ -3161,8 +3161,8 @@
 "current": 0
 },
 "schuetzenhaus-poessneck-poessneck": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -3170,8 +3170,8 @@
 "current": 1
 },
 "landesbuehnen-sachsen-radebeul": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 14,
@@ -3179,8 +3179,8 @@
 "current": 14
 },
 "schleswig-holsteinisches-landestheater-und-sinfonieorchester": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 14,
@@ -3188,8 +3188,8 @@
 "current": 14
 },
 "kammeroper-schloss-rheinsberg-rheinsberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -3197,8 +3197,8 @@
 "current": 4
 },
 "schlosstheater-rheinsberg-rheinsberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 4,
@@ -3206,8 +3206,8 @@
 "current": 4
 },
 "theater-am-ring-saarlouis": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 27,
@@ -3215,8 +3215,8 @@
 "current": 27
 },
 "uckermaerkische-buehnen-schwedt-schwedt-oder": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -3224,8 +3224,8 @@
 "current": 3
 },
 "neue-buehne-senftenberg-senftenberg": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -3233,8 +3233,8 @@
 "current": 3
 },
 "theater-der-altmark-stendal": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 3,
@@ -3242,8 +3242,8 @@
 "current": 3
 },
 "angler-hof-suederbrarup": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -3251,8 +3251,8 @@
 "current": 2
 },
 "neues-schauspielhaus-uelzen-uelzen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -3260,8 +3260,8 @@
 "current": 2
 },
 "dnt-deutsches-nationaltheater-und-staatskapelle-weimar-weima": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 11,
@@ -3269,8 +3269,8 @@
 "current": 11
 },
 "kultur-und-kongresszentrum-oberschwaben-weingarten": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 6,
@@ -3278,8 +3278,8 @@
 "current": 6
 },
 "stadthalle-weinheim-weinheim": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 14,
@@ -3287,8 +3287,8 @@
 "current": 14
 },
 "weyher-theater-weyhe": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -3296,8 +3296,8 @@
 "current": 2
 },
 "theater-viel-laerm-um-nichts": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 2,
@@ -3305,8 +3305,8 @@
 "current": 2
 },
 "kursaal-am-see-ueberlingen": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 7,
@@ -3314,8 +3314,8 @@
 "current": 7
 },
 "board-pap-berlin": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -3323,8 +3323,8 @@
 "current": 1
 },
 "board-bfdk": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 1,
@@ -3332,8 +3332,8 @@
 "current": 1
 },
 "board-tanznetz": {
-"last_check": "2026-12-11T19:55:55+00:00",
-"last_ok": "2026-12-11T19:55:55+00:00",
+"last_check": "2026-12-11T20:37:26+00:00",
+"last_ok": "2026-12-11T20:37:26+00:00",
 "errors": 0,
 "error": null,
 "items": 24,

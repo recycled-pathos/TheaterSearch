@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T19:55:55+00:00",
+"updated": "2026-12-11T20:37:26+00:00",
 "labels": {
 "areas": {
 "technical": "Stage & technical",
@@ -46930,7 +46930,7 @@
 "url": "https://www.gaertnerplatztheater.de/de/seiten/jobs.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": true,
 "areas": [
 "service"
@@ -46951,7 +46951,7 @@
 "url": "https://www.gaertnerplatztheater.de/de/seiten/jobs-datenschutzbestimmung.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": false,
 "areas": [
 "other"
@@ -46970,7 +46970,7 @@
 "url": "https://www.gaertnerplatztheater.de/de/seiten/jobs.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": true,
 "areas": [
 "production"
@@ -46989,7 +46989,7 @@
 "url": "https://www.gaertnerplatztheater.de/de/seiten/jobs.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": false,
 "areas": [
 "artistic"
@@ -47008,7 +47008,7 @@
 "url": "https://www.gaertnerplatztheater.de/de/seiten/jobs.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": false,
 "areas": [
 "other"
@@ -47027,7 +47027,7 @@
 "url": "https://www.gaertnerplatztheater.de/de/seiten/jobs.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": true,
 "areas": [
 "direction"
@@ -47046,7 +47046,7 @@
 "url": "https://www.gaertnerplatztheater.de/de/seiten/jobs.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": false,
 "areas": [
 "other"
