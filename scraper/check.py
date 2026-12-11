@@ -24,7 +24,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 import yaml
 
@@ -112,11 +112,14 @@ def nearest_heading(a):
 
 def extract_items(html: str, page_url: str) -> dict[str, dict]:
     """Return {key: {"text":..., "url":...}} for the posting-like things on a job page."""
-    region = clean_region(soup(html))
+    doc = soup(html)
+    b = doc.find("base", href=True)               # <base href> lives in <head>, outside the region
+    link_base = urljoin(page_url, b["href"].strip()) if b else page_url
+    region = clean_region(doc)
     items: dict[str, dict] = {}
     page_norm = norm_url(page_url)
 
-    for a, href in abs_links(region, page_url):
+    for a, href in abs_links(region, link_base):
         text = clean_text(a.get_text(" ") or a.get("title", "") or a.get("aria-label", ""))
         nu = norm_url(href)
         if nu == page_norm or SKIP_TEXT.match(text or "x"):

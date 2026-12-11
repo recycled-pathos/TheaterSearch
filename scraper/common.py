@@ -116,6 +116,9 @@ def clean_text(s: str) -> str:
 
 
 def abs_links(doc: BeautifulSoup, base: str):
+    b = doc.find("base", href=True)              # <base href> changes how relative links resolve
+    if b:
+        base = urljoin(base, b["href"].strip())
     for a in doc.find_all("a", href=True):
         href = a["href"].strip()
         if href.startswith(("mailto:", "tel:", "javascript:", "#", "data:")):
