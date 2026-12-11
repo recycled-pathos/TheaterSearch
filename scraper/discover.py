@@ -75,8 +75,8 @@ HUB_TEXT = re.compile(r"^(über\s+uns|ueber\s+uns|about(\s+us)?|das\s+haus|haus|
 COMMON_PATHS = ["jobs", "karriere", "stellenangebote", "stellen", "jobs-karriere", "jobs-und-karriere",
                 "stellenausschreibungen", "offene-stellen", "de/jobs", "de/karriere", "ueber-uns/jobs",
                 "haus/jobs", "service/jobs", "theater/jobs", "kontakt/jobs", "info/jobs", "jobs.html", "karriere.html"]
-PARKED = re.compile(r"(domain (is|ist) (for sale|zu verkaufen)|diese domain (steht zum verkauf|kaufen)|sedo|parkingcrew|"
-                    r"this domain may be for sale|domain parking|bodis\.com|dan\.com)", re.I)
+PARKED = re.compile(r"(domain (is|ist) (for sale|zu verkaufen)|diese domain (steht zum verkauf|kaufen)|\bsedo\b|\bsedoparking|"
+                    r"parkingcrew|this domain may be for sale|domain parking|bodis\.com|\bdan\.com\b)", re.I)
 JOBWORD_IN_PAGE = re.compile(r"\b(jobs?|stellen\w*|karriere|ausschreibung\w*|career|vakanz\w*|bewerb\w*|\(m/w/d\)|\(w/m/d\)|\(d/m/w\))\b", re.I)
 
 STOP = {"theater", "theatre", "das", "der", "die", "und", "the", "des", "dem", "den", "haus", "stadt", "bühne", "bühnen",
@@ -247,15 +247,19 @@ def verify_homepage(v: dict, r) -> tuple[bool, str | None]:
     city = fold(v.get("city") or "")
     city_tok = set(re.findall(r"[a-z]{3,}", city))
     toks = [t for t in name_tokens(v["name"]) if t not in city_tok]
-    if toks:
-        named = any(t in prom for t in toks)
-    else:                                       # name is generic ("Theater Bonn"): need the whole name
-        named = fold(re.sub(r"\s*[/(].*$", "", v["name"])) in prom
-    if not named:
-        return False, "venue name not in title/heading/site name"
-    if city and not any(t in full for t in (city.split(" ")[0], city.split("(")[0].strip())):
-        return False, "city not mentioned on homepage"
-    return True, None
+    whole = fold(re.sub(r"\s*[/(].*$", "", v["name"]))
+    in_prom = any(t in prom for t in toks) if toks else whole in prom
+    in_text = any(t in full for t in toks) if toks else whole in full
+    city_ok = not city or any(t in full for t in (city.split(" ")[0], city.split("(")[0].strip()))
+    # Bühnenverein / Berlin guide data is maintained by the organisations themselves: name on the page is enough.
+    authoritative = any(s.startswith(("buehnenverein", "performingarts-guide")) for s in v.get("sources", []))
+    if authoritative and (in_text or in_prom):
+        return True, None
+    if (in_prom or in_text) and city_ok:
+        return True, None
+    if not (in_prom or in_text):
+        return False, "venue name not on homepage"
+    return False, "city not mentioned on homepage"
 
 
 VENUE_BUDGET = 150   # seconds; after that only already-found results are used
