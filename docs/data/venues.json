@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:09:27+00:00",
+ "generated": "2026-12-11T19:17:16+00:00",
  "venues": [
   {
    "name": "Das-Da-Theater",
@@ -19,7 +19,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Grenzlandtheater Aachen",
@@ -57,7 +57,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Aachen",
@@ -76,8 +76,8 @@
    "jobs_url": "https://www.theateraachen.de/de/start/seiten/jobs-amp-praktika.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Theater K",
@@ -229,7 +229,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Stadttheater Augsburg",
@@ -248,7 +248,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "S’ensemble Theater",
@@ -340,12 +340,12 @@
    "in_top100": true,
    "id": "acker-stadt-palast-berlin",
    "homepage_final": "https://ackerstadtpalast.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Acud Macht Neu",
@@ -416,12 +416,12 @@
    "in_top100": true,
    "id": "admiralspalast-berlin",
    "homepage_final": "https://www.atgentertainment.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.atgentertainment.de/karriere/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Karriere')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Akademie der Künste (Hanseatenweg)",
@@ -593,8 +593,8 @@
    "jobs_url": "https://www.ballhausost.de/jobs/",
    "ats_url": null,
    "jobs_found_via": "link on https://www.ballhausost.de/kontakt/ ('Aktuelle Stellenausschreibungen')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Ballhaus Prinzenallee",
@@ -809,7 +809,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Chamäleon Berlin",
@@ -862,12 +862,12 @@
    "in_top100": true,
    "id": "cirque-du-soleil-berlin",
    "homepage_final": "https://www.cirquedusoleil.com/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.cirquedusoleil.com/faq/careers",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "jobs_found_via": "sitemap",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Club der Polnischen Versager",
@@ -1173,7 +1173,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Friedrichstadt-Palast Berlin",
@@ -1251,7 +1251,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "GRIPS Theater",
@@ -1292,7 +1292,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "HAU Hebbel am Ufer - HAU 1",
@@ -1328,12 +1328,12 @@
    "in_top100": true,
    "id": "hau-hebbel-am-ufer-hau-4-berlin",
    "homepage_final": "https://www.hau4.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Haus der Kulturen der Welt",
@@ -1506,8 +1506,8 @@
    "jobs_url": "https://distel-berlin.de/kontakt/files/content/sonstiges/jobs/technische-leitung.pdf",
    "ats_url": null,
    "jobs_found_via": "link on https://distel-berlin.de/kontakt/ ('Technische Leitung (m/w/d) in Vollzeit')",
-   "status": "jobs_page_error",
-   "note": "ReadTimeout: HTTPSConnectionPool(host='distel-berlin.de', port=443): Read timed out. (read timeout=25)"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Katapult",
@@ -1542,12 +1542,12 @@
    "in_top100": true,
    "id": "kleines-theater-am-suedwestkorso-berlin-berlin",
    "homepage_final": "https://www.kleines-theater.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "KOBALT Figurentheater Berlin",
@@ -1607,8 +1607,8 @@
    "jobs_url": "https://www.komoedie-berlin.de/start/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Kultur- und Bildungszentrum Raoul Wallenberg",
@@ -1699,12 +1699,12 @@
    "in_top100": true,
    "id": "koepi-berlin",
    "homepage_final": "https://www.koepi137.net/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "LAKE Studios Berlin",
@@ -1737,12 +1737,12 @@
    "in_top100": true,
    "id": "liebig12-berlin",
    "homepage_final": "https://liebig12.net/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Luftschloss Tempelhofer Feld | Atze Musiktheater",
@@ -1776,12 +1776,12 @@
    "in_top100": true,
    "id": "maxim-gorki-theater-berlin",
    "homepage_final": "https://www.gorki.de/de",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.gorki.de/de/haus/jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "jobs_found_via": "sitemap",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Mehringhof",
@@ -1947,12 +1947,12 @@
    "in_top100": true,
    "id": "puppentheater-felicio-berlin",
    "homepage_final": "https://felicio.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Q Space",
@@ -1985,12 +1985,12 @@
    "in_top100": true,
    "id": "radialsystem-berlin",
    "homepage_final": "https://www.radialsystem.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.radialsystem.de/de/service/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "RambaZamba Theater",
@@ -2123,8 +2123,8 @@
    "jobs_url": "https://www.schaubuehne.de/de/start/seiten/stellenangebote.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Schlosspark Theater",
@@ -2755,12 +2755,12 @@
    "in_top100": true,
    "id": "theaterhaus-berlin-mitte-berlin",
    "homepage_final": "https://www.theaterhaus-berlin.com/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.theaterhaus-berlin.com/theaterhaus-berlin/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Tipi am Kanzleramt",
@@ -2794,12 +2794,12 @@
    "in_top100": true,
    "id": "tiyatrom-tuerkisches-theater-berlin-berlin",
    "homepage_final": "https://tiyatrom.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Turbo Pascal",
@@ -2876,7 +2876,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Urban Spree",
@@ -2987,12 +2987,12 @@
    "in_top100": true,
    "id": "villa-kuriosum-berlin",
    "homepage_final": "https://www.villakuriosum.net/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Volksbühne am Rosa-Luxemburg-Platz",
@@ -3109,7 +3109,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Alarm Theater",
@@ -3180,12 +3180,12 @@
    "in_top100": true,
    "id": "theater-bielefeld-bielefeld",
    "homepage_final": "https://www.buo-bielefeld.de/theater",
-   "homepage_verified": false,
-   "jobs_url": null,
-   "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "homepage_verified": true,
+   "jobs_url": "https://www.buo-bielefeld.de/infos-mehr/das-sind-wir/jobs-praktika",
+   "ats_url": "https://stadt-bielefeld-portal-intranet.rexx-systems.com/Buehnenhandwerkerin-de-f3875.html",
+   "jobs_found_via": "homepage link ('Jobs, Ausbildung & Praktika')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Theaterlabor Bielefeld",
@@ -3279,8 +3279,8 @@
    "jobs_url": "https://www.bochum-veranstaltungen.de/karriere",
    "ats_url": null,
    "jobs_found_via": "common path",
-   "status": "jobs_page_error",
-   "note": "job link leads to an untrusted site: bochum-veranstaltungen.de"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "PRINZ REGENT THEATER",
@@ -3314,12 +3314,12 @@
    "in_top100": true,
    "id": "rottstrasse-5-theater-bochum",
    "homepage_final": "https://www.rottstr5-theater.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Ruhrtriennale",
@@ -3549,7 +3549,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Kleines Theater",
@@ -3741,7 +3741,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "LOT-Theater",
@@ -3774,12 +3774,12 @@
    "in_top100": true,
    "id": "staatstheater-braunschweig-braunschweig",
    "homepage_final": "https://staatstheater-braunschweig.de",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://staatstheater-braunschweig.de/ueber-uns/stellenangebote",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Stellenangebote')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater Fadenschein",
@@ -3952,7 +3952,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Metronom / Packhaus Theater",
@@ -4009,8 +4009,8 @@
    "jobs_url": "https://stadttheaterbremerhaven.de/startseite/jobs-und-ausbildung/",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs & Ausbildung')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Das Chemnitzer Kabarett",
@@ -4044,12 +4044,12 @@
    "in_top100": true,
    "id": "die-theater-chemnitz-chemnitz",
    "homepage_final": "https://www.theater-chemnitz.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.theater-chemnitz.de/service/stellenangebote",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "FRESSTheater",
@@ -4980,7 +4980,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Capitol Theater Düsseldorf",
@@ -5436,12 +5436,12 @@
    "in_top100": true,
    "id": "theater-waidspeicher-erfurt",
    "homepage_final": "https://www.waidspeicher.de/start.html",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.waidspeicher.de/stellenangebote.html",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "jobs_found_via": "homepage link ('Stellenangebote')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "E-Werk Erlangen",
@@ -5479,7 +5479,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Markgrafentheater Erlangen",
@@ -5934,12 +5934,12 @@
    "in_top100": true,
    "id": "batschkapp-frankfurt-am-main",
    "homepage_final": "https://www.batschkapp.net/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.batschkapp.net/jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "link on https://www.batschkapp.net/allgemeine-besucherinfos ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Brotfabrik Frankfurt",
@@ -6071,12 +6071,12 @@
    "in_top100": true,
    "id": "gallus-theater-frankfurt-am-main",
    "homepage_final": "https://gallustheater.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Internationales Theater Frankfurt",
@@ -6115,7 +6115,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Kellertheater Frankfurt",
@@ -6153,7 +6153,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Künstlerhaus Mousonturm",
@@ -6211,7 +6211,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Neues Theater Höchst",
@@ -6904,12 +6904,12 @@
    "in_top100": true,
    "id": "theaterkeller-goettingen",
    "homepage_final": "https://tkeller.org/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Die Weberei",
@@ -7001,12 +7001,12 @@
    "in_top100": true,
    "id": "theater-hagen-hagen",
    "homepage_final": "https://www.theaterhagen.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.theaterhagen.de/ueber-uns/menschen/stellenausschreibungen/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Stellenausschreibungen')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Händel-Festspiele Halle",
@@ -7039,12 +7039,12 @@
    "in_top100": true,
    "id": "neues-theater-thalia-theater-halle-saale",
    "homepage_final": "https://www.buehnen-halle.de/de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.buehnen-halle.de/de/ueber-uns-jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Oper Halle",
@@ -7061,12 +7061,12 @@
    "in_top100": true,
    "id": "oper-halle-halle-saale",
    "homepage_final": "https://www.buehnen-halle.de/de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.buehnen-halle.de/de/ueber-uns-jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Steintor-Varieté",
@@ -7140,13 +7140,13 @@
    ],
    "in_top100": true,
    "id": "altonaer-theater-hamburg",
-   "homepage_final": null,
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_final": "https://www.altonaer-theater.de/",
+   "homepage_verified": true,
+   "jobs_url": "https://www.altonaer-theater.de/theater/jobs-praktika/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.altonaer-theater.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.altona"
+   "jobs_found_via": "homepage link ('Jobs & Praktika')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Bürgerhaus Koralle",
@@ -7352,13 +7352,13 @@
    ],
    "in_top100": true,
    "id": "hamburger-kammerspiele-hamburg",
-   "homepage_final": null,
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_final": "https://hamburger-kammerspiele.de/",
+   "homepage_verified": true,
+   "jobs_url": "https://hamburger-kammerspiele.de/das-theater/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.hamburger-kammerspiele.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www."
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Hamburger Puppentheater",
@@ -7447,13 +7447,13 @@
    ],
    "in_top100": true,
    "id": "harburger-theater-hamburg",
-   "homepage_final": null,
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_final": "https://www.harburger-theater.de/",
+   "homepage_verified": true,
+   "jobs_url": "https://www.harburger-theater.de/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='harburger-theater.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='harburger-the"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Honigfabrik",
@@ -7585,12 +7585,12 @@
    "in_top100": true,
    "id": "kulturpalast-hamburg-hamburg",
    "homepage_final": "https://www.kph-hamburg.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.kph-hamburg.de/stiftung/job-karriere",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Job & Karriere')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Lichthof Theater",
@@ -7823,7 +7823,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "city not mentioned on homepage"
   },
   {
    "name": "Thalia Theater",
@@ -7913,13 +7913,13 @@
    ],
    "in_top100": true,
    "id": "theater-haus-im-park-hamburg",
-   "homepage_final": null,
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_final": "https://www.theater-bergedorf.de/",
+   "homepage_verified": true,
+   "jobs_url": "https://www.theater-bergedorf.de/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ReadTimeout: HTTPSConnectionPool(host='www.theater-bergedorf.de', port=443): Read timed out. (read timeout=10)"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Theaterschiff Hamburg",
@@ -8048,12 +8048,12 @@
    "in_top100": true,
    "id": "klecks-theater-hannover-hannover",
    "homepage_final": "https://www.kindertheaterhaus-hannover.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Kulturhaus Hainholz",
@@ -8148,7 +8148,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Neues Theater Hannover",
@@ -8188,7 +8188,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Staatstheater Hannover",
@@ -8489,12 +8489,12 @@
    "in_top100": true,
    "id": "theaterschiff-heilbronn-heilbronn",
    "homepage_final": "https://www.theaterschiff-heilbronn.com",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Flottmann-Hallen",
@@ -8585,12 +8585,12 @@
    "in_top100": true,
    "id": "theater-fuer-niedersachsen-hildesheim",
    "homepage_final": "https://tfn-online.de",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://tfn-online.de/ueber-uns/jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Theaterhaus Hildesheim",
@@ -8779,12 +8779,12 @@
    "in_top100": true,
    "id": "alter-schlachthof-karlsruhe",
    "homepage_final": "https://alterschlachthof-karlsruhe.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Badisches Staatstheater Karlsruhe",
@@ -9052,7 +9052,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "theater im centrum",
@@ -9649,12 +9649,12 @@
    "in_top100": true,
    "id": "musical-dome-koeln-koeln",
    "homepage_final": "https://www.atgtickets.de/musicals-shows/phantom-der-oper/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Orangerie Theater",
@@ -10111,12 +10111,12 @@
    "in_top100": true,
    "id": "nato-leipzig",
    "homepage_final": "https://cinematheque-leipzig.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://cinematheque-leipzig.de/unterstutzen/#stellen",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Stellenausschreibungen')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Neues Schauspiel Leipzig",
@@ -10443,7 +10443,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Combinale",
@@ -10481,8 +10481,8 @@
    "jobs_url": "https://www.theaterluebeck.de/start/seiten/stellenausschreibungen-des-theater-lubeck.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Theater Partout",
@@ -10515,12 +10515,12 @@
    "in_top100": true,
    "id": "heinz-hilpert-theater-luenen",
    "homepage_final": "https://www.luenen.de/de/mein-luenen/kulturbuero/",
-   "homepage_verified": false,
-   "jobs_url": null,
-   "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "homepage_verified": true,
+   "jobs_url": "https://www.luenen.de/de/mein-luenen/streetwork/halte-stellen/",
+   "ats_url": "https://id.bund.de/",
+   "jobs_found_via": "homepage link ('Halte-Stellen')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Feuerwache Sudenburg",
@@ -10731,7 +10731,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Mainzer Kammerspiele",
@@ -11089,12 +11089,12 @@
    "in_top100": true,
    "id": "ringlokschuppen-ruhr-muelheim-an-der-ruhr",
    "homepage_final": "https://ringlokschuppen.ruhr/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://ringlokschuppen.ruhr/service/wir-suchen",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Ausschreibungen / Jobs / Praktika')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater an der Ruhr",
@@ -11147,12 +11147,12 @@
    "in_top100": true,
    "id": "bahnwaerter-thiel-muenchen",
    "homepage_final": "https://www.bahnwaerterthiel.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.bahnwaerterthiel.de/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Bayerische Staatsoper",
@@ -11402,12 +11402,12 @@
    "in_top100": true,
    "id": "muenchner-kammerspiele-muenchen",
    "homepage_final": "https://www.muenchner-kammerspiele.de/de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.muenchner-kammerspiele.de/de/1177-jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Münchner Lach- und Schießgesellschaft",
@@ -11657,7 +11657,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "city not mentioned on homepage"
   },
   {
    "name": "Theater Blaue Maus",
@@ -11676,7 +11676,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Drehleier",
@@ -11890,8 +11890,8 @@
    "jobs_url": "https://www.rheinisches-landestheater.de/start/seiten/reif-fuer-die-buehne.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Shakespeare Festival im Globe Neuss",
@@ -11965,12 +11965,12 @@
    "in_top100": true,
    "id": "nuernberger-burgtheater-nuernberg",
    "homepage_final": "https://burgtheater.de/aktuell",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Rote Bühne",
@@ -12180,12 +12180,12 @@
    "in_top100": true,
    "id": "kulturetage-oldenburg-oldenburg",
    "homepage_final": "https://www.kulturetage.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.kulturetage.de/jobs_22.html",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Oldenburgisches Staatstheater",
@@ -12283,7 +12283,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Osnabrück",
@@ -12606,12 +12606,12 @@
    "in_top100": true,
    "id": "ruhrfestspielhaus-recklinghausen",
    "homepage_final": "https://www.vccre.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Alte Mälzerei",
@@ -12686,8 +12686,8 @@
    "jobs_url": "https://www.staatstheater-regensburg.de/start/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Staatstheater Regensburg",
@@ -12705,8 +12705,8 @@
    "jobs_url": "https://www.staatstheater-regensburg.de/start/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Statt-Theater Regensburg",
@@ -12835,12 +12835,12 @@
    "in_top100": true,
    "id": "buehne-602-rostock",
    "homepage_final": "https://compagnie-de-comedie.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Compagnie de Comédie / Theater im Stadthafen",
@@ -13226,8 +13226,8 @@
    "jobs_url": "https://www.fitz-stuttgart.de/?page_id=8683",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Forum Theater",
@@ -13382,7 +13382,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Studio Theater Stuttgart",
@@ -13577,8 +13577,8 @@
    "jobs_url": "https://www.theater-trier.de/start/seiten/jobs.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Tuchfabrik Trier",
@@ -13617,7 +13617,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Museumsgesellschaft Tübingen",
@@ -13766,12 +13766,12 @@
    "in_top100": true,
    "id": "theater-in-der-westentasche-staig-ulm",
    "homepage_final": "https://www.theaterinderwestentaschestaig.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater Ulm",
@@ -14072,12 +14072,12 @@
    "in_top100": true,
    "id": "nibelungenfestspiele-worms-worms",
    "homepage_final": "https://www.nibelungenfestspiele.de/nibelungenfestspiele/index.php",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.nibelungenfestspiele.de/nibelungenfestspiele/kontakt/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs & Kontakt')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Begegnungsstätte Alte Synagoge Wuppertal",
@@ -14327,7 +14327,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Alter Gasometer Zwickau",
@@ -14437,12 +14437,12 @@
    "in_top100": false,
    "id": "vorpommersche-landesbuehne-anklam",
    "homepage_final": "https://vorpommersche-landesbuehne.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://vorpommersche-landesbuehne.de/jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "parked domain"
+   "jobs_found_via": "sitemap",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Eduard-von-Winterstein-Theater",
@@ -14456,12 +14456,12 @@
    "in_top100": false,
    "id": "eduard-von-winterstein-theater-annaberg-buchholz",
    "homepage_final": "https://www.erzgebirgische.theater/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Schloss-Lichtspiele",
@@ -14476,12 +14476,12 @@
    "in_top100": false,
    "id": "schloss-lichtspiele-ansbach",
    "homepage_final": "https://www.theater-ansbach.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.theater-ansbach.de/jobs/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Sauerland-Theater",
@@ -14514,12 +14514,12 @@
    "in_top100": false,
    "id": "theater-im-schlossgarten-arnstadt",
    "homepage_final": "https://theater-arnstadt.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Stadttheater Aschaffenburg",
@@ -14552,12 +14552,12 @@
    "in_top100": false,
    "id": "theater-am-espach-babenhausen",
    "homepage_final": "https://www.schmiere.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Kurhaus Bad Aibling",
@@ -14633,7 +14633,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Kurhaus",
@@ -14685,12 +14685,12 @@
    "in_top100": false,
    "id": "teehaeuschen-bad-freienwalde",
    "homepage_final": "https://www.michael-linckersdorff-stiftung.de/?path=content%2Fteehaus.htm",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Großes Kurhaus Bad Füssing",
@@ -14804,7 +14804,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Kurtheater Bad Nenndorf",
@@ -14823,7 +14823,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Kurhaus Bad Oeynhausen",
@@ -14839,12 +14839,12 @@
    "in_top100": false,
    "id": "kurhaus-bad-oeynhausen-bad-oeynhausen",
    "homepage_final": "https://www.variete.de/bad-oeynhausen",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.variete.de/bad-oeynhausen/das-theater/jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater im Park",
@@ -14877,12 +14877,12 @@
    "in_top100": false,
    "id": "konzerthalle-bad-orb-bad-orb",
    "homepage_final": "https://www.bad-orb.info/veranstaltungen",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.bad-orb.info/service-info/stellenangebote/offene-stellen",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Stellenangebote')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Kurgastzentrum Bad Reichenhall",
@@ -14920,7 +14920,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Burgfestspiele Bad Vilbel",
@@ -15226,7 +15226,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Stadttheater Beckum",
@@ -15278,12 +15278,12 @@
    "in_top100": false,
    "id": "carl-maria-von-weber-theater-bernburg",
    "homepage_final": "https://theater-bernburg.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Komödienhaus",
@@ -15297,12 +15297,12 @@
    "in_top100": false,
    "id": "komoedienhaus-biberach-an-der-riss",
    "homepage_final": "https://www.biberach-riss.de/Kultur-Bildung-Freizeit/Kultur-in-Biberach/Stadthalle-Biberach/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://karriere.biberach-riss.de/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Karriere')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Neues Rathaus und Kulturzentrum Bocholt",
@@ -15321,7 +15321,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Brandenburger Theater",
@@ -15359,8 +15359,8 @@
    "jobs_url": "https://www.badische-landesbuehne.de/de/start/seiten/karriere.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Karriere')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Bürgerzentrum Bruchsal",
@@ -15431,12 +15431,12 @@
    "in_top100": false,
    "id": "schloss-theater-celle-celle",
    "homepage_final": "https://schlosstheater-celle.de",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://schlosstheater-celle.de/jobs",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Jobs')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Landestheater Coburg",
@@ -15508,12 +15508,12 @@
    "in_top100": false,
    "id": "anhaltisches-theater-dessau-dessau-rosslau",
    "homepage_final": "https://anhaltisches-theater.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Landestheater Detmold",
@@ -15546,12 +15546,12 @@
    "in_top100": false,
    "id": "theater-der-stadt-diepholz-diepholz",
    "homepage_final": "https://www.kulturring-diepholz.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Landestheater Dinkelsbühl",
@@ -15647,8 +15647,8 @@
    "jobs_url": "https://landestheater-eisenach.de/start/seiten/am-landestheater-arbeiten.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Theater am Markt",
@@ -15705,7 +15705,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Espelkamp",
@@ -15776,12 +15776,12 @@
    "in_top100": false,
    "id": "theater-euskirchen-euskirchen",
    "homepage_final": "https://www.kultur-euskirchen.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater des Lachens",
@@ -15852,13 +15852,13 @@
    ],
    "in_top100": false,
    "id": "stadthalle-friedberg-friedberg",
-   "homepage_final": null,
-   "homepage_verified": false,
+   "homepage_final": "https://www.stadthalle-friedberg.de/",
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle-friedberg.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.st"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Graf-Zeppelin-Haus",
@@ -16068,7 +16068,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Harztheater",
@@ -16196,12 +16196,12 @@
    "in_top100": false,
    "id": "huettenhaus-herdorf",
    "homepage_final": "https://kulturfreunde-herdorf.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater Hof",
@@ -16334,7 +16334,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Heimatbühne Kochel",
@@ -16353,7 +16353,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Lahnstein",
@@ -16372,7 +16372,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Stadttheater Landsberg",
@@ -16467,7 +16467,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater an der Wilhelmshöhe",
@@ -16485,8 +16485,8 @@
    "jobs_url": "https://www.lingen.de/tourismus-freizeit-kultur/theater-lingen-ems/politik-rathaus-service/beruf-karriere/beruf-karriere.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Beruf & Karriere')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Haus des Gastes",
@@ -16676,8 +16676,8 @@
    "jobs_url": "https://www.staatstheater-meiningen.de/start/seiten/das-staatstheater-meiningen-sucht.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Stellenangebote')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Theater Meißen",
@@ -16730,12 +16730,12 @@
    "in_top100": false,
    "id": "landestheater-schwaben-memmingen",
    "homepage_final": "https://www.landestheater-schwaben.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Mindener Stichlinge",
@@ -17021,7 +17021,7 @@
    "ats_url": null,
    "jobs_found_via": null,
    "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "note": "venue name not on homepage"
   },
   {
    "name": "Theater Eurodistrict BAden ALsace",
@@ -17053,13 +17053,13 @@
    ],
    "in_top100": false,
    "id": "theater-putbus-putbus",
-   "homepage_final": null,
+   "homepage_final": "https://www.putbus-festspiele.com/",
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unreachable",
-   "note": "ConnectionError: HTTPSConnectionPool(host='www.putbus-festspiele.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.putbu"
+   "status": "homepage_unverified",
+   "note": "redirects to another site: theater-putbus.de"
   },
   {
    "name": "Schützenhaus Pößneck",
@@ -17111,12 +17111,12 @@
    "in_top100": false,
    "id": "konzerthaus-ravensburg-ravensburg",
    "homepage_final": "https://www.liveinravensburg.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater Ravensburg",
@@ -17193,8 +17193,8 @@
    "jobs_url": "https://www.sh-landestheater.de/start/seiten/karriere.html",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Karriere')",
-   "status": "jobs_page_error",
-   "note": "HTTP 404"
+   "status": "jobs_page_found",
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Kammeroper Schloss Rheinsberg",
@@ -17323,12 +17323,12 @@
    "in_top100": false,
    "id": "uckermaerkische-buehnen-schwedt-schwedt-oder",
    "homepage_final": "https://www.theater-schwedt.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.theater-schwedt.de/ubs/page/186/",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "jobs_found_via": "homepage link ('Stellenangebote')",
+   "status": "jobs_page_found",
+   "note": null
   },
   {
    "name": "Theater der Stadt Schweinfurt",
@@ -17361,12 +17361,12 @@
    "in_top100": false,
    "id": "rosenthal-theater-selb",
    "homepage_final": "https://www.selb.de",
-   "homepage_verified": false,
-   "jobs_url": null,
+   "homepage_verified": true,
+   "jobs_url": "https://www.selb.de/stellenangebote",
    "ats_url": null,
-   "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "jobs_found_via": "homepage link ('Stellenangebote')",
+   "status": "jobs_page_error",
+   "note": "job link leads to an untrusted site: mein-check-in.de"
   },
   {
    "name": "neue Bühne Senftenberg",
@@ -17685,12 +17685,12 @@
    "in_top100": false,
    "id": "historisches-stadttheater-weissenhorn-weissenhorn",
    "homepage_final": "https://www.kammeroper-weissenhorn.com/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Teatr dach Meerdorf",
@@ -17781,12 +17781,12 @@
    "in_top100": false,
    "id": "theater-am-meer-niederdeutsche-buehne-wilhelmshaven-wilhelms",
    "homepage_final": "https://www.theater-am-meer.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "parked domain"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Lessingtheater",
@@ -17933,12 +17933,12 @@
    "in_top100": false,
    "id": "international-munich-artlab-musiktheater",
    "homepage_final": "https://imal-musiktheater.de/",
-   "homepage_verified": false,
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
-   "status": "homepage_unverified",
-   "note": "venue name not in title/heading/site name"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Meta Theater",
