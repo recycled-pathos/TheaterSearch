@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:37:26+00:00",
+"updated": "2026-12-12T20:42:38+00:00",
 "labels": {
 "areas": {
 "technical": "Stage & technical",
@@ -15250,6 +15250,25 @@
 "state": "Nordrhein-Westfalen",
 "type": "cabaret/variety",
 "jobs_url": "https://www.springmaus-theater.de/gastronomie/gut-zu-wissen.html",
+"key": "u:https://springmaus-theater.de/events.html?g=Kabarettbrunch",
+"title": "Kabarettbrunch",
+"url": "https://www.springmaus-theater.de/events.html?g=Kabarettbrunch",
+"first_seen": "2026-12-12",
+"since_baseline": false,
+"page_failing": false,
+"likely_job": false,
+"areas": [
+"other"
+],
+"kinds": []
+},
+{
+"venue_id": "haus-der-springmaus-bonn",
+"venue": "Haus der Springmaus",
+"city": "Bonn",
+"state": "Nordrhein-Westfalen",
+"type": "cabaret/variety",
+"jobs_url": "https://www.springmaus-theater.de/gastronomie/gut-zu-wissen.html",
 "key": "u:https://springmaus-theater.de/events.html?g=Karneval",
 "title": "Karneval",
 "url": "https://www.springmaus-theater.de/events.html?g=Karneval",
@@ -15293,6 +15312,25 @@
 "url": "https://www.springmaus-theater.de/events.html?t=2027-05",
 "first_seen": "2026-12-11",
 "since_baseline": true,
+"page_failing": false,
+"likely_job": false,
+"areas": [
+"other"
+],
+"kinds": []
+},
+{
+"venue_id": "haus-der-springmaus-bonn",
+"venue": "Haus der Springmaus",
+"city": "Bonn",
+"state": "Nordrhein-Westfalen",
+"type": "cabaret/variety",
+"jobs_url": "https://www.springmaus-theater.de/gastronomie/gut-zu-wissen.html",
+"key": "u:https://springmaus-theater.de/events/mundstuhl-wir-kommen-1744.html",
+"title": "Mundstuhl - Wir kommen",
+"url": "https://www.springmaus-theater.de/events/mundstuhl-wir-kommen-1744.html",
+"first_seen": "2026-12-12",
+"since_baseline": false,
 "page_failing": false,
 "likely_job": false,
 "areas": [
@@ -15462,25 +15500,6 @@
 "key": "u:https://springmaus-theater.de/events.html?g=Show",
 "title": "Show",
 "url": "https://www.springmaus-theater.de/events.html?g=Show",
-"first_seen": "2026-12-11",
-"since_baseline": true,
-"page_failing": false,
-"likely_job": false,
-"areas": [
-"other"
-],
-"kinds": []
-},
-{
-"venue_id": "haus-der-springmaus-bonn",
-"venue": "Haus der Springmaus",
-"city": "Bonn",
-"state": "Nordrhein-Westfalen",
-"type": "cabaret/variety",
-"jobs_url": "https://www.springmaus-theater.de/gastronomie/gut-zu-wissen.html",
-"key": "u:https://springmaus-theater.de/events/springmaus-improvisationstheater-merry-christmaus-1733.html",
-"title": "Springmaus Improvisationstheater - Merry Christmaus",
-"url": "https://www.springmaus-theater.de/events/springmaus-improvisationstheater-merry-christmaus-1733.html",
 "first_seen": "2026-12-11",
 "since_baseline": true,
 "page_failing": false,
@@ -57768,82 +57787,6 @@
 "state": "Hessen",
 "type": "venue (Kulturzentrum)",
 "jobs_url": "https://schlachthof-wiesbaden.de/jobs",
-"key": "u:https://schlachthof-wiesbaden.de/events/heppners-tanzzwang-2026",
-"title": "Fr / 11.12.26 Heppner's Tanzzwang AUSVERKAUFT! Synthie-Pop / Dark Wave Konzert im KESSELHAUS",
-"url": "https://schlachthof-wiesbaden.de/events/heppners-tanzzwang-2026",
-"first_seen": "2026-12-11",
-"since_baseline": true,
-"page_failing": false,
-"likely_job": false,
-"areas": [
-"artistic"
-],
-"kinds": []
-},
-{
-"venue_id": "kulturzentrum-schlachthof-wiesbaden",
-"venue": "Kulturzentrum Schlachthof",
-"city": "Wiesbaden",
-"state": "Hessen",
-"type": "venue (Kulturzentrum)",
-"jobs_url": "https://schlachthof-wiesbaden.de/jobs",
-"key": "u:https://schlachthof-wiesbaden.de/events/nightcrawling-120",
-"title": "Fr / 11.12.26 Nightcrawling #120 EBM / Wave / Goth Party im KESSELHAUS auf 2 Floors",
-"url": "https://schlachthof-wiesbaden.de/events/nightcrawling-120",
-"first_seen": "2026-12-11",
-"since_baseline": true,
-"page_failing": false,
-"likely_job": false,
-"areas": [
-"other"
-],
-"kinds": []
-},
-{
-"venue_id": "kulturzentrum-schlachthof-wiesbaden",
-"venue": "Kulturzentrum Schlachthof",
-"city": "Wiesbaden",
-"state": "Hessen",
-"type": "venue (Kulturzentrum)",
-"jobs_url": "https://schlachthof-wiesbaden.de/jobs",
-"key": "u:https://schlachthof-wiesbaden.de/events/biermann",
-"title": "Fr / 11.12.26 Schlachthof-Film Des Monats: Biermann (DE 2026, 120 min, DCP, DF, R: Jens Meurer) - 202. Teil der Filmreihe im MURNAU FILMTHEATER.",
-"url": "https://schlachthof-wiesbaden.de/events/biermann",
-"first_seen": "2026-12-11",
-"since_baseline": true,
-"page_failing": false,
-"likely_job": false,
-"areas": [
-"other"
-],
-"kinds": []
-},
-{
-"venue_id": "kulturzentrum-schlachthof-wiesbaden",
-"venue": "Kulturzentrum Schlachthof",
-"city": "Wiesbaden",
-"state": "Hessen",
-"type": "venue (Kulturzentrum)",
-"jobs_url": "https://schlachthof-wiesbaden.de/jobs",
-"key": "u:https://schlachthof-wiesbaden.de/events/zebrahead-2026",
-"title": "Fr / 11.12.26 Zebrahead / Special Guest: Punkrock Factory DRUNK AND SH*TTY IN EVERY CITY Punkrock / Pop-Punk Konzert in der HALLE",
-"url": "https://schlachthof-wiesbaden.de/events/zebrahead-2026",
-"first_seen": "2026-12-11",
-"since_baseline": true,
-"page_failing": false,
-"likely_job": false,
-"areas": [
-"artistic"
-],
-"kinds": []
-},
-{
-"venue_id": "kulturzentrum-schlachthof-wiesbaden",
-"venue": "Kulturzentrum Schlachthof",
-"city": "Wiesbaden",
-"state": "Hessen",
-"type": "venue (Kulturzentrum)",
-"jobs_url": "https://schlachthof-wiesbaden.de/jobs",
 "key": "u:https://schlachthof-wiesbaden.de/events/bury-tomorrow-2027",
 "title": "Fr / 12.02.27 Bury Tomorrow / Special Guests: Stick To Your Guns / Elwood Stray / Windwaker AUSVERKAUFT! Metalcore Konzert in der HALLE",
 "url": "https://schlachthof-wiesbaden.de/events/bury-tomorrow-2027",
@@ -60928,7 +60871,7 @@
 "url": "https://www.wuppertaler-buehnen.de/ueber-uns/karriere/ausbildungsplaetze",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": true,
 "areas": [
 "other"
@@ -60949,7 +60892,7 @@
 "url": "https://www.wuppertaler-buehnen.de/ueber-uns/karriere",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": false,
 "areas": [
 "other"
@@ -60968,7 +60911,7 @@
 "url": "https://www.wuppertaler-buehnen.de/ueber-uns/karriere",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": false,
 "areas": [
 "other"
@@ -60987,7 +60930,7 @@
 "url": "https://www.wuppertaler-buehnen.de/ueber-uns/karriere/praktika",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": true,
 "areas": [
 "other"
@@ -61009,7 +60952,7 @@
 "url": "https://www.wuppertaler-buehnen.de/ueber-uns/karriere/stellenangebote",
 "first_seen": "2026-12-11",
 "since_baseline": true,
-"page_failing": false,
+"page_failing": true,
 "likely_job": false,
 "areas": [
 "other"

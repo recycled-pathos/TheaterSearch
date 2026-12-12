@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:37:26+00:00",
+"updated": "2026-12-12T20:42:38+00:00",
 "labels": {
 "areas": {
 "technical": "Stage & technical",
@@ -26,6 +26,44 @@
 }
 },
 "postings": [
+{
+"venue_id": "haus-der-springmaus-bonn",
+"venue": "Haus der Springmaus",
+"city": "Bonn",
+"state": "Nordrhein-Westfalen",
+"type": "cabaret/variety",
+"jobs_url": "https://www.springmaus-theater.de/gastronomie/gut-zu-wissen.html",
+"key": "u:https://springmaus-theater.de/events.html?g=Kabarettbrunch",
+"title": "Kabarettbrunch",
+"url": "https://www.springmaus-theater.de/events.html?g=Kabarettbrunch",
+"first_seen": "2026-12-12",
+"found_at": "2026-12-12T20:42:38+00:00",
+"still_listed": true,
+"likely_job": false,
+"areas": [
+"other"
+],
+"kinds": []
+},
+{
+"venue_id": "haus-der-springmaus-bonn",
+"venue": "Haus der Springmaus",
+"city": "Bonn",
+"state": "Nordrhein-Westfalen",
+"type": "cabaret/variety",
+"jobs_url": "https://www.springmaus-theater.de/gastronomie/gut-zu-wissen.html",
+"key": "u:https://springmaus-theater.de/events/mundstuhl-wir-kommen-1744.html",
+"title": "Mundstuhl - Wir kommen",
+"url": "https://www.springmaus-theater.de/events/mundstuhl-wir-kommen-1744.html",
+"first_seen": "2026-12-12",
+"found_at": "2026-12-12T20:42:38+00:00",
+"still_listed": true,
+"likely_job": false,
+"areas": [
+"other"
+],
+"kinds": []
+},
 {
 "venue_id": "deutsches-theater-goettingen-goettingen",
 "venue": "Deutsches Theater Göttingen",
