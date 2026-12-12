@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Bühnenjobs – New theatre job postings</title>
+  <subtitle>New job postings at German theatres and performance spaces</subtitle>
+  <id>https://recycled-pathos.github.io/TheaterSearch/</id>
+  <link href="https://recycled-pathos.github.io/TheaterSearch/" rel="alternate" type="text/html"/>
+  <link href="https://recycled-pathos.github.io/TheaterSearch/feed.xml" rel="self" type="application/atom+xml"/>
+  <updated>2026-12-12T23:08:02+00:00</updated>
+</feed>
