@@ -5,7 +5,7 @@ theatres, opera houses, independent and experimental spaces, dance houses, child
 variety and musical venues, and festivals. Postings that were not there at the previous check are listed on a static
 website.
 
-* **Website:** `docs/` (GitHub Pages, "Deploy from branch → main → /docs")
+* **Website:** https://recycled-pathos.github.io/TheaterSearch/ (GitHub Pages, served from `docs/` on `main`)
 * **Checker:** `scraper/check.py`, run by `.github/workflows/check.yml` at 05:17 and 15:17 UTC
 * **Venue list:** `docs/data/venues.json`, built by `scraper/discover.py` (monthly and on demand)
 

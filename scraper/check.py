@@ -358,10 +358,10 @@ def main():
     POSTINGS.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     POSTINGS.write_text(json.dumps({"updated": now, "labels": categorize.LABELS, "postings": postings},
-                                   ensure_ascii=False, indent=0), encoding="utf-8")
-    STATUS.write_text(json.dumps({"updated": now, "pages": status}, ensure_ascii=False, indent=0), encoding="utf-8")
+                                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    STATUS.write_text(json.dumps({"updated": now, "pages": status}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     CURRENT.write_text(json.dumps({"updated": now, "labels": categorize.LABELS, "listings": current},
-                                  ensure_ascii=False, indent=0), encoding="utf-8")
+                                  ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     ok = sum(1 for s in status.values() if s["errors"] == 0)
     print(f"checked {len(targets)} pages, {ok} ok, {len(targets) - ok} failing, {new_count} new items")
 
