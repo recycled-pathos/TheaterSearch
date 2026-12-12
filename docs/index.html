@@ -4,25 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bühnenjobs – job postings at German theatres</title>
+<link rel="alternate" type="application/atom+xml" title="Bühnenjobs – New postings" href="feed.xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <h1>Bühnenjobs <span class="sub">job postings at German theatres &amp; performance spaces</span></h1>
+    <div class="head-row">
+      <h1>Bühnenjobs <span class="sub">job postings at German theatres &amp; performance spaces</span></h1>
+      <div class="head-actions">
+        <button type="button" id="mark-seen" class="btn-subtle" hidden>Mark all seen</button>
+        <a href="feed.xml" class="feed-link" title="Subscribe to new postings via Atom/RSS">Atom feed</a>
+        <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer" class="feed-link">GitHub</a>
+      </div>
+    </div>
     <p class="meta" id="meta">Loading…</p>
-    <nav class="tabs" role="tablist">
-      <button role="tab" data-tab="postings" aria-selected="true">New postings</button>
-      <button role="tab" data-tab="current" aria-selected="false">Current listings <span id="current-count"></span></button>
-      <button role="tab" data-tab="venues" aria-selected="false">Venues <span id="venue-count"></span></button>
-      <button role="tab" data-tab="about" aria-selected="false">About</button>
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button role="tab" id="tabbtn-postings" data-tab="postings" aria-controls="tab-postings" aria-selected="true" tabindex="0">New postings</button>
+      <button role="tab" id="tabbtn-current" data-tab="current" aria-controls="tab-current" aria-selected="false" tabindex="-1">Current listings <span id="current-count"></span></button>
+      <button role="tab" id="tabbtn-venues" data-tab="venues" aria-controls="tab-venues" aria-selected="false" tabindex="-1">Venues <span id="venue-count"></span></button>
+      <button role="tab" id="tabbtn-about" data-tab="about" aria-controls="tab-about" aria-selected="false" tabindex="-1">About</button>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
+  <div id="load-error" class="error-banner" role="alert" hidden>
+    <span>Could not load job data. Please check your connection and try again.</span>
+    <button type="button" id="retry-load" class="btn-subtle">Retry</button>
+  </div>
+
   <!-- New postings: items that appeared since the previous check, grouped by day -->
-  <section id="tab-postings" class="tab">
+  <section id="tab-postings" class="tab" role="tabpanel" aria-labelledby="tabbtn-postings">
     <form class="filters" onsubmit="return false">
       <input type="search" id="p-q" placeholder="Search title, venue, city…" aria-label="Search new postings">
       <select id="p-days" aria-label="Time range">
@@ -37,6 +50,7 @@
       <select id="p-type" aria-label="Venue type"><option value="">All venue types</option></select>
       <label class="check"><input type="checkbox" id="p-likely" checked> Likely jobs only</label>
       <label class="check"><input type="checkbox" id="p-open"> Still listed only</label>
+      <button type="button" id="p-reset" class="btn-subtle" hidden>Reset filters</button>
     </form>
     <div class="facets" id="p-facets"></div>
     <p class="count" id="p-count"></p>
@@ -44,7 +58,7 @@
   </section>
 
   <!-- Current listings: everything on the watched job pages right now -->
-  <section id="tab-current" class="tab" hidden>
+  <section id="tab-current" class="tab" role="tabpanel" aria-labelledby="tabbtn-current" hidden>
     <form class="filters" onsubmit="return false">
       <input type="search" id="c-q" placeholder="Search title, venue, city…" aria-label="Search current listings">
       <select id="c-sort" aria-label="Sort">
@@ -55,24 +69,33 @@
       <select id="c-city" aria-label="City"><option value="">All cities</option></select>
       <select id="c-type" aria-label="Venue type"><option value="">All venue types</option></select>
       <label class="check"><input type="checkbox" id="c-likely" checked> Likely jobs only</label>
+      <label class="check"><input type="checkbox" id="c-nocity"> Hide city-wide portals</label>
+      <button type="button" id="c-reset" class="btn-subtle" hidden>Reset filters</button>
     </form>
     <div class="facets" id="c-facets"></div>
     <p class="count" id="c-count"></p>
     <div id="current"></div>
   </section>
 
-  <section id="tab-venues" class="tab" hidden>
+  <section id="tab-venues" class="tab" role="tabpanel" aria-labelledby="tabbtn-venues" hidden>
     <form class="filters" onsubmit="return false">
       <input type="search" id="v-q" placeholder="Search venue or city…" aria-label="Search venues">
       <select id="v-state" aria-label="State"><option value="">All states</option></select>
+      <select id="v-type" aria-label="Venue type"><option value="">All venue types</option></select>
       <select id="v-status" aria-label="Status">
         <option value="">Any status</option>
         <option value="watched">Job page watched</option>
         <option value="failing">Job page currently failing</option>
         <option value="none">No job page found</option>
       </select>
+      <select id="v-sort" aria-label="Sort venues">
+        <option value="default">By city &amp; name</option>
+        <option value="items">Most items first</option>
+        <option value="status">By status</option>
+      </select>
       <label class="check"><input type="checkbox" id="v-top" checked> Top-100 cities</label>
       <label class="check"><input type="checkbox" id="v-outside" checked> Outside top-100</label>
+      <button type="button" id="v-reset" class="btn-subtle" hidden>Reset filters</button>
     </form>
     <p class="count" id="v-count"></p>
     <div class="table-wrap">
@@ -83,13 +106,14 @@
     </div>
   </section>
 
-  <section id="tab-about" class="tab prose" hidden>
+  <section id="tab-about" class="tab prose" role="tabpanel" aria-labelledby="tabbtn-about" hidden>
     <h2>How it works</h2>
     <p>Twice a day a GitHub Action loads the job page of every venue in the list, extracts the postings
       (links, headings, PDFs, applicant-system feeds) and compares them with the previous check.</p>
     <ul>
       <li><strong>New postings</strong> lists items that were not there at the previous check, by the day they were
-        first seen. The first check of a page is a baseline, so postings already online then are not shown as new.</li>
+        first seen. The first check of a page is a baseline, so postings already online then are not shown as new.
+        You can also subscribe via the <a href="feed.xml">Atom feed</a>.</li>
       <li><strong>Current listings</strong> lists everything on the watched job pages at their latest successful check.
         "Listed since at least" means it was already there when that page was first checked.</li>
       <li><strong>Likely jobs only</strong> hides items that do not look like a job, such as section headings or show
@@ -97,6 +121,7 @@
       <li><strong>Area</strong> and <strong>Type</strong> are worked out from the posting title, so they are a guide,
         not a guarantee. A posting can be in several areas, and untagged ones are under "Other". Within a row the
         chips combine with "or"; across rows with "and".</li>
+      <li><strong>Bookmarkable filters:</strong> the URL updates as you filter, so you can bookmark or share a search.</li>
       <li>Highlighted rows were found since your last visit.</li>
     </ul>
     <h2>The venue list</h2>
@@ -105,8 +130,9 @@
       cities), the Performing Arts Programm Berlin venue guide, and a hand-curated list of independent, experimental,
       dance, children's, puppet, cabaret/variety and musical venues in the 100 largest cities. Job pages were found
       automatically and can be corrected in <code>data/overrides.yaml</code>. Venue data © Wikidata contributors (CC0)
-      and © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p>
-    <p>Missing a venue, or a wrong job page? See the README in the repository.</p>
+      and © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> (ODbL).</p>
+    <p>Missing a venue, or a wrong job page? See the
+      <a href="https://github.com/recycled-pathos/TheaterSearch#readme" target="_blank" rel="noopener noreferrer">README on GitHub</a>.</p>
   </section>
 </main>
 

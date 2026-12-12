@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Bühnenjobs – New theatre job postings</title>
+  <subtitle>New job postings at German theatres and performance spaces</subtitle>
+  <id>https://recycled-pathos.github.io/TheaterSearch/</id>
+  <link href="https://recycled-pathos.github.io/TheaterSearch/" rel="alternate" type="text/html"/>
+  <link href="https://recycled-pathos.github.io/TheaterSearch/feed.xml" rel="self" type="application/atom+xml"/>
+  <updated>2026-12-11T19:55:55+00:00</updated>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:deutsches-theater-goettingen-goettingen:20866b4000c17af5</id>
+    <title>Auszubildende*n — Deutsches Theater Göttingen (Göttingen)</title>
+    <link href="https://www.dt-goettingen.de/haus/karriere" rel="alternate"/>
+    <updated>2026-12-11T19:55:55+00:00</updated>
+    <author><name>Deutsches Theater Göttingen</name></author>
+    <summary>Deutsches Theater Göttingen (Göttingen) — Apprenticeship (Ausbildung)</summary>
+  </entry>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:deutsches-theater-goettingen-goettingen:3f99d305a1ddc91b</id>
+    <title>zum/zur Maskenbildner*in — Deutsches Theater Göttingen (Göttingen)</title>
+    <link href="https://www.dt-goettingen.de/haus/karriere" rel="alternate"/>
+    <updated>2026-12-11T19:55:55+00:00</updated>
+    <author><name>Deutsches Theater Göttingen</name></author>
+    <summary>Deutsches Theater Göttingen (Göttingen) — Costume, make-up &amp; workshops</summary>
+  </entry>
+</feed>

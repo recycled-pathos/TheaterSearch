@@ -33,16 +33,38 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python tools/build_candidates.py
-      - run: python -m scraper.discover ${{ inputs.fresh && '--fresh' || '' }}
+      - name: Run discovery
+        env:
+          FRESH: ${{ inputs.fresh }}
+        run: |
+          if [ "$FRESH" = "true" ]; then
+            python -m scraper.discover --fresh
+          else
+            python -m scraper.discover
+          fi
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/raw/candidates.json docs/data/venues.json
-          git diff --cached --quiet || git commit -m "Rediscover job pages $(date -u +'%Y-%m-%d')"
-          # generated files only: if another run pushed meanwhile, keep this run's newer results
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Rediscover job pages $(date -u +'%Y-%m-%d')"
           for i in 1 2 3; do
-            git pull --rebase -X theirs && git push && exit 0
+            git fetch origin main
+            if git log HEAD..origin/main --format='%an' -- data/overrides.yaml data/curated.yaml scraper/ | grep -Fxv 'github-actions[bot]' | grep -q .; then
+              echo "Manual changes landed on main during this run; aborting push to avoid clobbering."
+              exit 1
+            fi
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+              exit 0
+            fi
             git rebase --abort 2>/dev/null || true
             sleep 10
           done

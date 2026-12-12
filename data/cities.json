@@ -2,600 +2,700 @@
  {
   "name": "Berlin",
   "population": 3700577,
+  "state": "Berlin",
   "wikidata": "Q64",
   "rank": 1
  },
  {
   "name": "Hamburg",
   "population": 1869473,
+  "state": "Hamburg",
   "wikidata": "Q1055",
   "rank": 2
  },
  {
   "name": "München",
   "population": 1505036,
+  "state": "Bayern",
   "wikidata": "Q1726",
   "rank": 3
  },
  {
   "name": "Köln",
   "population": 1025523,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q365",
   "rank": 4
  },
  {
   "name": "Frankfurt am Main",
   "population": 760656,
+  "state": "Hessen",
   "wikidata": "Q1794",
   "rank": 5
  },
  {
   "name": "Düsseldorf",
   "population": 619444,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q1718",
   "rank": 6
  },
  {
   "name": "Leipzig",
   "population": 615932,
+  "state": "Sachsen",
   "wikidata": "Q2079",
   "rank": 7
  },
  {
   "name": "Stuttgart",
   "population": 609365,
+  "state": "Baden-Württemberg",
   "wikidata": "Q1022",
   "rank": 8
  },
  {
   "name": "Dortmund",
   "population": 600880,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q1295",
   "rank": 9
  },
  {
   "name": "Bremen",
   "population": 588413,
+  "state": "Bremen",
   "wikidata": "Q24879",
   "rank": 10
  },
  {
   "name": "Essen",
   "population": 573618,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2066",
   "rank": 11
  },
  {
   "name": "Dresden",
   "population": 562764,
+  "state": "Sachsen",
   "wikidata": "Q1731",
   "rank": 12
  },
  {
   "name": "Nürnberg",
   "population": 531159,
+  "state": "Bayern",
   "wikidata": "Q2090",
   "rank": 13
  },
  {
   "name": "Hannover",
   "population": 522803,
+  "state": "Niedersachsen",
   "wikidata": "Q1715",
   "rank": 14
  },
  {
   "name": "Duisburg",
   "population": 500810,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2100",
   "rank": 15
  },
  {
   "name": "Bochum",
   "population": 358880,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2103",
   "rank": 16
  },
  {
   "name": "Wuppertal",
   "population": 357243,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2107",
   "rank": 17
  },
  {
   "name": "Bielefeld",
   "population": 331419,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2112",
   "rank": 18
  },
  {
   "name": "Bonn",
   "population": 323587,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q586",
   "rank": 19
  },
  {
   "name": "Mannheim",
   "population": 319536,
+  "state": "Baden-Württemberg",
   "wikidata": "Q2119",
   "rank": 20
  },
  {
   "name": "Karlsruhe",
   "population": 309247,
+  "state": "Baden-Württemberg",
   "wikidata": "Q1040",
   "rank": 21
  },
  {
   "name": "Münster",
   "population": 306368,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2742",
   "rank": 22
  },
  {
   "name": "Augsburg",
   "population": 301786,
+  "state": "Bayern",
   "wikidata": "Q2749",
   "rank": 23
  },
  {
   "name": "Wiesbaden",
   "population": 288584,
+  "state": "Hessen",
   "wikidata": "Q1721",
   "rank": 24
  },
  {
   "name": "Mönchengladbach",
   "population": 267176,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2758",
   "rank": 25
  },
  {
   "name": "Gelsenkirchen",
   "population": 266199,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2765",
   "rank": 26
  },
  {
   "name": "Aachen",
   "population": 263703,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q1017",
   "rank": 27
  },
  {
   "name": "Braunschweig",
   "population": 252811,
+  "state": "Niedersachsen",
   "wikidata": "Q2773",
   "rank": 28
  },
  {
   "name": "Kiel",
   "population": 251842,
+  "state": "Schleswig-Holstein",
   "wikidata": "Q1707",
   "rank": 29
  },
  {
   "name": "Chemnitz",
   "population": 247252,
+  "state": "Sachsen",
   "wikidata": "Q2795",
   "rank": 30
  },
  {
   "name": "Magdeburg",
   "population": 244494,
+  "state": "Sachsen-Anhalt",
   "wikidata": "Q1733",
   "rank": 31
  },
  {
   "name": "Freiburg im Breisgau",
   "population": 238299,
+  "state": "Baden-Württemberg",
   "wikidata": "Q2833",
   "rank": 32
  },
  {
   "name": "Krefeld",
   "population": 230738,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2805",
   "rank": 33
  },
  {
   "name": "Halle (Saale)",
   "population": 226186,
+  "state": "Sachsen-Anhalt",
   "wikidata": "Q2814",
   "rank": 34
  },
  {
   "name": "Mainz",
   "population": 223888,
+  "state": "Rheinland-Pfalz",
   "wikidata": "Q1720",
   "rank": 35
  },
  {
   "name": "Erfurt",
   "population": 217159,
+  "state": "Thüringen",
   "wikidata": "Q1729",
   "rank": 36
  },
  {
   "name": "Lübeck",
   "population": 217061,
+  "state": "Schleswig-Holstein",
   "wikidata": "Q2843",
   "rank": 37
  },
  {
   "name": "Oberhausen",
   "population": 213178,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2838",
   "rank": 38
  },
  {
   "name": "Rostock",
   "population": 204929,
+  "state": "Mecklenburg-Vorpommern",
   "wikidata": "Q2861",
   "rank": 39
  },
  {
   "name": "Kassel",
   "population": 196799,
+  "state": "Hessen",
   "wikidata": "Q2865",
   "rank": 40
  },
  {
   "name": "Hagen",
   "population": 189983,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2871",
   "rank": 41
  },
  {
   "name": "Potsdam",
   "population": 185137,
+  "state": "Brandenburg",
   "wikidata": "Q1711",
   "rank": 42
  },
  {
   "name": "Saarbrücken",
   "population": 182859,
+  "state": "Saarland",
   "wikidata": "Q1724",
   "rank": 43
  },
  {
   "name": "Hamm",
   "population": 179108,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2880",
   "rank": 44
  },
  {
   "name": "Ludwigshafen am Rhein",
   "population": 177355,
+  "state": "Rheinland-Pfalz",
   "wikidata": "Q2910",
   "rank": 45
  },
  {
   "name": "Oldenburg",
   "population": 177055,
+  "state": "Niedersachsen",
   "wikidata": "Q2936",
   "rank": 46
  },
  {
   "name": "Mülheim an der Ruhr",
   "population": 171674,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2899",
   "rank": 47
  },
  {
   "name": "Leverkusen",
   "population": 168299,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2938",
   "rank": 48
  },
  {
   "name": "Darmstadt",
   "population": 168253,
+  "state": "Hessen",
   "wikidata": "Q2973",
   "rank": 49
  },
  {
   "name": "Osnabrück",
   "population": 166257,
+  "state": "Niedersachsen",
   "wikidata": "Q2916",
   "rank": 50
  },
  {
   "name": "Solingen",
   "population": 164621,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2942",
   "rank": 51
  },
  {
   "name": "Herne",
   "population": 156266,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2904",
   "rank": 52
  },
  {
   "name": "Heidelberg",
   "population": 156092,
+  "state": "Baden-Württemberg",
   "wikidata": "Q2966",
   "rank": 53
  },
  {
   "name": "Paderborn",
   "population": 155906,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2971",
   "rank": 54
  },
  {
   "name": "Neuss",
   "population": 153767,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q2948",
   "rank": 55
  },
  {
   "name": "Regensburg",
   "population": 151517,
+  "state": "Bayern",
   "wikidata": "Q2978",
   "rank": 56
  },
  {
   "name": "Ingolstadt",
   "population": 140799,
+  "state": "Bayern",
   "wikidata": "Q3004",
   "rank": 57
  },
  {
   "name": "Pforzheim",
   "population": 134422,
+  "state": "Baden-Württemberg",
   "wikidata": "Q3046",
   "rank": 58
  },
  {
   "name": "Würzburg",
   "population": 133753,
+  "state": "Bayern",
   "wikidata": "Q2999",
   "rank": 59
  },
  {
   "name": "Offenbach am Main",
   "population": 133195,
+  "state": "Hessen",
   "wikidata": "Q3042",
   "rank": 60
  },
  {
   "name": "Heilbronn",
   "population": 132516,
+  "state": "Baden-Württemberg",
   "wikidata": "Q715",
   "rank": 61
  },
  {
   "name": "Fürth",
   "population": 131344,
+  "state": "Bayern",
   "wikidata": "Q3075",
   "rank": 62
  },
  {
   "name": "Göttingen",
   "population": 130521,
+  "state": "Niedersachsen",
   "wikidata": "Q3033",
   "rank": 63
  },
  {
   "name": "Ulm",
   "population": 130288,
+  "state": "Baden-Württemberg",
   "wikidata": "Q3012",
   "rank": 64
  },
  {
   "name": "Wolfsburg",
   "population": 129813,
+  "state": "Niedersachsen",
   "wikidata": "Q3014",
   "rank": 65
  },
  {
   "name": "Reutlingen",
   "population": 119040,
+  "state": "Baden-Württemberg",
   "wikidata": "Q3085",
   "rank": 66
  },
  {
   "name": "Bremerhaven",
   "population": 118502,
+  "state": "Bremen",
   "wikidata": "Q2706",
   "rank": 67
  },
  {
   "name": "Bottrop",
   "population": 118482,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3069",
   "rank": 68
  },
  {
   "name": "Erlangen",
   "population": 116450,
+  "state": "Bayern",
   "wikidata": "Q3126",
   "rank": 69
  },
  {
   "name": "Recklinghausen",
   "population": 114851,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3050",
   "rank": 70
  },
  {
   "name": "Remscheid",
   "population": 113333,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3097",
   "rank": 71
  },
  {
   "name": "Koblenz",
   "population": 113020,
+  "state": "Rheinland-Pfalz",
   "wikidata": "Q3104",
   "rank": 72
  },
  {
   "name": "Bergisch Gladbach",
   "population": 111174,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3117",
   "rank": 73
  },
  {
   "name": "Jena",
   "population": 109353,
+  "state": "Thüringen",
   "wikidata": "Q3150",
   "rank": 74
  },
  {
   "name": "Trier",
   "population": 105054,
+  "state": "Rheinland-Pfalz",
   "wikidata": "Q3138",
   "rank": 75
  },
  {
   "name": "Salzgitter",
   "population": 104433,
+  "state": "Niedersachsen",
   "wikidata": "Q3200",
   "rank": 76
  },
  {
   "name": "Siegen",
   "population": 102450,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3167",
   "rank": 77
  },
  {
   "name": "Moers",
   "population": 101298,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3132",
   "rank": 78
  },
  {
   "name": "Kaiserslautern",
   "population": 100247,
+  "state": "Rheinland-Pfalz",
   "wikidata": "Q3758",
   "rank": 79
  },
  {
   "name": "Gütersloh",
   "population": 99854,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3771",
   "rank": 80
  },
  {
   "name": "Hanau",
   "population": 98582,
+  "state": "Hessen",
   "wikidata": "Q3802",
   "rank": 81
  },
  {
   "name": "Hildesheim",
   "population": 98207,
+  "state": "Niedersachsen",
   "wikidata": "Q3185",
   "rank": 82
  },
  {
   "name": "Schwerin",
   "population": 97922,
+  "state": "Mecklenburg-Vorpommern",
   "wikidata": "Q1709",
   "rank": 83
  },
  {
   "name": "Flensburg",
   "population": 95568,
+  "state": "Schleswig-Holstein",
   "wikidata": "Q3798",
   "rank": 84
  },
  {
   "name": "Esslingen am Neckar",
   "population": 95419,
+  "state": "Baden-Württemberg",
   "wikidata": "Q3786",
   "rank": 85
  },
  {
   "name": "Gera",
   "population": 95162,
+  "state": "Thüringen",
   "wikidata": "Q3750",
   "rank": 86
  },
  {
   "name": "Cottbus",
   "population": 95140,
+  "state": "Brandenburg",
   "wikidata": "Q3214",
   "rank": 87
  },
  {
   "name": "Düren",
   "population": 94539,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q1884",
   "rank": 88
  },
  {
   "name": "Ludwigsburg",
   "population": 93002,
+  "state": "Baden-Württemberg",
   "wikidata": "Q622",
   "rank": 89
  },
  {
   "name": "Tübingen",
   "population": 92607,
+  "state": "Baden-Württemberg",
   "wikidata": "Q3806",
   "rank": 90
  },
  {
   "name": "Witten",
   "population": 91474,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3764",
   "rank": 91
  },
  {
   "name": "Iserlohn",
   "population": 91317,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q1130",
   "rank": 92
  },
  {
   "name": "Villingen-Schwenningen",
   "population": 89766,
+  "state": "Baden-Württemberg",
   "wikidata": "Q3865",
   "rank": 93
  },
  {
   "name": "Ratingen",
   "population": 88914,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3791",
   "rank": 94
  },
  {
   "name": "Gießen",
   "population": 88544,
+  "state": "Hessen",
   "wikidata": "Q3874",
   "rank": 95
  },
  {
   "name": "Worms",
   "population": 86921,
+  "state": "Rheinland-Pfalz",
   "wikidata": "Q3852",
   "rank": 96
  },
  {
   "name": "Marl",
   "population": 86899,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3813",
   "rank": 97
  },
  {
   "name": "Konstanz",
   "population": 86691,
+  "state": "Baden-Württemberg",
   "wikidata": "Q3834",
   "rank": 98
  },
  {
   "name": "Zwickau",
   "population": 86405,
+  "state": "Sachsen",
   "wikidata": "Q3778",
   "rank": 99
  },
  {
   "name": "Lünen",
   "population": 85844,
+  "state": "Nordrhein-Westfalen",
   "wikidata": "Q3822",
   "rank": 100
  }
