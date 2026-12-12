@@ -24,7 +24,11 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m scraper.check
+      - name: Install Playwright Chromium for JS-rendered sites
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - run: python -m scraper.check --browser
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"

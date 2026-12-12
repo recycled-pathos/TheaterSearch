@@ -7,19 +7,20 @@
 # --- Aachen ---
 - {name: "Das Da Theater", city: "Aachen", type: "private theatre", homepage: "dasda.de", source: "wikidata"}
 - {name: "Theater 99", city: "Aachen", homepage: "theater99.de", source: "wikidata"}
-- {name: "Theater K", city: "Aachen", homepage: null, source: "unconfirmed"}
+- {name: "Theater K", city: "Aachen", homepage: "https://www.theaterk.com", source: "web search"}
 
 # --- Augsburg ---
-- {name: "Junges Theater Augsburg", city: "Augsburg", type: "children & youth theatre", homepage: null, source: "unconfirmed"}
+- {name: "Junges Theater Augsburg", city: "Augsburg", type: "children & youth theatre", homepage: "https://www.jt-augsburg.de", source: "web search"}
 - {name: "Parktheater im Kurhaus Göggingen", city: "Augsburg", homepage: "parktheater.de", source: "openstreetmap:node/261072489"}
 - {name: "Sensemble Theater", city: "Augsburg", homepage: "sensemble.de", source: "wikidata"}
 
 # --- Bergisch Gladbach ---
 - {name: "Bürgerhaus Bergischer Löwe", city: "Bergisch Gladbach", type: "culture centre", homepage: "bergischerloewe.de", source: "wikidata"}
-- {name: "Theas Theater", city: "Bergisch Gladbach", homepage: null, source: "unconfirmed"}
+- {name: "Theas Theater", city: "Bergisch Gladbach", homepage: "https://www.theas.de", source: "web search"}
 
 # --- Berlin ---
 - {name: "Bar jeder Vernunft", city: "Berlin", type: "cabaret/variety", homepage: "bar-jeder-vernunft.de", source: "wikidata"}
+- {name: "Dachverband Tanz Deutschland", city: "Berlin", type: "dance house", homepage: "https://www.dachverband-tanz.de", source: "web search"}
 - {name: "Die Wühlmäuse", city: "Berlin", type: "cabaret/variety", homepage: "wuehlmaeuse.de", source: "wikidata"}
 - {name: "Distel Kabarett-Theater", city: "Berlin", type: "cabaret/variety", homepage: "distel-berlin.de", source: "buehnenverein"}
 - {name: "Friedrichstadt-Palast", city: "Berlin", type: "revue theatre", homepage: "palast.berlin", source: "buehnenverein"}
@@ -27,32 +28,32 @@
 - {name: "Haus der Kulturen der Welt", city: "Berlin", type: "culture centre", homepage: "hkw.de", source: "wikidata"}
 - {name: "Komödie am Kurfürstendamm", city: "Berlin", type: "private theatre", homepage: "komoedie-berlin.de", source: "buehnenverein"}
 - {name: "Kulturbrauerei", city: "Berlin", type: "culture centre", homepage: "kulturbrauerei.de", source: "wikidata"}
-- {name: "Schlosspark Theater", city: "Berlin", type: "private theatre", homepage: null, source: "unconfirmed"}
+- {name: "Schlosspark Theater", city: "Berlin", type: "private theatre", homepage: "https://www.schlossparktheater.de", source: "web search"}
 - {name: "silent green Kulturquartier", city: "Berlin", type: "culture centre", homepage: "https://www.silent-green.net", source: "web search"}
 - {name: "Theater an der Parkaue", city: "Berlin", type: "children & youth theatre", homepage: "parkaue.de", source: "buehnenverein"}
 - {name: "Tipi am Kanzleramt", city: "Berlin", type: "cabaret/variety", homepage: "tipi-am-kanzleramt.de", source: "wikidata"}
 - {name: "Wintergarten Varieté", city: "Berlin", type: "cabaret/variety", homepage: "wintergarten-berlin.de", source: "wikidata"}
 
 # --- Bielefeld ---
-- {name: "Alarm Theater", city: "Bielefeld", homepage: null, source: "unconfirmed"}
+- {name: "Alarm Theater", city: "Bielefeld", homepage: "https://www.alarmtheater.de", source: "web search"}
 - {name: "Theaterlabor Bielefeld", city: "Bielefeld", homepage: "theaterlabor.eu", source: "openstreetmap:node/302881295"}
-- {name: "Trotz Alledem Theater", city: "Bielefeld", homepage: null, source: "unconfirmed"}
+- {name: "Trotz Alledem Theater", city: "Bielefeld", homepage: "https://www.trotz-alledem-theater.de", source: "web search"}
 
 # --- Bochum ---
 - {name: "Bahnhof Langendreer", city: "Bochum", type: "culture centre", homepage: "bahnhof-langendreer.de", source: "wikidata:Q1791903"}
 - {name: "Rottstr5 Theater", city: "Bochum", homepage: "rottstr5-theater.de", source: "wikidata"}
 - {name: "Ruhrtriennale", city: "Bochum", type: "festival", homepage: "ruhrtriennale.de", source: "wikidata:Q2175138"}
-- {name: "Theater Total", city: "Bochum", homepage: null, source: "unconfirmed"}
-- {name: "Urbane Künste Ruhr", city: "Bochum", type: "festival", homepage: null, source: "unconfirmed"}
+- {name: "Theater Total", city: "Bochum", homepage: "https://www.theatertotal.de", source: "web search"}
+- {name: "Urbane Künste Ruhr", city: "Bochum", type: "festival", homepage: "https://www.urbanekuensteruhr.de", source: "web search"}
 
 # --- Bonn ---
 - {name: "Brotfabrik Bonn", city: "Bonn", type: "culture centre", homepage: "brotfabrik-bonn.de", source: "openstreetmap:way/88866595"}
 - {name: "Contra-Kreis-Theater", city: "Bonn", type: "private theatre", homepage: "contra-kreis-theater.de", source: "buehnenverein"}
-- {name: "fringe ensemble", city: "Bonn", homepage: null, source: "unconfirmed"}
+- {name: "fringe ensemble", city: "Bonn", homepage: "https://fringe-ensemble.de", source: "web search"}
 - {name: "Haus der Springmaus", city: "Bonn", type: "cabaret/variety", homepage: "springmaus-theater.de", source: "openstreetmap:way/164737694"}
 - {name: "Pantheon Theater", city: "Bonn", type: "cabaret/variety", homepage: "pantheon.de", source: "openstreetmap:node/480166807"}
 - {name: "Theater im Ballsaal", city: "Bonn", homepage: "theater-im-ballsaal.de", source: "openstreetmap:node/596737098"}
-- {name: "Theater Marabu", city: "Bonn", type: "children & youth theatre", homepage: null, source: "unconfirmed"}
+- {name: "Theater Marabu", city: "Bonn", type: "children & youth theatre", homepage: "https://www.theater-marabu.de", source: "web search"}
 
 # --- Braunschweig ---
 - {name: "Brunsviga Kulturzentrum", city: "Braunschweig", type: "culture centre", homepage: "brunsviga-kulturzentrum.de", source: "openstreetmap:way/27037641"}
@@ -61,19 +62,19 @@
 - {name: "Theater Fadenschein", city: "Braunschweig", type: "puppet theatre", homepage: "fadenschein.de", source: "openstreetmap:node/1212937472"}
 
 # --- Bremen ---
-- {name: "bremer shakespeare company", city: "Bremen", homepage: null, source: "unconfirmed"}
+- {name: "bremer shakespeare company", city: "Bremen", homepage: "https://www.shakespeare-company.com", source: "web search"}
 - {name: "Kulturzentrum Schlachthof Bremen", city: "Bremen", type: "culture centre", homepage: "schlachthof-bremen.de", source: "openstreetmap:way/23044599"}
 - {name: "Schwankhalle", city: "Bremen", type: "production house", homepage: "schwankhalle.de", source: "openstreetmap:node/270379789"}
-- {name: "steptext dance project", city: "Bremen", type: "dance house", homepage: null, source: "unconfirmed"}
-- {name: "Theater Metronom / Packhaus Theater", city: "Bremen", homepage: null, source: "unconfirmed"}
+- {name: "steptext dance project", city: "Bremen", type: "dance house", homepage: "https://steptext.net", source: "web search"}
+- {name: "Theater Metronom / Packhaus Theater", city: "Bremen", homepage: "https://packhaus.theater", source: "web search"}
 - {name: "Theaterhaus Schnürschuh", city: "Bremen", type: "children & youth theatre", homepage: "schnuerschuh-theater.de", source: "wikidata"}
 - {name: "Theaterschiff Bremen", city: "Bremen", type: "private theatre", homepage: "theaterschiff-bremen.de", source: "buehnenverein"}
 
 # --- Burladingen ---
-- {name: "Theater Lindenhof Melchingen", city: "Burladingen", type: "public/established theatre", homepage: null, source: "unconfirmed"}
+- {name: "Theater Lindenhof Melchingen", city: "Burladingen", type: "public/established theatre", homepage: "https://www.theater-lindenhof.de", source: "web search"}
 
 # --- Chemnitz ---
-- {name: "Fritz Theater Chemnitz", city: "Chemnitz", homepage: null, source: "unconfirmed"}
+- {name: "Fritz Theater Chemnitz", city: "Chemnitz", homepage: "https://www.fritz-theater.de", source: "web search"}
 - {name: "Weltecho", city: "Chemnitz", type: "culture centre", homepage: "weltecho.eu", source: "wikidata:Q50843761"}
 
 # --- Cottbus ---
@@ -82,18 +83,18 @@
 
 # --- Darmstadt ---
 - {name: "Centralstation Darmstadt", city: "Darmstadt", type: "culture centre", homepage: "centralstation-darmstadt.de", source: "wikidata"}
-- {name: "Halbneun Theater", city: "Darmstadt", type: "cabaret/variety", homepage: null, source: "unconfirmed"}
+- {name: "Halbneun Theater", city: "Darmstadt", type: "cabaret/variety", homepage: "https://halbneuntheater.de", source: "web search"}
 - {name: "HoffART Theater", city: "Darmstadt", homepage: "hoffart-theater.de", source: "openstreetmap:node/2354468859"}
 - {name: "Kikeriki Theater", city: "Darmstadt", homepage: "https://www.comedyhall.de/", source: "openstreetmap:node/1025119324"}
 - {name: "Theater im Pädagog", city: "Darmstadt", homepage: "https://paedagogtheater.de/", source: "openstreetmap:node/2848814684"}
-- {name: "Theater Moller Haus", city: "Darmstadt", homepage: null, source: "unconfirmed"}
+- {name: "Theater Moller Haus", city: "Darmstadt", homepage: "https://theatermollerhaus.de", source: "web search"}
 
 # --- Dortmund ---
-- {name: "Dortmunder U", city: "Dortmund", type: "culture centre", homepage: null, source: "unconfirmed"}
-- {name: "Roto Theater", city: "Dortmund", homepage: null, source: "unconfirmed"}
+- {name: "Dortmunder U", city: "Dortmund", type: "culture centre", homepage: "https://www.dortmunder-u.de", source: "web search"}
+- {name: "Roto Theater", city: "Dortmund", homepage: "https://www.rototheater.de", source: "web search"}
 - {name: "Theater Fletch Bizzel", city: "Dortmund", homepage: "fletch-bizzel.de", source: "wikidata"}
 - {name: "Theater im Depot", city: "Dortmund", homepage: "theaterimdepot.de", source: "openstreetmap:node/660583811"}
-- {name: "Theaterfestival Favoriten", city: "Dortmund", type: "festival", homepage: null, source: "unconfirmed"}
+- {name: "Theaterfestival Favoriten", city: "Dortmund", type: "festival", homepage: "https://favoriten-festival.de", source: "web search"}
 
 # --- Dresden ---
 - {name: "Boulevardtheater Dresden", city: "Dresden", type: "private theatre", homepage: "boulevardtheater.de", source: "wikidata:Q105541331"}
@@ -108,24 +109,27 @@
 
 # --- Duisburg ---
 - {name: "Hundertmeister", city: "Duisburg", type: "culture centre", homepage: null, source: "unconfirmed"}
-- {name: "Kom'ma Theater", city: "Duisburg", type: "children & youth theatre", homepage: null, source: "unconfirmed"}
+- {name: "Kom'ma Theater", city: "Duisburg", type: "children & youth theatre", homepage: "https://kommatheater.de", source: "web search"}
+
+# --- Düren ---
+- {name: "KOMM Kulturzentrum Düren", city: "Düren", type: "culture centre", homepage: "https://komm-dueren.de", source: "web search"}
 
 # --- Düsseldorf ---
 - {name: "Capitol Theater Düsseldorf", city: "Düsseldorf", type: "musical", homepage: "capitol-theater.de", source: "openstreetmap:node/4734333859"}
-- {name: "Düsseldorfer Marionetten-Theater", city: "Düsseldorf", type: "puppet theatre", homepage: null, source: "unconfirmed"}
+- {name: "Düsseldorfer Marionetten-Theater", city: "Düsseldorf", type: "puppet theatre", homepage: "https://marionettentheater-duesseldorf.de", source: "web search"}
 - {name: "FFT Düsseldorf", city: "Düsseldorf", type: "production house", homepage: "fft-duesseldorf.de", source: "openstreetmap:node/702299246"}
-- {name: "Impulse Theater Festival", city: "Düsseldorf", type: "festival", homepage: null, source: "unconfirmed"}
-- {name: "Kom(m)ödchen", city: "Düsseldorf", type: "cabaret/variety", homepage: null, source: "unconfirmed"}
+- {name: "Impulse Theater Festival", city: "Düsseldorf", type: "festival", homepage: "https://impulsefestival.de", source: "web search"}
+- {name: "Kom(m)ödchen", city: "Düsseldorf", type: "cabaret/variety", homepage: "https://www.kommoedchen.de", source: "web search"}
 - {name: "Komödie Düsseldorf", city: "Düsseldorf", type: "private theatre", homepage: null, source: "unconfirmed"}
 - {name: "Savoy Theater", city: "Düsseldorf", homepage: "savoy-theater.de", source: "wikidata"}
 - {name: "Takelgarn Theater", city: "Düsseldorf", homepage: null, source: "unconfirmed"}
 - {name: "tanzhaus nrw", city: "Düsseldorf", type: "dance house", homepage: "tanzhaus-nrw.de", source: "wikidata"}
 - {name: "Theater an der Kö", city: "Düsseldorf", type: "private theatre", homepage: "theateranderkoe.de", source: "buehnenverein"}
 - {name: "Theater der Klänge", city: "Düsseldorf", homepage: "theater-der-klaenge.de", source: "openstreetmap:node/5308064437"}
-- {name: "zakk", city: "Düsseldorf", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "zakk", city: "Düsseldorf", type: "culture centre", homepage: "https://www.zakk.de", source: "web search"}
 
 # --- Erfurt ---
-- {name: "Kabarett Die Arche", city: "Erfurt", type: "cabaret/variety", homepage: null, source: "unconfirmed"}
+- {name: "Kabarett Die Arche", city: "Erfurt", type: "cabaret/variety", homepage: "https://www.kabarett-diearche.de", source: "web search"}
 - {name: "Theater Die Schotte", city: "Erfurt", type: "children & youth theatre", homepage: "https://dieschotte.de/", source: "openstreetmap:way/148890439"}
 - {name: "Theater Waidspeicher", city: "Erfurt", type: "puppet theatre", homepage: "waidspeicher.de", source: "buehnenverein"}
 
@@ -136,11 +140,11 @@
 # --- Essen ---
 - {name: "Colosseum Theater", city: "Essen", type: "musical", homepage: "colosseumtheater.de", source: "wikidata"}
 - {name: "Katakomben-Theater", city: "Essen", homepage: "katakomben-theater.de", source: "openstreetmap:node/651660124"}
-- {name: "Maschinenhaus Essen", city: "Essen", homepage: null, source: "unconfirmed"}
+- {name: "Maschinenhaus Essen", city: "Essen", homepage: "https://www.maschinenhaus-essen.de", source: "web search"}
 - {name: "PACT Zollverein", city: "Essen", type: "production house", homepage: "pact-zollverein.de", source: "openstreetmap:way/55070885"}
 - {name: "Studio-Bühne Essen", city: "Essen", homepage: "studio-buehne-essen.de", source: "wikidata"}
 - {name: "Theater Courage", city: "Essen", homepage: "https://theatercourage.de/", source: "openstreetmap:node/352651304"}
-- {name: "Theater Freudenhaus", city: "Essen", homepage: null, source: "unconfirmed"}
+- {name: "Theater Freudenhaus", city: "Essen", homepage: "https://www.grend.de", source: "web search"}
 - {name: "Theater im Rathaus Essen", city: "Essen", type: "private theatre", homepage: "theater-im-rathaus.de", source: "buehnenverein"}
 - {name: "Zeche Carl", city: "Essen", type: "culture centre", homepage: "zechecarl.de", source: "wikidata:Q169709"}
 
@@ -155,14 +159,14 @@
 - {name: "Die Käs", city: "Frankfurt am Main", type: "cabaret/variety", homepage: "diekaes.de", source: "wikidata"}
 - {name: "English Theatre Frankfurt", city: "Frankfurt am Main", type: "private theatre", homepage: "english-theatre.de", source: "buehnenverein"}
 - {name: "Frankfurt LAB", city: "Frankfurt am Main", homepage: "frankfurt-lab.de", source: "wikidata"}
-- {name: "Freies Theaterhaus Frankfurt", city: "Frankfurt am Main", type: "children & youth theatre", homepage: null, source: "unconfirmed"}
+- {name: "Freies Theaterhaus Frankfurt", city: "Frankfurt am Main", type: "children & youth theatre", homepage: "https://www.theaterhaus-frankfurt.de", source: "web search"}
 - {name: "Fritz Rémond Theater", city: "Frankfurt am Main", type: "private theatre", homepage: "fritzremond.de", source: "wikidata"}
 - {name: "Gallus Theater", city: "Frankfurt am Main", homepage: "gallustheater.de", source: "wikidata:Q1492603"}
 - {name: "Internationales Theater Frankfurt", city: "Frankfurt am Main", homepage: "internationales-theater.de", source: "openstreetmap:node/6892872187"}
 - {name: "Künstlerhaus Mousonturm", city: "Frankfurt am Main", type: "production house", homepage: "mousonturm.de", source: "wikidata"}
 - {name: "Landungsbrücken Frankfurt", city: "Frankfurt am Main", homepage: "landungsbruecken.org", source: "wikidata:Q1804709"}
 - {name: "Neues Theater Höchst", city: "Frankfurt am Main", homepage: "neues-theater.de", source: "wikidata:Q135943445"}
-- {name: "Papageno Musiktheater", city: "Frankfurt am Main", homepage: null, source: "unconfirmed"}
+- {name: "Papageno Musiktheater", city: "Frankfurt am Main", homepage: "https://papageno-theater.de", source: "web search"}
 - {name: "Stalburg Theater", city: "Frankfurt am Main", homepage: "stalburg.de", source: "wikidata"}
 - {name: "Theater Alte Brücke", city: "Frankfurt am Main", homepage: "theater-alte-bruecke.de", source: "wikidata"}
 - {name: "Theater Willy Praml", city: "Frankfurt am Main", homepage: "https://theaterwillypraml.de/", source: "wikidata:Q2415983"}
@@ -179,14 +183,14 @@
 - {name: "Comödie Fürth", city: "Fürth", type: "private theatre", homepage: "comoedie.de", source: "wikidata:Q1123338"}
 
 # --- Gelsenkirchen ---
-- {name: "Consol Theater", city: "Gelsenkirchen", type: "children & youth theatre", homepage: null, source: "unconfirmed"}
+- {name: "Consol Theater", city: "Gelsenkirchen", type: "children & youth theatre", homepage: "https://www.consoltheater.de", source: "web search"}
 
 # --- Göttingen ---
-- {name: "boat people projekt", city: "Göttingen", homepage: null, source: "unconfirmed"}
+- {name: "boat people projekt", city: "Göttingen", homepage: "https://boatpeopleprojekt.de", source: "web search"}
 - {name: "Junges Theater Göttingen", city: "Göttingen", homepage: "junges-theater.de", source: "buehnenverein"}
 
 # --- Gütersloh ---
-- {name: "Die Weberei", city: "Gütersloh", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Die Weberei", city: "Gütersloh", type: "culture centre", homepage: "https://www.die-weberei.de", source: "web search"}
 - {name: "Theater Gütersloh", city: "Gütersloh", homepage: "theater-gt.de", source: "wikidata"}
 
 # --- Hagen ---
@@ -201,7 +205,7 @@
 - {name: "Altonaer Theater", city: "Hamburg", type: "private theatre", homepage: "altonaer-theater.de", source: "buehnenverein"}
 - {name: "Ernst Deutsch Theater", city: "Hamburg", type: "private theatre", homepage: "ernst-deutsch-theater.de", source: "buehnenverein"}
 - {name: "Fabrik Hamburg", city: "Hamburg", type: "culture centre", homepage: "fabrik.de", source: "openstreetmap:way/51396752"}
-- {name: "First Stage Theater", city: "Hamburg", homepage: null, source: "unconfirmed"}
+- {name: "First Stage Theater", city: "Hamburg", homepage: "https://firststagehamburg.de", source: "web search"}
 - {name: "Fundus Theater", city: "Hamburg", type: "children & youth theatre", homepage: "https://fundus-theater.de", source: "web search"}
 - {name: "Hamburger Engelsaal", city: "Hamburg", type: "private theatre", homepage: "engelsaal.de", source: "openstreetmap:way/457334282"}
 - {name: "Hamburger Kammerspiele", city: "Hamburg", type: "private theatre", homepage: "hamburger-kammerspiele.de", source: "buehnenverein"}
@@ -233,64 +237,64 @@
 - {name: "Theater am Aegi", city: "Hannover", type: "private theatre", homepage: "theater-am-aegi.de", source: "wikidata"}
 - {name: "Theater in der List", city: "Hannover", homepage: null, source: "unconfirmed"}
 - {name: "Theaterformen", city: "Hannover", type: "festival", homepage: "theaterformen.de", source: "wikidata:Q1253849"}
-- {name: "Theaterwerkstatt Hannover", city: "Hannover", homepage: null, source: "unconfirmed"}
+- {name: "Theaterwerkstatt Hannover", city: "Hannover", homepage: "https://www.theaterwerkstatt-hannover.de", source: "web search"}
 
 # --- Heidelberg ---
 - {name: "Karlstorbahnhof", city: "Heidelberg", type: "culture centre", homepage: "karlstorbahnhof.de", source: "openstreetmap:node/9637312475"}
-- {name: "Taeter Theater", city: "Heidelberg", homepage: null, source: "unconfirmed"}
-- {name: "UnterwegsTheater", city: "Heidelberg", type: "dance company", homepage: null, source: "unconfirmed"}
+- {name: "Taeter Theater", city: "Heidelberg", homepage: "https://www.taeter-theater.de", source: "web search"}
+- {name: "UnterwegsTheater", city: "Heidelberg", type: "dance company", homepage: "https://unterwegstheater.de", source: "web search"}
 - {name: "Zimmertheater Heidelberg", city: "Heidelberg", type: "private theatre", homepage: "zimmertheaterhd.de", source: "openstreetmap:node/1668500908"}
 
 # --- Heilbronn ---
 - {name: "Theaterschiff Heilbronn", city: "Heilbronn", homepage: "theaterschiff-heilbronn.de", source: "openstreetmap:way/34306031"}
 
 # --- Herne ---
-- {name: "Flottmann-Hallen", city: "Herne", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Flottmann-Hallen", city: "Herne", type: "culture centre", homepage: "https://www.flottmann-hallen.de", source: "web search"}
 
 # --- Hildesheim ---
-- {name: "Kulturfabrik Löseke", city: "Hildesheim", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Kulturfabrik Löseke", city: "Hildesheim", type: "culture centre", homepage: "https://www.kufa.info", source: "web search"}
 - {name: "Theaterhaus Hildesheim", city: "Hildesheim", homepage: "theaterhaus-hildesheim.de", source: "wikidata"}
 
 # --- Ingolstadt ---
-- {name: "Altstadttheater Ingolstadt", city: "Ingolstadt", homepage: null, source: "unconfirmed"}
+- {name: "Altstadttheater Ingolstadt", city: "Ingolstadt", homepage: "https://www.altstadttheater-ingolstadt.de", source: "web search"}
 
 # --- Jena ---
 - {name: "Theaterhaus Jena", city: "Jena", homepage: "theaterhaus-jena.de", source: "wikidata"}
-- {name: "Volksbad Jena / JenaKultur", city: "Jena", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Volksbad Jena / JenaKultur", city: "Jena", type: "culture centre", homepage: "https://www.volksbad-jena.de", source: "web search"}
 
 # --- Kaiserslautern ---
 - {name: "Kammgarn Kaiserslautern", city: "Kaiserslautern", type: "culture centre", homepage: "kammgarn.de", source: "openstreetmap:way/30654341"}
 
 # --- Karlsruhe ---
-- {name: "Die Käuze", city: "Karlsruhe", homepage: null, source: "unconfirmed"}
+- {name: "Die Käuze", city: "Karlsruhe", homepage: "https://kaeuze.de", source: "web search"}
 - {name: "Jakobus-Theater", city: "Karlsruhe", homepage: "jakobus-theater.de", source: "openstreetmap:node/656404292"}
 - {name: "Kammertheater Karlsruhe", city: "Karlsruhe", type: "private theatre", homepage: "kammertheater-karlsruhe.de", source: "buehnenverein"}
-- {name: "marotte Figurentheater", city: "Karlsruhe", type: "puppet theatre", homepage: null, source: "unconfirmed"}
+- {name: "marotte Figurentheater", city: "Karlsruhe", type: "puppet theatre", homepage: "https://www.marotte-theater.de", source: "web search"}
 - {name: "Tollhaus Karlsruhe", city: "Karlsruhe", type: "culture centre", homepage: "tollhaus.de", source: "openstreetmap:way/549437544"}
 
 # --- Kassel ---
 - {name: "Die Komödie Kassel", city: "Kassel", type: "private theatre", homepage: null, source: "unconfirmed"}
-- {name: "Kulturhaus Dock 4", city: "Kassel", type: "culture centre", homepage: null, source: "unconfirmed"}
-- {name: "Kulturzentrum Schlachthof Kassel", city: "Kassel", type: "culture centre", homepage: null, source: "unconfirmed"}
-- {name: "Theaterstübchen Kassel", city: "Kassel", homepage: null, source: "unconfirmed"}
+- {name: "Kulturhaus Dock 4", city: "Kassel", type: "culture centre", homepage: "https://www.dock4.de", source: "web search"}
+- {name: "Kulturzentrum Schlachthof Kassel", city: "Kassel", type: "culture centre", homepage: "https://www.schlachthof-kassel.de", source: "web search"}
+- {name: "Theaterstübchen Kassel", city: "Kassel", homepage: "https://www.theaterstuebchen.de", source: "web search"}
 
 # --- Kiel ---
 - {name: "Die Pumpe", city: "Kiel", type: "culture centre", homepage: "diepumpe.de", source: "wikidata"}
-- {name: "Hansa48", city: "Kiel", homepage: null, source: "unconfirmed"}
+- {name: "Hansa48", city: "Kiel", homepage: "https://hansa48.de", source: "web search"}
 
 # --- Koblenz ---
 - {name: "Kulturfabrik Koblenz", city: "Koblenz", type: "culture centre", homepage: "kufa-koblenz.de", source: "wikidata"}
 
 # --- Konstanz ---
-- {name: "Kulturzentrum K9", city: "Konstanz", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Kulturzentrum K9", city: "Konstanz", type: "culture centre", homepage: "https://www.k9-kulturzentrum.de/", source: "web search"}
 
 # --- Krefeld ---
 - {name: "Kresch Theater", city: "Krefeld", type: "children & youth theatre", homepage: "kresch.de", source: "buehnenverein"}
-- {name: "Kulturfabrik Krefeld", city: "Krefeld", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Kulturfabrik Krefeld", city: "Krefeld", type: "culture centre", homepage: "https://kufa-reloaded.de/", source: "web search"}
 
 # --- Köln ---
 - {name: "Alte Feuerwache Köln", city: "Köln", type: "culture centre", homepage: "altefeuerwachekoeln.de", source: "wikidata:Q132200473"}
-- {name: "Arkadaş Theater", city: "Köln", homepage: null, source: "unconfirmed"}
+- {name: "Arkadaş Theater", city: "Köln", homepage: "https://arkadastheaterkoeln.de/", source: "web search"}
 - {name: "ARTheater", city: "Köln", homepage: "artheater.de", source: "openstreetmap:way/27278864"}
 - {name: "Atelier Theater", city: "Köln", type: "cabaret/variety", homepage: "ateliertheater.de", source: "openstreetmap:node/54020150"}
 - {name: "Bühne der Kulturen", city: "Köln", homepage: "buehnederkulturen.de", source: "wikidata"}
@@ -298,21 +302,21 @@
 - {name: "Freies Werkstatt Theater", city: "Köln", homepage: "fwt-koeln.de", source: "wikidata"}
 - {name: "Horizont Theater", city: "Köln", homepage: "horizont-theater.de", source: "openstreetmap:node/643554530"}
 - {name: "Hänneschen-Theater", city: "Köln", type: "puppet theatre", homepage: "haenneschen.de", source: "wikidata"}
-- {name: "Kulturbunker Köln-Mülheim", city: "Köln", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Kulturbunker Köln-Mülheim", city: "Köln", type: "culture centre", homepage: "https://kulturbunker-muelheim.de/", source: "web search"}
 - {name: "Millowitsch Theater", city: "Köln", type: "private theatre", homepage: "millowitsch.de", source: "wikidata"}
 - {name: "Musical Dome Köln", city: "Köln", type: "musical", homepage: "musical-dome.de", source: "openstreetmap:way/16367389"}
 - {name: "Orangerie Theater", city: "Köln", homepage: "orangerie-theater.de", source: "openstreetmap:node/293147739"}
 - {name: "Senftöpfchen Theater", city: "Köln", type: "cabaret/variety", homepage: "senftoepfchen-theater.de", source: "wikidata"}
-- {name: "studiobühneköln", city: "Köln", homepage: null, source: "unconfirmed"}
-- {name: "TanzFaktur", city: "Köln", type: "dance house", homepage: null, source: "unconfirmed"}
+- {name: "studiobühneköln", city: "Köln", homepage: "https://studiobuehnekoeln.de/", source: "web search"}
+- {name: "TanzFaktur", city: "Köln", type: "dance house", homepage: "https://tanzfaktur.eu/", source: "web search"}
 - {name: "Theater der Keller", city: "Köln", homepage: "theater-der-keller.de", source: "buehnenverein"}
 - {name: "Theater im Bauturm", city: "Köln", homepage: "theater-im-bauturm.de", source: "wikidata"}
-- {name: "Theater Tiefrot", city: "Köln", homepage: null, source: "unconfirmed"}
+- {name: "Theater Tiefrot", city: "Köln", homepage: "https://www.theater-tiefrot.de/", source: "web search"}
 - {name: "Volksbühne am Rudolfplatz", city: "Köln", type: "private theatre", homepage: "volksbuehne-rudolfplatz.de", source: "openstreetmap:node/570694025"}
 
 # --- Leipzig ---
 - {name: "academixer", city: "Leipzig", type: "cabaret/variety", homepage: "academixer.com", source: "buehnenverein"}
-- {name: "Cammerspiele Leipzig", city: "Leipzig", homepage: null, source: "unconfirmed"}
+- {name: "Cammerspiele Leipzig", city: "Leipzig", homepage: "https://www.cammerspiele.de/", source: "web search"}
 - {name: "Kabarett Theater Leipziger Funzel", city: "Leipzig", type: "cabaret/variety", homepage: null, source: "unconfirmed"}
 - {name: "Krystallpalast Varieté", city: "Leipzig", type: "cabaret/variety", homepage: "krystallpalast.de", source: "openstreetmap:node/310395312"}
 - {name: "LOFFT – Das Theater", city: "Leipzig", type: "production house", homepage: "lofft.de", source: "openstreetmap:node/7493939861"}
@@ -323,7 +327,7 @@
 - {name: "Westflügel Leipzig", city: "Leipzig", type: "puppet theatre", homepage: "westfluegel.de", source: "openstreetmap:node/469633224"}
 
 # --- Ludwigsburg ---
-- {name: "Ludwigsburger Schlossfestspiele", city: "Ludwigsburg", type: "festival", homepage: null, source: "unconfirmed"}
+- {name: "Ludwigsburger Schlossfestspiele", city: "Ludwigsburg", type: "festival", homepage: "https://schlossfestspiele.de/", source: "web search"}
 
 # --- Ludwigshafen am Rhein ---
 - {name: "Kulturzentrum dasHaus", city: "Ludwigshafen am Rhein", type: "culture centre", homepage: "dashaus-lu.de", source: "openstreetmap:node/14399627289"}
@@ -334,36 +338,36 @@
 - {name: "Theater Partout", city: "Lübeck", homepage: null, source: "unconfirmed"}
 
 # --- Magdeburg ---
-- {name: "Feuerwache Sudenburg", city: "Magdeburg", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Feuerwache Sudenburg", city: "Magdeburg", type: "culture centre", homepage: "https://www.feuerwachemd.de/", source: "web search"}
 - {name: "Moritzhof", city: "Magdeburg", type: "culture centre", homepage: "moritzhof-magdeburg.de", source: "wikidata"}
 - {name: "Theater an der Angel", city: "Magdeburg", homepage: "theater-an-der-angel.de", source: "wikidata"}
-- {name: "Volksbad Buckau", city: "Magdeburg", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Volksbad Buckau", city: "Magdeburg", type: "culture centre", homepage: "https://www.courageimvolksbad.de/", source: "web search"}
 
 # --- Mainz ---
 - {name: "Frankfurter Hof Mainz", city: "Mainz", type: "culture centre", homepage: "frankfurter-hof-mainz.de", source: "openstreetmap:node/1447398027"}
 - {name: "KUZ Kulturzentrum Mainz", city: "Mainz", type: "culture centre", homepage: "https://www.kulturzentrummainz.de/", source: "openstreetmap:way/616777219"}
-- {name: "Mainzer Kammerspiele", city: "Mainz", homepage: null, source: "unconfirmed"}
+- {name: "Mainzer Kammerspiele", city: "Mainz", homepage: "https://www.mainzer-kammerspiele.de/", source: "web search"}
 - {name: "unterhaus Mainzer Forum-Theater", city: "Mainz", type: "cabaret/variety", homepage: "unterhaus-mainz.de", source: "wikidata"}
 
 # --- Mannheim ---
-- {name: "Alte Feuerwache Mannheim", city: "Mannheim", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Alte Feuerwache Mannheim", city: "Mannheim", type: "culture centre", homepage: "https://altefeuerwache.com/", source: "web search"}
 - {name: "Capitol Mannheim", city: "Mannheim", homepage: "capitol-mannheim.de", source: "wikidata:Q1034684"}
-- {name: "EinTanzHaus", city: "Mannheim", type: "dance house", homepage: null, source: "unconfirmed"}
+- {name: "EinTanzHaus", city: "Mannheim", type: "dance house", homepage: "https://eintanzhaus.de/", source: "web search"}
 - {name: "Oststadt Theater", city: "Mannheim", homepage: "oststadt-theater.de", source: "wikidata:Q55519451"}
 - {name: "Theater Felina-Areal", city: "Mannheim", homepage: "theater-felina.de", source: "openstreetmap:node/1607801035"}
-- {name: "Theater Oliv", city: "Mannheim", homepage: null, source: "unconfirmed"}
+- {name: "Theater Oliv", city: "Mannheim", homepage: "https://www.theateroliv.de/", source: "web search"}
 - {name: "Theaterhaus TIG7", city: "Mannheim", homepage: "tig7.de", source: "wikidata"}
-- {name: "zeitraumexit", city: "Mannheim", homepage: null, source: "unconfirmed"}
+- {name: "zeitraumexit", city: "Mannheim", homepage: "https://zeitraumexit.de/", source: "web search"}
 
 # --- Moers ---
-- {name: "Bollwerk 107", city: "Moers", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Bollwerk 107", city: "Moers", type: "culture centre", homepage: "https://www.bollwerk107.de/", source: "web search"}
 
 # --- Mönchengladbach ---
 - {name: "BIS Zentrum für offene Kulturarbeit", city: "Mönchengladbach", type: "culture centre", homepage: null, source: "unconfirmed"}
 
 # --- Mülheim an der Ruhr ---
 - {name: "Ringlokschuppen Ruhr", city: "Mülheim an der Ruhr", type: "production house", homepage: "ringlokschuppen.ruhr", source: "openstreetmap:node/1677692161"}
-- {name: "Theater an der Ruhr", city: "Mülheim an der Ruhr", homepage: null, source: "unconfirmed"}
+- {name: "Theater an der Ruhr", city: "Mülheim an der Ruhr", homepage: "https://www.theateranderruhr.de/", source: "web search"}
 
 # --- München ---
 - {name: "Bayerische Theaterakademie August Everding / Prinzregententheater", city: "München", homepage: "theaterakademie.de", source: "buehnenverein"}
@@ -379,47 +383,52 @@
 - {name: "Münchner Marionettentheater", city: "München", type: "puppet theatre", homepage: "muenchner-marionettentheater.de", source: "wikidata:Q323259"}
 - {name: "Rationaltheater", city: "München", homepage: "rationaltheater.de", source: "wikidata:Q2132796"}
 - {name: "Schauburg - Theater für junges Publikum", city: "München", type: "children & youth theatre", homepage: "schauburg.net", source: "buehnenverein"}
-- {name: "schwere reiter", city: "München", homepage: null, source: "unconfirmed"}
-- {name: "TamS Theater", city: "München", homepage: null, source: "unconfirmed"}
+- {name: "schwere reiter", city: "München", homepage: "https://schwerereiter.de/", source: "web search"}
+- {name: "TamS Theater", city: "München", homepage: "https://tamstheater.de/", source: "web search"}
 - {name: "TeamTheater", city: "München", homepage: "teamtheater.de", source: "openstreetmap:node/527842465"}
 - {name: "Theater im Fraunhofer", city: "München", homepage: "fraunhofertheater.de", source: "wikidata:Q1495666"}
-- {name: "Theater Leo 17", city: "München", homepage: null, source: "unconfirmed"}
+- {name: "Theater Leo 17", city: "München", homepage: "https://leo17.de/", source: "web search"}
 - {name: "Theater Viel Lärm um Nichts", city: "München", homepage: "https://www.theaterviellaermumnichts.de", source: "wikidata:Q304984"}
 
 # --- Münster ---
 - {name: "Boulevard Münster", city: "Münster", type: "private theatre", homepage: "boulevard-muenster.de", source: "openstreetmap:node/1688810681"}
-- {name: "Kleiner Bühnenboden", city: "Münster", homepage: null, source: "unconfirmed"}
+- {name: "Kleiner Bühnenboden", city: "Münster", homepage: "https://derkleinebuehnenboden.de/", source: "web search"}
 - {name: "Theater im Pumpenhaus", city: "Münster", type: "production house", homepage: "pumpenhaus.de", source: "wikidata"}
-- {name: "Theater Titanick", city: "Münster", homepage: null, source: "unconfirmed"}
+- {name: "Theater Titanick", city: "Münster", homepage: "https://titanick.de/", source: "web search"}
 - {name: "Wolfgang Borchert Theater", city: "Münster", type: "private theatre", homepage: "wolfgang-borchert-theater.de", source: "buehnenverein"}
 
 # --- Neuss ---
-- {name: "Shakespeare Festival im Globe Neuss", city: "Neuss", type: "festival", homepage: null, source: "unconfirmed"}
+- {name: "Shakespeare Festival im Globe Neuss", city: "Neuss", type: "festival", homepage: "https://kulturamt-neuss.de/shakespeare/", source: "web search"}
 - {name: "Theater am Schlachthof", city: "Neuss", homepage: "tas-neuss.de", source: "openstreetmap:way/66690130"}
 
 # --- Nürnberg ---
 - {name: "Gostner Hoftheater", city: "Nürnberg", homepage: "gostner.de", source: "buehnenverein"}
 - {name: "Nürnberger Burgtheater", city: "Nürnberg", type: "cabaret/variety", homepage: "burgtheater.de", source: "wikidata"}
-- {name: "Tafelhalle im KunstKulturQuartier", city: "Nürnberg", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Tafelhalle im KunstKulturQuartier", city: "Nürnberg", type: "culture centre", homepage: "https://www.kunstkulturquartier.de/", source: "web search"}
 - {name: "Tassilo Theater", city: "Nürnberg", homepage: null, source: "unconfirmed"}
 - {name: "Theater Mummpitz", city: "Nürnberg", type: "children & youth theatre", homepage: "theater-mummpitz.de", source: "buehnenverein"}
 - {name: "Theater Pfütze", city: "Nürnberg", type: "children & youth theatre", homepage: "theater-pfuetze.de", source: "buehnenverein"}
 
 # --- Oberhausen ---
 - {name: "Ebertbad", city: "Oberhausen", type: "cabaret/variety", homepage: "ebertbad.de", source: "wikidata"}
-- {name: "Zentrum Altenberg", city: "Oberhausen", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Zentrum Altenberg", city: "Oberhausen", type: "culture centre", homepage: "https://www.zentrumaltenberg.de/", source: "web search"}
+
+# --- Offenbach am Main ---
+- {name: "Capitol Theater Offenbach", city: "Offenbach am Main", type: "theatre", homepage: "https://www.offenbach.de/stadtwerke/microsite/capitol/index.php", source: "web search"}
+- {name: "Theater t-raum", city: "Offenbach am Main", type: "independent venue", homepage: "https://www.of-t-raum.de/", source: "web search"}
+- {name: "Theateratelier Bleichstraße 14H", city: "Offenbach am Main", type: "independent venue", homepage: "https://theateratelier.info", source: "web search"}
 
 # --- Oldenburg ---
 - {name: "Kulturetage Oldenburg", city: "Oldenburg", type: "culture centre", homepage: "kulturetage.de", source: "openstreetmap:node/2143494007"}
 - {name: "Theater Laboratorium", city: "Oldenburg", homepage: "https://www.theater-laboratorium.org/", source: "openstreetmap:way/156963701"}
-- {name: "theater wrede +", city: "Oldenburg", homepage: null, source: "unconfirmed"}
-- {name: "Theaterhof/19", city: "Oldenburg", homepage: null, source: "unconfirmed"}
+- {name: "theater wrede +", city: "Oldenburg", homepage: "https://theaterwrede.de/", source: "web search"}
+- {name: "Theaterhof/19", city: "Oldenburg", homepage: "https://www.theaterhof19.de", source: "web search"}
 
 # --- Osnabrück ---
 - {name: "Lagerhalle Osnabrück", city: "Osnabrück", type: "culture centre", homepage: "lagerhalle-osnabrueck.de", source: "wikidata"}
 
 # --- Paderborn ---
-- {name: "Kulturwerkstatt Paderborn", city: "Paderborn", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Kulturwerkstatt Paderborn", city: "Paderborn", type: "culture centre", homepage: "https://www.paderborn.de/microsite/kulte/index.php", source: "web search"}
 
 # --- Pforzheim ---
 - {name: "Kulturhaus Osterfeld", city: "Pforzheim", type: "culture centre", homepage: "https://www.kulturhaus-osterfeld.de/", source: "openstreetmap:node/310046330"}
@@ -427,7 +436,7 @@
 # --- Potsdam ---
 - {name: "fabrik Potsdam", city: "Potsdam", type: "dance house", homepage: "fabrikpotsdam.de", source: "wikidata"}
 - {name: "Kabarett Obelisk", city: "Potsdam", type: "cabaret/variety", homepage: "https://www.kabarett-potsdam.de/", source: "openstreetmap:node/6093005644"}
-- {name: "Poetenpack", city: "Potsdam", homepage: null, source: "unconfirmed"}
+- {name: "Poetenpack", city: "Potsdam", homepage: "https://www.theater-poetenpack.de/", source: "web search"}
 - {name: "T-Werk Potsdam", city: "Potsdam", homepage: "t-werk.de", source: "wikidata"}
 - {name: "Theaterschiff Potsdam", city: "Potsdam", homepage: "theaterschiff-potsdam.de", source: "openstreetmap:way/234001304"}
 - {name: "Waschhaus Potsdam", city: "Potsdam", type: "culture centre", homepage: "waschhaus.de", source: "wikidata"}
@@ -437,45 +446,49 @@
 
 # --- Regensburg ---
 - {name: "Alte Mälzerei", city: "Regensburg", type: "culture centre", homepage: "alte-maelzerei.de", source: "openstreetmap:way/32070908"}
-- {name: "Figurentheater im Stadtpark", city: "Regensburg", type: "puppet theatre", homepage: null, source: "unconfirmed"}
+- {name: "Figurentheater im Stadtpark", city: "Regensburg", type: "puppet theatre", homepage: "https://www.regensburgerfigurentheater.de", source: "web search"}
 - {name: "Statt-Theater Regensburg", city: "Regensburg", type: "cabaret/variety", homepage: "statt-theater.de", source: "openstreetmap:way/105663381"}
 - {name: "Turmtheater Regensburg", city: "Regensburg", homepage: "https://www.regensburgerturmtheater.de", source: "openstreetmap:node/542574975"}
 
 # --- Remscheid ---
-- {name: "Westdeutsches Tourneetheater Remscheid", city: "Remscheid", type: "touring theatre", homepage: null, source: "unconfirmed"}
+- {name: "Westdeutsches Tourneetheater Remscheid", city: "Remscheid", type: "touring theatre", homepage: "https://www.schauspiel-remscheid.de", source: "web search"}
 
 # --- Reutlingen ---
 - {name: "franz.K", city: "Reutlingen", type: "culture centre", homepage: "franzk.net", source: "openstreetmap:node/383462377"}
 
 # --- Rostock ---
 - {name: "Bühne 602", city: "Rostock", homepage: "https://www.compagnie-de-comedie.de/", source: "openstreetmap:way/33811477"}
-- {name: "Compagnie de Comédie / Theater im Stadthafen", city: "Rostock", homepage: null, source: "unconfirmed"}
-- {name: "Frieda 23", city: "Rostock", type: "culture centre", homepage: null, source: "unconfirmed"}
-- {name: "Peter-Weiss-Haus", city: "Rostock", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Compagnie de Comédie / Theater im Stadthafen", city: "Rostock", homepage: "https://compagnie-de-comedie.de/", source: "web search"}
+- {name: "Frieda 23", city: "Rostock", type: "culture centre", homepage: "https://www.frieda23.de", source: "web search"}
+- {name: "Peter-Weiss-Haus", city: "Rostock", type: "culture centre", homepage: "https://peterweisshaus.de", source: "web search"}
 
 # --- Saarbrücken ---
 - {name: "Festival Perspectives", city: "Saarbrücken", type: "festival", homepage: "festival-perspectives.de", source: "wikidata:Q2072454"}
 - {name: "Theater Überzwerg", city: "Saarbrücken", type: "children & youth theatre", homepage: "ueberzwerg.de", source: "buehnenverein"}
 
+# --- Salzgitter ---
+- {name: "Kleinkunstbühne Salzgitter-Bad", city: "Salzgitter", type: "cabaret/variety", homepage: "https://kleinkunstbuehne-salzgitter.de", source: "web search"}
+- {name: "Kulturkreis Salzgitter", city: "Salzgitter", type: "culture centre", homepage: "https://kulturkreis-salzgitter.de", source: "web search"}
+
 # --- Schwerin ---
-- {name: "Speicher Schwerin", city: "Schwerin", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Speicher Schwerin", city: "Schwerin", type: "culture centre", homepage: "https://www.schwerin.de/kultur-tourismus/kunst-kultur/buehne-musik-film/Der-Speicher/", source: "web search"}
 
 # --- Siegen ---
 - {name: "Apollo-Theater Siegen", city: "Siegen", type: "public/established theatre", homepage: "apollosiegen.de", source: "wikidata"}
 - {name: "Kulturhaus Lÿz", city: "Siegen", type: "culture centre", homepage: "lyz.de", source: "openstreetmap:way/44420082"}
 
 # --- Solingen ---
-- {name: "Cobra Kulturzentrum", city: "Solingen", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Cobra Kulturzentrum", city: "Solingen", type: "culture centre", homepage: "https://www.cobra-solingen.de", source: "web search"}
 
 # --- Stuttgart ---
 - {name: "FITZ Zentrum für Figurentheater", city: "Stuttgart", type: "puppet theatre", homepage: "fitz-stuttgart.de", source: "openstreetmap:node/1779626555"}
 - {name: "Forum Theater", city: "Stuttgart", homepage: "forum-theater.de", source: "openstreetmap:node/10126615696"}
 - {name: "Friedrichsbau Varieté", city: "Stuttgart", type: "cabaret/variety", homepage: "friedrichsbau.de", source: "openstreetmap:node/3294412292"}
 - {name: "Junges Ensemble Stuttgart (JES)", city: "Stuttgart", type: "children & youth theatre", homepage: "jes-stuttgart.de", source: "buehnenverein"}
-- {name: "Produktionszentrum Tanz + Performance", city: "Stuttgart", type: "dance house", homepage: null, source: "unconfirmed"}
+- {name: "Produktionszentrum Tanz + Performance", city: "Stuttgart", type: "dance house", homepage: "https://www.produktionszentrum.de", source: "web search"}
 - {name: "Renitenztheater", city: "Stuttgart", type: "cabaret/variety", homepage: "renitenztheater.de", source: "wikidata:Q2144008"}
 - {name: "Schauspielbühnen Stuttgart (Altes Schauspielhaus / Komödie im Marquardt)", city: "Stuttgart", type: "private theatre", homepage: "schauspielbuehnen.de", source: "buehnenverein"}
-- {name: "Studio Theater Stuttgart", city: "Stuttgart", homepage: null, source: "unconfirmed"}
+- {name: "Studio Theater Stuttgart", city: "Stuttgart", homepage: "https://www.studiotheater.de", source: "web search"}
 - {name: "Theater am Olgaeck", city: "Stuttgart", homepage: "https://www.theateramolgaeck.de/", source: "openstreetmap:node/3797297180"}
 - {name: "Theater der Altstadt", city: "Stuttgart", homepage: "theater-der-altstadt.de", source: "buehnenverein"}
 - {name: "Theater im Zentrum", city: "Stuttgart", type: "children & youth theatre", homepage: null, source: "unconfirmed"}
@@ -484,31 +497,34 @@
 - {name: "tri-bühne", city: "Stuttgart", homepage: "tri-buehne.de", source: "buehnenverein"}
 
 # --- Trier ---
-- {name: "Tuchfabrik Trier", city: "Trier", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Tuchfabrik Trier", city: "Trier", type: "culture centre", homepage: "https://tufa-trier.de/", source: "web search"}
 
 # --- Tübingen ---
-- {name: "Sudhaus Tübingen", city: "Tübingen", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Sudhaus Tübingen", city: "Tübingen", type: "culture centre", homepage: "https://www.sudhaus-tuebingen.de/", source: "web search"}
 - {name: "Zimmertheater Tübingen", city: "Tübingen", homepage: "zimmertheater-tuebingen.de", source: "buehnenverein"}
 
 # --- Ulm ---
 - {name: "Roxy Ulm", city: "Ulm", type: "culture centre", homepage: "roxy.ulm.de", source: "openstreetmap:node/274298710"}
-- {name: "Theaterwerkstatt Ulm", city: "Ulm", homepage: null, source: "unconfirmed"}
+- {name: "Theaterwerkstatt Ulm", city: "Ulm", homepage: "https://www.tw-ulm.com", source: "web search"}
+
+# --- Villingen-Schwenningen ---
+- {name: "Theater am Turm (TaT)", city: "Villingen-Schwenningen", type: "independent venue", homepage: "https://www.theater-am-turm.de", source: "web search"}
 
 # --- Weimar ---
-- {name: "Kunstfest Weimar", city: "Weimar", type: "festival", homepage: null, source: "unconfirmed"}
+- {name: "Kunstfest Weimar", city: "Weimar", type: "festival", homepage: "https://www.kunstfest-weimar.de/", source: "web search"}
 
 # --- Wiesbaden ---
 - {name: "Kammerspiele Wiesbaden", city: "Wiesbaden", homepage: "kammerspiele-wiesbaden.de", source: "openstreetmap:node/11500355112"}
 - {name: "Kulturzentrum Schlachthof Wiesbaden", city: "Wiesbaden", type: "culture centre", homepage: "schlachthof-wiesbaden.de", source: "wikidata"}
 - {name: "Thalhaus", city: "Wiesbaden", homepage: "thalhaus.de", source: "openstreetmap:node/13043838149"}
-- {name: "Theater im Pariser Hof", city: "Wiesbaden", homepage: null, source: "unconfirmed"}
+- {name: "Theater im Pariser Hof", city: "Wiesbaden", homepage: "https://www.theaterimpariserhof.de/", source: "web search"}
 - {name: "Velvets Theater", city: "Wiesbaden", homepage: "velvets-theater.de", source: "openstreetmap:node/2128751649"}
 
 # --- Witten ---
-- {name: "Werk°Stadt Witten", city: "Witten", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Werk°Stadt Witten", city: "Witten", type: "culture centre", homepage: "https://www.werk-stadt.com", source: "web search"}
 
 # --- Wolfsburg ---
-- {name: "Hallenbad – Kultur am Schachtweg", city: "Wolfsburg", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "Hallenbad – Kultur am Schachtweg", city: "Wolfsburg", type: "culture centre", homepage: "https://hallenbad.de/", source: "web search"}
 - {name: "Scharoun Theater Wolfsburg", city: "Wolfsburg", type: "public/established theatre", homepage: "theater.wolfsburg.de", source: "openstreetmap:way/25858961"}
 
 # --- Worms ---
@@ -516,13 +532,13 @@
 - {name: "Nibelungenfestspiele Worms", city: "Worms", type: "festival", homepage: "nibelungenfestspiele.de", source: "wikidata:Q882578"}
 
 # --- Wuppertal ---
-- {name: "die börse", city: "Wuppertal", type: "culture centre", homepage: null, source: "unconfirmed"}
+- {name: "die börse", city: "Wuppertal", type: "culture centre", homepage: "https://www.dieboerse-wtal.de", source: "web search"}
 - {name: "Tanztheater Wuppertal Pina Bausch", city: "Wuppertal", type: "dance company", homepage: "pina-bausch.de", source: "buehnenverein"}
 - {name: "TiC-Theater", city: "Wuppertal", homepage: "tic-theater.de", source: "wikidata"}
 
 # --- Würzburg ---
 - {name: "Bockshorn", city: "Würzburg", type: "cabaret/variety", homepage: null, source: "unconfirmed"}
-- {name: "tanzSpeicher Würzburg", city: "Würzburg", type: "dance house", homepage: null, source: "unconfirmed"}
+- {name: "tanzSpeicher Würzburg", city: "Würzburg", type: "dance house", homepage: "https://theaterhalle.com/", source: "web search"}
 - {name: "Theater am Neunerplatz", city: "Würzburg", homepage: "neunerplatz.de", source: "openstreetmap:way/104060140"}
 - {name: "Theater Chambinzky", city: "Würzburg", homepage: "chambinzky.com", source: "openstreetmap:way/164788458"}
 - {name: "Theater Ensemble Würzburg", city: "Würzburg", homepage: "theater-ensemble.net", source: "openstreetmap:node/3518836993"}

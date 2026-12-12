@@ -32,7 +32,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 import yaml
 
-from scraper import categorize
+from scraper import browser_fetch, categorize
 from scraper.common import (
     FetchError,
     abs_links,
@@ -158,7 +158,7 @@ def _good_heading_text(t: str) -> bool:
     return 4 <= len(t) <= 160 and not is_generic_link_text(t) and not SKIP_TEXT.match(t)
 
 
-def nearest_heading(a):
+def nearest_heading(a, region=None):
     """Find the job title belonging to a generic CTA link, scoped to its enclosing card/item first."""
     # 1. Enclosing item/card container (prevents 15 links on a page from all grabbing one distant <h1>)
     container = None
@@ -201,7 +201,6 @@ def nearest_heading(a):
                         return t
                     checked += 1
                 elif name in ("p", "div", "section", "ul", "ol") and len(element_text(sib)) > 40:
-                    # Also check if a single heading sits inside an immediately preceding wrapper div
                     inner_h = sib.find(["h2", "h3", "h4", "h5", "h6"])
                     if inner_h and len(element_text(sib)) <= 200:
                         t = element_text(inner_h)
@@ -211,7 +210,21 @@ def nearest_heading(a):
                 if checked >= 2:
                     break
 
-    # 3. Enclosing line/cell text if short and informative
+    # 3. Nearest preceding h2-h6/summary/dt in document order within region, stopping if another CTA link intervenes
+    if region is not None:
+        for prev in a.find_all_previous(["h2", "h3", "h4", "h5", "h6", "summary", "dt", "a"], limit=12):
+            if region not in prev.parents and prev is not region:
+                break
+            if prev.name == "a":
+                # Stop at the previous link so multiple CTA links cannot all steal the same distant heading
+                if prev.get("href") and prev.get("href") != a.get("href"):
+                    break
+                continue
+            t = element_text(prev)
+            if _good_heading_text(t):
+                return t
+
+    # 4. Enclosing line/cell text if short and informative
     p = a.find_parent(["li", "p", "td"])
     if p:
         t = element_text(p)
@@ -245,9 +258,16 @@ def extract_items(html: str, page_url: str) -> dict[str, dict]:
         nu = norm_url(href)
         if nu == page_norm or SKIP_TEXT.match(text or "x"):
             continue
-        if not text or is_generic_link_text(text) or len(text) < 4:
-            text = nearest_heading(a) or text or urlparse(href).path.rsplit("/", 1)[-1]
-        if len(text) < 4:
+        was_generic = not text or is_generic_link_text(text) or len(text) < 4
+        if was_generic:
+            resolved_heading = nearest_heading(a, region)
+            if resolved_heading:
+                text = resolved_heading
+            elif is_generic_link_text(text):
+                continue   # drop unresolved generic CTA links ("Mehr erfahren", "Details", "PDF")
+            else:
+                text = urlparse(href).path.rsplit("/", 1)[-1]
+        if len(text) < 4 or is_generic_link_text(text):
             continue
         items["u:" + nu] = {"text": text[:200], "url": href}
 
@@ -303,13 +323,91 @@ def personio_items(url: str) -> dict[str, dict] | None:
     return items
 
 
-def classify(title: str, url: str, page_url: str) -> dict:
-    """likely_job from the title, plus job areas and job types. (The URL is not used: links such as
-    'Seite drucken' on a /jobs page would otherwise count.)"""
+def muvac_items(url: str) -> dict[str, dict] | None:
+    """Extract orchestra/opera vacancies from a Muvac institution profile page."""
+    if not re.match(r"https://(www\.)?muvac\.com/(?:[a-z]{2}/)?profile/[^/?#]+", url, re.I):
+        return None
+    r = fetch(url, https_only=True, allow_redirect=lambda _c, nxt: site_root(host(nxt)) == "muvac.com")
+    if not is_html_or_xml(r):
+        return {}
+    doc = soup(r.text)
+    items: dict[str, dict] = {}
+    for a, href in abs_links(doc, r.url):
+        if "/vacancy/" not in urlparse(href).path.lower():
+            continue
+        t = element_text(a)
+        if len(t) < 4 or is_generic_link_text(t):
+            t = nearest_heading(a, doc) or t
+        if len(t) < 4 or is_generic_link_text(t):
+            continue
+        slug_id = urlparse(href).path.rstrip("/").rsplit("/", 1)[-1]
+        items["muvac:" + slug_id] = {"text": t[:200], "url": href}
+    return items
+
+
+def softgarden_items(url: str) -> dict[str, dict] | None:
+    """Extract job listings from a Softgarden portal or embedded jobs widget."""
+    if not re.match(r"https://[a-z0-9-]+\.softgarden\.(io|de)(/|$)", url, re.I):
+        return None
+    base_root = site_root(host(url))
+    r = fetch(url, https_only=True, allow_redirect=lambda _c, nxt: site_root(host(nxt)) == base_root)
+    if not is_html_or_xml(r):
+        return None
+    doc = soup(r.text)
+    items: dict[str, dict] = {}
+    for a, href in abs_links(doc, r.url):
+        m = re.search(r"/job/(\d+)", urlparse(href).path)
+        if not m:
+            continue
+        t = element_text(a)
+        if len(t) < 4 or is_generic_link_text(t):
+            t = nearest_heading(a, doc) or t
+        if len(t) < 4 or is_generic_link_text(t):
+            continue
+        items["softgarden:" + m.group(1)] = {"text": t[:200], "url": href}
+    return items or None   # fall back to generic extraction if widget HTML uses custom paths
+
+
+def mein_check_in_items(url: str) -> dict[str, dict] | None:
+    """Extract individual vacancies from mein-check-in.de municipal portals (skipping category counters)."""
+    if not re.match(r"https://(www\.)?mein-check-in\.de/[^/?#]+", url, re.I):
+        return None
+    r = fetch(url, https_only=True, allow_redirect=lambda _c, nxt: site_root(host(nxt)) == "mein-check-in.de")
+    if not is_html_or_xml(r):
+        return None
+    doc = soup(r.text)
+    items: dict[str, dict] = {}
+    for a, href in abs_links(doc, r.url):
+        p = urlparse(href).path.lower()
+        if not re.search(r"/(position-|stellenangebot|job-|stelle-)", p):
+            continue
+        t = element_text(a)
+        if len(t) < 4 or is_generic_link_text(t):
+            continue
+        items["mci:" + norm_url(href)] = {"text": t[:200], "url": href}
+    return items or None
+
+
+def structured_ats_items(url: str) -> dict[str, dict] | None:
+    for fn in (personio_items, muvac_items, softgarden_items, mein_check_in_items):
+        res = fn(url)
+        if res is not None:
+            return res
+    return None
+
+
+def classify(title: str, url: str, page_url: str, *, shared_city_portal: bool = False) -> dict:
+    """likely_job from the title, plus job areas, job types, and optional deadline."""
     likely = bool(LIKELY_JOB.search(title))
     if categorize.generic(title):
         likely = False
-    return {"likely_job": likely, "areas": categorize.area(title), "kinds": categorize.kind(title)}
+    if likely and shared_city_portal and categorize.is_municipal_noise(title):
+        likely = False
+    out: dict = {"likely_job": likely, "areas": categorize.area(title), "kinds": categorize.kind(title)}
+    dl = categorize.extract_deadline(title)
+    if dl:
+        out["deadline"] = dl
+    return out
 
 
 def safe_link(url: str, t: dict) -> str:
@@ -409,23 +507,43 @@ def check_one(v: dict) -> tuple[dict | None, str | None]:
     allow_redir = lambda _cur, nxt: site_root(host(nxt)) == base_root or is_ats(nxt, ctoks)
 
     try:
-        items = personio_items(url)
+        items = structured_ats_items(url)
         if items is None:
-            try:
-                r = fetch(url, https_only=True, allow_redirect=allow_redir)
-            except FetchError as e:
-                # some theatre CMSs answer 404/403 unless the visitor already has the session cookie
-                # that the homepage sets: visit the homepage once, then retry
-                if not re.search(r"HTTP 40[34]", str(e)) or not is_valid_url(v.get("homepage_final"), require_https=True):
-                    raise
-                hp_root = site_root(host(v["homepage_final"]))
-                fetch(
-                    v["homepage_final"],
-                    retries=0,
-                    https_only=True,
-                    allow_redirect=lambda _cur, nxt: site_root(host(nxt)) == hp_root,
-                )
-                r = fetch(url, retries=0, https_only=True, allow_redirect=allow_redir)
+            r = None
+            used_browser = False
+            if v.get("js_rendered") and browser_fetch.available():
+                try:
+                    br = browser_fetch.fetch_rendered(url, allow_redirect=allow_redir)
+                    if br is not None:
+                        r = br
+                        used_browser = True
+                except FetchError:
+                    pass
+            if r is None:
+                try:
+                    r = fetch(url, https_only=True, allow_redirect=allow_redir)
+                except FetchError as e:
+                    # some theatre CMSs answer 404/403 unless the visitor already has the session cookie
+                    # that the homepage sets: visit the homepage once, then retry
+                    if re.search(r"HTTP 40[34]", str(e)) and is_valid_url(v.get("homepage_final"), require_https=True):
+                        try:
+                            hp_root = site_root(host(v["homepage_final"]))
+                            fetch(
+                                v["homepage_final"],
+                                retries=0,
+                                https_only=True,
+                                allow_redirect=lambda _cur, nxt: site_root(host(nxt)) == hp_root,
+                            )
+                            r = fetch(url, retries=0, https_only=True, allow_redirect=allow_redir)
+                        except FetchError:
+                            r = None
+                    if r is None and "HTTP 403" in str(e) and browser_fetch.available():
+                        br = browser_fetch.fetch_rendered(url, allow_redirect=allow_redir)
+                        if br is not None:
+                            r = br
+                            used_browser = True
+                    if r is None:
+                        raise
 
             if not r.url.startswith("https://"):
                 return None, "job page redirected to non-HTTPS URL"
@@ -438,13 +556,21 @@ def check_one(v: dict) -> tuple[dict | None, str | None]:
                 return None, "job page failed safety check: " + bad
 
             items = extract_items(r.text, r.url)
+            # If static extraction found nothing on a JS/SPA shell and Playwright fallback is enabled, render it
+            if not items and not used_browser and browser_fetch.available() and browser_fetch.looks_js_rendered(r.text):
+                try:
+                    br = browser_fetch.fetch_rendered(r.url, allow_redirect=allow_redir)
+                    if br is not None and br.url.startswith("https://") and not is_bad_page(br.text, br.url):
+                        items = extract_items(br.text, br.url)
+                except FetchError:
+                    pass
             # many sites show the job list only through an embedded applicant system: follow it too
             ats = _clean_ats_url(v.get("ats_url"), v.get("city"))
             if ats:
                 ats_root = site_root(host(ats))
                 ats_redir = lambda _cur, nxt: site_root(host(nxt)) in (base_root, ats_root) or is_ats(nxt, ctoks)
                 try:
-                    pi = personio_items(ats)
+                    pi = structured_ats_items(ats)
                     if pi is None:
                         ar = fetch(ats, https_only=True, allow_redirect=ats_redir)
                         if (ar.url.startswith("https://") and is_html_or_xml(ar)
@@ -544,6 +670,9 @@ def main():
                     help="fetch nothing: regenerate the website data from data/state.json (e.g. after changing categories)")
     ap.add_argument("--reset-baseline", action="store_true",
                     help="clear data/state.json and postings/current/status outputs before re-baselining")
+    ap.add_argument("--browser", action="store_true",
+                    help="enable headless Chromium fallback for JS-rendered job pages (CI only)")
+    ap.add_argument("--browser-cap", type=int, default=45, help="max pages rendered via headless Chromium")
     args = ap.parse_args()
 
     if args.reset_baseline:
@@ -552,6 +681,9 @@ def main():
                 p.unlink()
         print("Reset state and output files for a clean re-baseline.")
         return
+
+    if not args.rebuild:
+        browser_fetch.configure(args.browser or browser_fetch.env_enabled(), max_pages=args.browser_cap)
 
     now_dt = datetime.now(timezone.utc)
     today = now_dt.date().isoformat()
@@ -577,15 +709,18 @@ def main():
             results[t["id"]] = check_one(t)
 
     if not args.rebuild:
-        with ThreadPoolExecutor(args.workers) as ex:
-            list(ex.map(run_host, by_host.values()))
+        try:
+            with ThreadPoolExecutor(args.workers) as ex:
+                list(ex.map(run_host, by_host.values()))
+        finally:
+            browser_fetch.shutdown()
 
     if args.dry_run:
         for t in check_targets:
             items, err = results[t["id"]]
             print(f"== {t['name']}  {t['jobs_url']}  {err or ''}")
             for _, it in (items or {}).items():
-                c = classify(it["text"], it["url"], t["jobs_url"])
+                c = classify(it["text"], it["url"], t["jobs_url"], shared_city_portal=bool(t.get("shared_city_portal")))
                 print(("  * " if c["likely_job"] else "    ") + it["text"][:90] + f"  {c['areas']} {c['kinds']}")
         return
 
@@ -705,7 +840,7 @@ def main():
         st_entry = state.get(p["venue_id"], {})
         it = st_entry.get("items", {}).get(p["key"])
         p["still_listed"] = _is_present(it, st_entry)
-        p.update(classify(p["title"], p["url"], p["jobs_url"]))
+        p.update(classify(p["title"], p["url"], p["jobs_url"], shared_city_portal=bool(t and t.get("shared_city_portal"))))
 
     # Prune orphaned state entries on full checks (keep any ID still referenced by postings)
     if not args.only and not args.rebuild:
@@ -740,7 +875,7 @@ def main():
                 "first_seen": it["first_seen"],
                 "since_baseline": it["first_seen"] == st.get("baseline"),   # was already there at the first check
                 "page_failing": st.get("errors", 0) > 0,
-                **classify(it["text"], it["url"], t["jobs_url"]),
+                **classify(it["text"], it["url"], t["jobs_url"], shared_city_portal=bool(t.get("shared_city_portal"))),
             })
     current.sort(key=lambda c: (
         (current_venues[c["venue_id"]]["city"] or "~").lower(),

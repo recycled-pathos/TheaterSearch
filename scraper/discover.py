@@ -28,6 +28,7 @@ from urllib.parse import urljoin, urlparse, urlunparse
 
 import yaml
 
+from scraper import browser_fetch
 from scraper.common import (
     FetchError,
     abs_links,
@@ -201,7 +202,17 @@ INSTITUTION_WORDS = {
 
 
 def fold(s: str) -> str:
-    s = (s or "").lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    s = (
+        (s or "")
+        .lower()
+        .replace("ä", "ae")
+        .replace("ö", "oe")
+        .replace("ü", "ue")
+        .replace("ß", "ss")
+        .replace("æ", "ae")
+        .replace("œ", "oe")
+        .replace("ø", "oe")
+    )
     s = unicodedata.normalize("NFKD", s)
     return "".join(c for c in s if not unicodedata.combining(c))
 
@@ -541,6 +552,13 @@ def _toggle_www(url: str) -> str | None:
     return urlunparse(p._replace(netloc=alt_h))
 
 
+def _host_root_url(url: str) -> str | None:
+    p = urlparse(url)
+    if not p.netloc or not p.path.strip("/"):
+        return None
+    return urlunparse((p.scheme, p.netloc, "/", "", "", ""))
+
+
 VENUE_BUDGET = 150   # seconds; after that only already-found results are used
 
 
@@ -555,6 +573,7 @@ def discover(v: dict) -> dict:
         ats_url=None,
         jobs_found_via=None,
         shared_city_portal=False,
+        js_rendered=False,
         status=None,
         note=None,
     )
@@ -567,26 +586,57 @@ def discover(v: dict) -> dict:
         rec["status"] = "homepage_unreachable"
         rec["note"] = "InvalidURL: " + str(v["homepage"])[:120]
         return rec
+    r = None
+    err_msg = None
     try:
         r = fetch(home)
     except FetchError as e:
-        # On SSL hostname mismatch or DNS failure, safely try the www./apex counterpart on the exact same domain over HTTPS
-        msg = str(e)
-        alt = _toggle_www(home) if re.search(r"(SSLCertVerificationError|Hostname mismatch|doesn't match|NameResolutionError)", msg, re.I) else None
+        err_msg = str(e)
+        # 1. On SSL hostname mismatch or DNS failure, try www./apex on the exact same domain over HTTPS
+        alt = _toggle_www(home) if re.search(r"(SSLCertVerificationError|Hostname mismatch|doesn't match|NameResolutionError)", err_msg, re.I) else None
         if alt and site_root(host(alt)) == site_root(host(home)):
             try:
                 r = fetch(alt, retries=0)
             except FetchError:
-                rec["status"] = "homepage_unreachable"
-                rec["note"] = msg
-                return rec
-        else:
-            rec["status"] = "homepage_unreachable"
-            rec["note"] = msg
-            return rec
+                pass
+        # 2. On HTTP 404 for an outdated deep Wikidata path, try the same host's root over HTTPS
+        if r is None and "HTTP 404" in err_msg:
+            root_u = _host_root_url(home)
+            if root_u:
+                try:
+                    r = fetch(root_u, retries=0)
+                except FetchError:
+                    pass
+        # 3. On HTTP 403 when Playwright fallback is explicitly enabled (GitHub Actions), try headless browser
+        if r is None and "HTTP 403" in err_msg and browser_fetch.available():
+            try:
+                br = browser_fetch.fetch_rendered(home)
+                if br is not None:
+                    r = br
+                    rec["js_rendered"] = True
+            except FetchError:
+                pass
+    if r is None:
+        rec["status"] = "homepage_unreachable"
+        rec["note"] = err_msg
+        return rec
 
     rec["homepage_final"] = r.url
     ok, why = verify_homepage(v, r)
+    # If static HTML looks like an empty/JS-hydrated SPA shell, try Playwright rendering (when enabled)
+    if (not ok and why == "venue name not on homepage" and not rec["js_rendered"]
+            and browser_fetch.available() and browser_fetch.looks_js_rendered(r.text)):
+        try:
+            br = browser_fetch.fetch_rendered(r.url)
+            if br is not None:
+                ok2, why2 = verify_homepage(v, br)
+                if ok2:
+                    r = br
+                    ok, why = ok2, why2
+                    rec["homepage_final"] = r.url
+                    rec["js_rendered"] = True
+        except FetchError:
+            pass
     rec["homepage_verified"] = ok
     if not ok:
         rec["status"] = "homepage_unverified"
@@ -625,16 +675,33 @@ def discover(v: dict) -> dict:
         pc = probe_common(r.url, r.url, base_host, over)
         if pc:
             sc, href, text, via = 8, pc, None, "common path"
+    if sc < 6 and not over() and not rec["js_rendered"] and browser_fetch.available() and browser_fetch.looks_js_rendered(r.text):
+        try:
+            br = browser_fetch.fetch_rendered(r.url, allow_redirect=same_site)
+            if br is not None:
+                bd = soup(br.text)
+                s2, h2, t2 = best_job_link(bd, br.url, base_host, ctoks)
+                if s2 > sc:
+                    sc, href, text, via = s2, h2, t2, "js-rendered homepage link"
+                    rec["js_rendered"] = True
+        except FetchError:
+            pass
     if sc >= 6 and href:
         target_href = _force_https(href)
         rec["jobs_url"] = target_href
         rec["jobs_found_via"] = via + (f" ('{text}')" if text else "")
         try:
-            jr = fetch(
-                target_href,
-                https_only=True,
-                allow_redirect=lambda _cur, nxt: site_root(host(nxt)) == site_root(base_host) or is_ats(nxt, ctoks),
-            )
+            job_allow = lambda _cur, nxt: site_root(host(nxt)) == site_root(base_host) or is_ats(nxt, ctoks)
+            try:
+                jr = fetch(target_href, https_only=True, allow_redirect=job_allow)
+            except FetchError as je:
+                if "HTTP 403" in str(je) and browser_fetch.available():
+                    jr = browser_fetch.fetch_rendered(target_href, allow_redirect=job_allow)
+                    if jr is None:
+                        raise
+                    rec["js_rendered"] = True
+                else:
+                    raise
             if not is_html_or_xml(jr):
                 raise FetchError("job link is not an HTML/XML page (" + (jr.headers.get("content-type") or "unknown")[:40] + ")")
             if not jr.url.startswith("https://") or (
@@ -732,7 +799,13 @@ def main():
     ap.add_argument("--only", help="only venues whose name contains this text (for testing)")
     ap.add_argument("--workers", type=int, default=24)
     ap.add_argument("--fresh", action="store_true", help="ignore the previous venues.json (no carry-forward)")
+    ap.add_argument("--browser", action="store_true", help="enable headless Chromium fallback for JS-rendered sites (CI only)")
+    ap.add_argument("--browser-cap", type=int, default=60, help="max pages rendered via headless Chromium")
     args = ap.parse_args()
+
+    use_browser = browser_fetch.configure(args.browser or browser_fetch.env_enabled(), max_pages=args.browser_cap)
+    if use_browser:
+        print(f"Headless browser fallback enabled (cap={args.browser_cap})", file=sys.stderr, flush=True)
 
     cands = json.loads(CANDIDATES.read_text(encoding="utf-8"))
     # fill in the state (Bundesland) from cities.json and other records in the same city
@@ -781,6 +854,7 @@ def main():
     finally:
         if pf:
             pf.close()
+        browser_fetch.shutdown()
 
     # a site that is down or relaunched during rediscovery should not lose its known job page
     if OUT.exists() and not args.only and not args.fresh:

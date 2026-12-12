@@ -48,10 +48,31 @@ class TestVerifyHomepage(unittest.TestCase):
                 "https://www.zku-berlin.org/",
                 "<html><title>ZKU Berlin</title><body>Programm</body></html>",
             ),
+            (
+                {"name": "Sophiensæle", "city": "Berlin", "sources": ["performingarts-guide.de/x"]},
+                "https://sophiensaele.com/de",
+                "<html><title>SOPHIENSAELE Berlin</title><body>Spielplan Berlin</body></html>",
+            ),
         ]
         for venue, url, html in cases:
             ok, why = discover.verify_homepage(venue, fake_resp(url, html), check_impressum=False)
             self.assertTrue(ok, f"{venue['name']} rejected: {why}")
+
+    def test_404_deep_path_fallback_to_host_root(self):
+        from scraper import browser_fetch
+        v = {"name": "Stadttheater Ratingen", "city": "Ratingen", "homepage": "https://www.stadt-ratingen.de/old/dead.php", "sources": ["wikidata:Q1"]}
+        calls = []
+        def fake_fetch(url, **kw):
+            calls.append(url)
+            if url.endswith("dead.php"):
+                raise common.FetchError("HTTP 404")
+            return fake_resp("https://www.stadt-ratingen.de/", "<html><title>Stadt Ratingen</title><body>Stadttheater Ratingen Spielplan</body></html>")
+        with patch.object(discover, "fetch", side_effect=fake_fetch), patch.object(browser_fetch, "available", return_value=False):
+            res = discover.discover(v)
+        self.assertTrue(res["homepage_verified"])
+        self.assertIn("https://www.stadt-ratingen.de/", calls)
+        self.assertTrue(browser_fetch.looks_js_rendered("<html><body><div id='app'></div></body></html>"))
+        self.assertFalse(browser_fetch.looks_js_rendered("<html><body><main>" + ("Theater jobs " * 50) + "</main></body></html>"))
 
     def test_impressum_city_fallback(self):
         v = {"name": "HochX", "city": "München", "sources": ["wikidata:Q23498039"]}

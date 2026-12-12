@@ -59,6 +59,17 @@ class TestCategorize(unittest.TestCase):
             self.assertTrue(c["likely_job"], title)
             self.assertIn(area_id, c["areas"], f"{title} -> {c['areas']}")
 
+    def test_municipal_noise_filtering_and_deadline_extraction(self):
+        # Filtered on shared city portals, kept if theatre context present
+        c_kita = check.classify("Ausbildung - Erzieher/-in im Kindergarten Berg (m/w/d)", "https://c.de/1", "https://c.de/", shared_city_portal=True)
+        self.assertFalse(c_kita["likely_job"])
+        c_lader = check.classify("Lader/in (m/w/d) unbefristet in Vollzeit", "https://c.de/2", "https://c.de/", shared_city_portal=True)
+        self.assertFalse(c_lader["likely_job"])
+        c_stage = check.classify("Bühnenmeister*in (m/w/d) (Frist 30.11.2026)", "https://c.de/3", "https://c.de/", shared_city_portal=True)
+        self.assertTrue(c_stage["likely_job"])
+        self.assertEqual(c_stage.get("deadline"), "2026-11-30")
+        self.assertEqual(categorize.extract_deadline("Dramaturg*in Bewerbungsfrist: 15.01.27"), "2027-01-15")
+
 
 class TestExtraction(unittest.TestCase):
     def test_generic_cta_resolves_scoped_heading_and_merges_split_headings(self):
@@ -96,6 +107,34 @@ class TestExtraction(unittest.TestCase):
         # Split-letter heading glued together cleanly -> filtered as generic rather than garbled
         self.assertNotIn("Stelle n angeb o te", texts)
         self.assertTrue(categorize.generic("Stellenangebote"))
+
+    def test_unresolved_generic_ctas_dropped_and_structured_ats_parsers(self):
+        html = """
+        <main>
+          <p>Einleitung ohne Stellenüberschrift</p>
+          <a href="https://theater.de/x1">Mehr erfahren</a>
+          <a href="https://theater.de/x2">Details</a>
+          <a href="https://theater.de/x3">Ausschreibung als PDF</a>
+        </main>
+        """
+        items = check.extract_items(html, "https://theater.de/jobs")
+        self.assertEqual(items, {})
+
+        muvac_html = '<html><body><a href="/de/vacancy/philharmonie-violine-abc123">1. Violine Tutti (m/w/d)</a></body></html>'
+        with patch.object(check, "fetch", return_value=fake_resp("https://www.muvac.com/de/profile/orch/vacancies", muvac_html)):
+            mi = check.muvac_items("https://www.muvac.com/de/profile/orch/vacancies")
+        self.assertEqual(mi, {"muvac:philharmonie-violine-abc123": {"text": "1. Violine Tutti (m/w/d)", "url": "https://www.muvac.com/de/vacancy/philharmonie-violine-abc123"}})
+
+        sg_html = '<html><body><a href="/job/54321?l=de">Beleuchtungsmeister*in (m/w/d)</a></body></html>'
+        with patch.object(check, "fetch", return_value=fake_resp("https://mir.softgarden.io/widgets/jobs", sg_html)):
+            si = check.softgarden_items("https://mir.softgarden.io/widgets/jobs")
+        self.assertEqual(si, {"softgarden:54321": {"text": "Beleuchtungsmeister*in (m/w/d)", "url": "https://mir.softgarden.io/job/54321?l=de"}})
+
+        mci_html = '<html><body><a href="/bad-vilbel/position-99">Veranstaltungstechniker*in (m/w/d)</a><a href="/bad-vilbel/praktikum">Praktikum (7)</a></body></html>'
+        with patch.object(check, "fetch", return_value=fake_resp("https://www.mein-check-in.de/bad-vilbel/", mci_html)):
+            ci = check.mein_check_in_items("https://www.mein-check-in.de/bad-vilbel/")
+        self.assertEqual(len(ci), 1)
+        self.assertEqual(next(iter(ci.values()))["text"], "Veranstaltungstechniker*in (m/w/d)")
 
     def test_safe_link_and_check_one_safety(self):
         target = {

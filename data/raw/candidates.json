@@ -2493,7 +2493,8 @@
   "type": "public/established theatre",
   "homepage": "https://www.schauspiel-remscheid.de",
   "sources": [
-   "buehnenverein.de"
+   "buehnenverein.de",
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -7692,7 +7693,8 @@
   "type": "culture centre",
   "homepage": "https://www.werk-stadt.com/",
   "sources": [
-   "wikidata:Q18280904"
+   "wikidata:Q18280904",
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -7900,9 +7902,9 @@
   "city": "Aachen",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theaterk.com",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -7911,9 +7913,9 @@
   "city": "Augsburg",
   "state": "Bayern",
   "type": "children & youth theatre",
-  "homepage": null,
+  "homepage": "https://www.jt-augsburg.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -7933,9 +7935,9 @@
   "city": "Bergisch Gladbach",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theas.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -7951,13 +7953,24 @@
   "in_top100": true
  },
  {
+  "name": "Dachverband Tanz Deutschland",
+  "city": "Berlin",
+  "state": "Berlin",
+  "type": "dance house",
+  "homepage": "https://www.dachverband-tanz.de",
+  "sources": [
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
   "name": "Schlosspark Theater",
   "city": "Berlin",
   "state": "Berlin",
   "type": "private theatre",
-  "homepage": null,
+  "homepage": "https://www.schlossparktheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -7977,9 +7990,9 @@
   "city": "Bielefeld",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.alarmtheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -7999,9 +8012,9 @@
   "city": "Bielefeld",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.trotz-alledem-theater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8032,9 +8045,9 @@
   "city": "Bochum",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theatertotal.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8043,9 +8056,9 @@
   "city": "Bochum",
   "state": "Nordrhein-Westfalen",
   "type": "festival",
-  "homepage": null,
+  "homepage": "https://www.urbanekuensteruhr.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8065,9 +8078,9 @@
   "city": "Bonn",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://fringe-ensemble.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8109,9 +8122,9 @@
   "city": "Bonn",
   "state": "Nordrhein-Westfalen",
   "type": "children & youth theatre",
-  "homepage": null,
+  "homepage": "https://www.theater-marabu.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8153,9 +8166,9 @@
   "city": "Bremen",
   "state": "Bremen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.shakespeare-company.com",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8186,9 +8199,9 @@
   "city": "Bremen",
   "state": "Bremen",
   "type": "dance house",
-  "homepage": null,
+  "homepage": "https://steptext.net",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8197,9 +8210,9 @@
   "city": "Bremen",
   "state": "Bremen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://packhaus.theater",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8208,9 +8221,9 @@
   "city": "Burladingen",
   "state": null,
   "type": "public/established theatre",
-  "homepage": null,
+  "homepage": "https://www.theater-lindenhof.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": false
  },
@@ -8219,9 +8232,9 @@
   "city": "Chemnitz",
   "state": "Sachsen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.fritz-theater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8263,9 +8276,9 @@
   "city": "Darmstadt",
   "state": "Hessen",
   "type": "cabaret/variety",
-  "homepage": null,
+  "homepage": "https://halbneuntheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8307,9 +8320,9 @@
   "city": "Darmstadt",
   "state": "Hessen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://theatermollerhaus.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8318,9 +8331,9 @@
   "city": "Dortmund",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.dortmunder-u.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8329,9 +8342,9 @@
   "city": "Dortmund",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.rototheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8351,9 +8364,9 @@
   "city": "Dortmund",
   "state": "Nordrhein-Westfalen",
   "type": "festival",
-  "homepage": null,
+  "homepage": "https://favoriten-festival.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8395,9 +8408,20 @@
   "city": "Duisburg",
   "state": "Nordrhein-Westfalen",
   "type": "children & youth theatre",
-  "homepage": null,
+  "homepage": "https://kommatheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
+  "name": "KOMM Kulturzentrum Düren",
+  "city": "Düren",
+  "state": "Nordrhein-Westfalen",
+  "type": "culture centre",
+  "homepage": "https://komm-dueren.de",
+  "sources": [
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8417,9 +8441,9 @@
   "city": "Düsseldorf",
   "state": "Nordrhein-Westfalen",
   "type": "puppet theatre",
-  "homepage": null,
+  "homepage": "https://marionettentheater-duesseldorf.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8439,9 +8463,9 @@
   "city": "Düsseldorf",
   "state": "Nordrhein-Westfalen",
   "type": "festival",
-  "homepage": null,
+  "homepage": "https://impulsefestival.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8450,9 +8474,9 @@
   "city": "Düsseldorf",
   "state": "Nordrhein-Westfalen",
   "type": "cabaret/variety",
-  "homepage": null,
+  "homepage": "https://www.kommoedchen.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8494,9 +8518,9 @@
   "city": "Düsseldorf",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.zakk.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8505,9 +8529,9 @@
   "city": "Erfurt",
   "state": "Thüringen",
   "type": "cabaret/variety",
-  "homepage": null,
+  "homepage": "https://www.kabarett-diearche.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8560,9 +8584,9 @@
   "city": "Essen",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.maschinenhaus-essen.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8604,9 +8628,9 @@
   "city": "Essen",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.grend.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8648,9 +8672,9 @@
   "city": "Frankfurt am Main",
   "state": "Hessen",
   "type": "children & youth theatre",
-  "homepage": null,
+  "homepage": "https://www.theaterhaus-frankfurt.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8703,9 +8727,9 @@
   "city": "Frankfurt am Main",
   "state": "Hessen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://papageno-theater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8769,9 +8793,9 @@
   "city": "Gelsenkirchen",
   "state": "Nordrhein-Westfalen",
   "type": "children & youth theatre",
-  "homepage": null,
+  "homepage": "https://www.consoltheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8780,9 +8804,9 @@
   "city": "Göttingen",
   "state": "Niedersachsen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://boatpeopleprojekt.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8791,9 +8815,9 @@
   "city": "Gütersloh",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.die-weberei.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -8835,9 +8859,9 @@
   "city": "Hamburg",
   "state": "Hamburg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://firststagehamburg.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9011,9 +9035,9 @@
   "city": "Hannover",
   "state": "Niedersachsen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theaterwerkstatt-hannover.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9033,9 +9057,9 @@
   "city": "Heidelberg",
   "state": "Baden-Württemberg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.taeter-theater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9044,9 +9068,9 @@
   "city": "Heidelberg",
   "state": "Baden-Württemberg",
   "type": "dance company",
-  "homepage": null,
+  "homepage": "https://unterwegstheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9077,9 +9101,9 @@
   "city": "Herne",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.flottmann-hallen.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9088,9 +9112,9 @@
   "city": "Hildesheim",
   "state": "Niedersachsen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.kufa.info",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9099,9 +9123,9 @@
   "city": "Ingolstadt",
   "state": "Bayern",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.altstadttheater-ingolstadt.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9110,9 +9134,9 @@
   "city": "Jena",
   "state": "Thüringen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.volksbad-jena.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9132,9 +9156,9 @@
   "city": "Karlsruhe",
   "state": "Baden-Württemberg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://kaeuze.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9154,9 +9178,9 @@
   "city": "Karlsruhe",
   "state": "Baden-Württemberg",
   "type": "puppet theatre",
-  "homepage": null,
+  "homepage": "https://www.marotte-theater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9187,9 +9211,9 @@
   "city": "Kassel",
   "state": "Hessen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.dock4.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9198,9 +9222,9 @@
   "city": "Kassel",
   "state": "Hessen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.schlachthof-kassel.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9209,9 +9233,9 @@
   "city": "Kassel",
   "state": "Hessen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theaterstuebchen.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9220,9 +9244,9 @@
   "city": "Kiel",
   "state": "Schleswig-Holstein",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://hansa48.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9231,9 +9255,9 @@
   "city": "Konstanz",
   "state": "Baden-Württemberg",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.k9-kulturzentrum.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9242,9 +9266,9 @@
   "city": "Krefeld",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://kufa-reloaded.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9264,9 +9288,9 @@
   "city": "Köln",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://arkadastheaterkoeln.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9308,9 +9332,9 @@
   "city": "Köln",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://kulturbunker-muelheim.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9341,9 +9365,9 @@
   "city": "Köln",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://studiobuehnekoeln.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9352,9 +9376,9 @@
   "city": "Köln",
   "state": "Nordrhein-Westfalen",
   "type": "dance house",
-  "homepage": null,
+  "homepage": "https://tanzfaktur.eu/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9363,9 +9387,9 @@
   "city": "Köln",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theater-tiefrot.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9385,9 +9409,9 @@
   "city": "Leipzig",
   "state": "Sachsen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.cammerspiele.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9462,9 +9486,9 @@
   "city": "Ludwigsburg",
   "state": "Baden-Württemberg",
   "type": "festival",
-  "homepage": null,
+  "homepage": "https://schlossfestspiele.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9517,9 +9541,9 @@
   "city": "Magdeburg",
   "state": "Sachsen-Anhalt",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.feuerwachemd.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9539,9 +9563,9 @@
   "city": "Magdeburg",
   "state": "Sachsen-Anhalt",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.courageimvolksbad.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9561,9 +9585,9 @@
   "city": "Mainz",
   "state": "Rheinland-Pfalz",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.mainzer-kammerspiele.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9572,9 +9596,9 @@
   "city": "Mannheim",
   "state": "Baden-Württemberg",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://altefeuerwache.com/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9594,9 +9618,9 @@
   "city": "Mannheim",
   "state": "Baden-Württemberg",
   "type": "dance house",
-  "homepage": null,
+  "homepage": "https://eintanzhaus.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9627,9 +9651,9 @@
   "city": "Mannheim",
   "state": "Baden-Württemberg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theateroliv.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9638,9 +9662,9 @@
   "city": "Mannheim",
   "state": "Baden-Württemberg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://zeitraumexit.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9649,9 +9673,9 @@
   "city": "Moers",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.bollwerk107.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9682,9 +9706,9 @@
   "city": "Mülheim an der Ruhr",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theateranderruhr.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9737,9 +9761,9 @@
   "city": "München",
   "state": "Bayern",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://schwerereiter.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9748,9 +9772,9 @@
   "city": "München",
   "state": "Bayern",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://tamstheater.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9781,9 +9805,9 @@
   "city": "München",
   "state": "Bayern",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://leo17.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9803,9 +9827,9 @@
   "city": "Münster",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://derkleinebuehnenboden.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9814,9 +9838,9 @@
   "city": "Münster",
   "state": "Nordrhein-Westfalen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://titanick.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9825,9 +9849,9 @@
   "city": "Neuss",
   "state": "Nordrhein-Westfalen",
   "type": "festival",
-  "homepage": null,
+  "homepage": "https://kulturamt-neuss.de/shakespeare/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9847,9 +9871,9 @@
   "city": "Nürnberg",
   "state": "Bayern",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.kunstkulturquartier.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9869,9 +9893,42 @@
   "city": "Oberhausen",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.zentrumaltenberg.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
+  "name": "Capitol Theater Offenbach",
+  "city": "Offenbach am Main",
+  "state": "Hessen",
+  "type": "theatre",
+  "homepage": "https://www.offenbach.de/stadtwerke/microsite/capitol/index.php",
+  "sources": [
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
+  "name": "Theater t-raum",
+  "city": "Offenbach am Main",
+  "state": "Hessen",
+  "type": "independent venue",
+  "homepage": "https://www.of-t-raum.de/",
+  "sources": [
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
+  "name": "Theateratelier Bleichstraße 14H",
+  "city": "Offenbach am Main",
+  "state": "Hessen",
+  "type": "independent venue",
+  "homepage": "https://theateratelier.info",
+  "sources": [
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9902,9 +9959,9 @@
   "city": "Oldenburg",
   "state": "Niedersachsen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://theaterwrede.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9913,9 +9970,9 @@
   "city": "Oldenburg",
   "state": "Niedersachsen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theaterhof19.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9924,9 +9981,9 @@
   "city": "Paderborn",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.paderborn.de/microsite/kulte/index.php",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -9957,9 +10014,9 @@
   "city": "Potsdam",
   "state": "Brandenburg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theater-poetenpack.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10001,9 +10058,9 @@
   "city": "Regensburg",
   "state": "Bayern",
   "type": "puppet theatre",
-  "homepage": null,
+  "homepage": "https://www.regensburgerfigurentheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10030,17 +10087,6 @@
   "in_top100": true
  },
  {
-  "name": "Westdeutsches Tourneetheater Remscheid",
-  "city": "Remscheid",
-  "state": "Nordrhein-Westfalen",
-  "type": "touring theatre",
-  "homepage": null,
-  "sources": [
-   "curated (unconfirmed)"
-  ],
-  "in_top100": true
- },
- {
   "name": "franz.K",
   "city": "Reutlingen",
   "state": "Baden-Württemberg",
@@ -10058,18 +10104,8 @@
   "type": "independent venue",
   "homepage": "https://www.compagnie-de-comedie.de/",
   "sources": [
-   "curated (openstreetmap:way/33811477)"
-  ],
-  "in_top100": true
- },
- {
-  "name": "Compagnie de Comédie / Theater im Stadthafen",
-  "city": "Rostock",
-  "state": "Mecklenburg-Vorpommern",
-  "type": "independent venue",
-  "homepage": null,
-  "sources": [
-   "curated (unconfirmed)"
+   "curated (openstreetmap:way/33811477)",
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10078,9 +10114,9 @@
   "city": "Rostock",
   "state": "Mecklenburg-Vorpommern",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.frieda23.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10089,9 +10125,9 @@
   "city": "Rostock",
   "state": "Mecklenburg-Vorpommern",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://peterweisshaus.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10107,13 +10143,35 @@
   "in_top100": true
  },
  {
+  "name": "Kleinkunstbühne Salzgitter-Bad",
+  "city": "Salzgitter",
+  "state": "Niedersachsen",
+  "type": "cabaret/variety",
+  "homepage": "https://kleinkunstbuehne-salzgitter.de",
+  "sources": [
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
+  "name": "Kulturkreis Salzgitter",
+  "city": "Salzgitter",
+  "state": "Niedersachsen",
+  "type": "culture centre",
+  "homepage": "https://kulturkreis-salzgitter.de",
+  "sources": [
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
   "name": "Speicher Schwerin",
   "city": "Schwerin",
   "state": "Mecklenburg-Vorpommern",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.schwerin.de/kultur-tourismus/kunst-kultur/buehne-musik-film/Der-Speicher/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10133,9 +10191,9 @@
   "city": "Solingen",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.cobra-solingen.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10177,9 +10235,9 @@
   "city": "Stuttgart",
   "state": "Baden-Württemberg",
   "type": "dance house",
-  "homepage": null,
+  "homepage": "https://www.produktionszentrum.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10199,9 +10257,9 @@
   "city": "Stuttgart",
   "state": "Baden-Württemberg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.studiotheater.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10232,9 +10290,9 @@
   "city": "Trier",
   "state": "Rheinland-Pfalz",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://tufa-trier.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10243,9 +10301,9 @@
   "city": "Tübingen",
   "state": "Baden-Württemberg",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.sudhaus-tuebingen.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10265,9 +10323,20 @@
   "city": "Ulm",
   "state": "Baden-Württemberg",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.tw-ulm.com",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
+  ],
+  "in_top100": true
+ },
+ {
+  "name": "Theater am Turm (TaT)",
+  "city": "Villingen-Schwenningen",
+  "state": "Baden-Württemberg",
+  "type": "independent venue",
+  "homepage": "https://www.theater-am-turm.de",
+  "sources": [
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10276,9 +10345,9 @@
   "city": "Weimar",
   "state": null,
   "type": "festival",
-  "homepage": null,
+  "homepage": "https://www.kunstfest-weimar.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": false
  },
@@ -10309,9 +10378,9 @@
   "city": "Wiesbaden",
   "state": "Hessen",
   "type": "independent venue",
-  "homepage": null,
+  "homepage": "https://www.theaterimpariserhof.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10327,24 +10396,13 @@
   "in_top100": true
  },
  {
-  "name": "Werk°Stadt Witten",
-  "city": "Witten",
-  "state": "Nordrhein-Westfalen",
-  "type": "culture centre",
-  "homepage": null,
-  "sources": [
-   "curated (unconfirmed)"
-  ],
-  "in_top100": true
- },
- {
   "name": "Hallenbad – Kultur am Schachtweg",
   "city": "Wolfsburg",
   "state": "Niedersachsen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://hallenbad.de/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10386,9 +10444,9 @@
   "city": "Wuppertal",
   "state": "Nordrhein-Westfalen",
   "type": "culture centre",
-  "homepage": null,
+  "homepage": "https://www.dieboerse-wtal.de",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },
@@ -10408,9 +10466,9 @@
   "city": "Würzburg",
   "state": "Bayern",
   "type": "dance house",
-  "homepage": null,
+  "homepage": "https://theaterhalle.com/",
   "sources": [
-   "curated (unconfirmed)"
+   "curated (web search)"
   ],
   "in_top100": true
  },

@@ -32,5 +32,7 @@ jobs:
         run: python -m compileall -q scraper tools tests
       - name: Run offline unit & safety tests
         run: python -m unittest discover -s tests -v
-      - name: Syntax-check frontend JS
-        run: node --check docs/app.js
+      - name: Syntax-check & smoke-test frontend JS
+        run: |
+          node --check docs/app.js
+          node tests/test_frontend.mjs

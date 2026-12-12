@@ -11,127 +11,216 @@
 <header class="top">
   <div class="wrap">
     <div class="head-row">
-      <h1>Bühnenjobs <span class="sub">job postings at German theatres &amp; performance spaces</span></h1>
+      <div class="brand">
+        <h1>Bühnenjobs <span class="sub" data-i18n="subtitle">job postings at German theatres &amp; performance spaces</span></h1>
+        <p class="meta" id="meta">Loading…</p>
+      </div>
       <div class="head-actions">
-        <button type="button" id="mark-seen" class="btn-subtle" hidden>Mark all seen</button>
-        <a href="feed.xml" class="feed-link" title="Subscribe to new postings via Atom/RSS">Atom feed</a>
+        <button type="button" id="mark-seen" class="btn-subtle btn-accent-soft" hidden data-i18n="markSeen">Mark all seen</button>
+        <button type="button" id="lang-toggle" class="btn-subtle" title="Switch interface language (DE / EN)">DE</button>
+        <button type="button" id="theme-toggle" class="btn-subtle" title="Switch color theme">Theme</button>
+        <a href="feed.xml" class="feed-link" title="Subscribe to new postings via Atom/RSS">Atom</a>
         <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer" class="feed-link">GitHub</a>
       </div>
     </div>
-    <p class="meta" id="meta">Loading…</p>
     <nav class="tabs" role="tablist" aria-label="Views">
-      <button role="tab" id="tabbtn-postings" data-tab="postings" aria-controls="tab-postings" aria-selected="true" tabindex="0">New postings</button>
-      <button role="tab" id="tabbtn-current" data-tab="current" aria-controls="tab-current" aria-selected="false" tabindex="-1">Current listings <span id="current-count"></span></button>
-      <button role="tab" id="tabbtn-venues" data-tab="venues" aria-controls="tab-venues" aria-selected="false" tabindex="-1">Venues <span id="venue-count"></span></button>
-      <button role="tab" id="tabbtn-about" data-tab="about" aria-controls="tab-about" aria-selected="false" tabindex="-1">About</button>
+      <button role="tab" id="tabbtn-postings" data-tab="postings" aria-controls="tab-postings" aria-selected="true" tabindex="0">
+        <span data-i18n="tabPostings">New postings</span> <span class="tab-pill" id="postings-count"></span>
+      </button>
+      <button role="tab" id="tabbtn-current" data-tab="current" aria-controls="tab-current" aria-selected="false" tabindex="-1">
+        <span data-i18n="tabCurrent">Current listings</span> <span class="tab-pill" id="current-count"></span>
+      </button>
+      <button role="tab" id="tabbtn-saved" data-tab="saved" aria-controls="tab-saved" aria-selected="false" tabindex="-1">
+        <span data-i18n="tabSaved">Saved</span> <span class="tab-pill" id="saved-count"></span>
+      </button>
+      <button role="tab" id="tabbtn-venues" data-tab="venues" aria-controls="tab-venues" aria-selected="false" tabindex="-1">
+        <span data-i18n="tabVenues">Venues</span> <span class="tab-pill" id="venue-count"></span>
+      </button>
+      <button role="tab" id="tabbtn-about" data-tab="about" aria-controls="tab-about" aria-selected="false" tabindex="-1">
+        <span data-i18n="tabAbout">About</span>
+      </button>
     </nav>
   </div>
 </header>
 
+<datalist id="search-suggestions"></datalist>
+
 <main class="wrap">
   <div id="load-error" class="error-banner" role="alert" hidden>
-    <span>Could not load job data. Please check your connection and try again.</span>
-    <button type="button" id="retry-load" class="btn-subtle">Retry</button>
+    <span data-i18n="loadError">Could not load job data. Please check your connection and try again.</span>
+    <button type="button" id="retry-load" class="btn-subtle" data-i18n="retry">Retry</button>
   </div>
+
+  <!-- Saved search watchlists bar -->
+  <div id="saved-searches" class="saved-searches" hidden></div>
 
   <!-- New postings: items that appeared since the previous check, grouped by day -->
   <section id="tab-postings" class="tab" role="tabpanel" aria-labelledby="tabbtn-postings">
-    <form class="filters" onsubmit="return false">
-      <input type="search" id="p-q" placeholder="Search title, venue, city…" aria-label="Search new postings">
+    <form class="search-bar" onsubmit="return false">
+      <div class="search-input-wrap">
+        <input type="search" id="p-q" list="search-suggestions" placeholder="Search roles, venues, cities… (e.g. berlin licht -praktikum)" aria-label="Search new postings">
+        <kbd class="kbd-hint" title="Press / to search">/</kbd>
+      </div>
       <select id="p-days" aria-label="Time range">
-        <option value="1">Last 24 hours</option>
-        <option value="3">Last 3 days</option>
-        <option value="7" selected>Last 7 days</option>
-        <option value="30">Last 30 days</option>
-        <option value="120">Last 120 days</option>
+        <option value="1" data-i18n="days1">Last 24 hours</option>
+        <option value="3" data-i18n="days3">Last 3 days</option>
+        <option value="7" selected data-i18n="days7">Last 7 days</option>
+        <option value="30" data-i18n="days30">Last 30 days</option>
+        <option value="120" data-i18n="days120">Last 120 days</option>
       </select>
-      <select id="p-state" aria-label="State"><option value="">All states</option></select>
-      <select id="p-city" aria-label="City"><option value="">All cities</option></select>
-      <select id="p-type" aria-label="Venue type"><option value="">All venue types</option></select>
-      <label class="check"><input type="checkbox" id="p-likely" checked> Likely jobs only</label>
-      <label class="check"><input type="checkbox" id="p-open"> Still listed only</label>
-      <button type="button" id="p-reset" class="btn-subtle" hidden>Reset filters</button>
+      <select id="p-state" aria-label="State"><option value="" data-i18n="allStates">All states</option></select>
+      <select id="p-city" aria-label="City"><option value="" data-i18n="allCities">All cities</option></select>
+      <button type="button" id="p-toggle-filters" class="btn-filter" aria-expanded="false" aria-controls="p-drawer">
+        <span data-i18n="filters">Filters</span> <span class="badge-count" id="p-filter-badge" hidden></span>
+      </button>
+      <button type="button" id="p-save-search" class="btn-subtle" hidden data-i18n="saveSearch">Save search</button>
     </form>
-    <div class="facets" id="p-facets"></div>
-    <p class="count" id="p-count"></p>
+
+    <div id="p-drawer" class="filter-drawer" hidden>
+      <div class="drawer-controls">
+        <select id="p-type" aria-label="Venue type"><option value="" data-i18n="allTypes">All venue types</option></select>
+        <label class="check"><input type="checkbox" id="p-likely" checked> <span data-i18n="likelyOnly">Likely jobs only</span></label>
+        <label class="check"><input type="checkbox" id="p-open"> <span data-i18n="stillListed">Still listed only</span></label>
+        <label class="check"><input type="checkbox" id="p-show-muted"> <span data-i18n="showHidden">Show hidden</span></label>
+      </div>
+      <div class="facets" id="p-facets"></div>
+    </div>
+
+    <div class="active-pills" id="p-pills" hidden></div>
+    <div class="toolbar-row">
+      <p class="count" id="p-count"></p>
+      <button type="button" id="p-reset" class="btn-link" hidden data-i18n="resetFilters">Reset filters</button>
+    </div>
     <div id="postings"></div>
   </section>
 
   <!-- Current listings: everything on the watched job pages right now -->
   <section id="tab-current" class="tab" role="tabpanel" aria-labelledby="tabbtn-current" hidden>
-    <form class="filters" onsubmit="return false">
-      <input type="search" id="c-q" placeholder="Search title, venue, city…" aria-label="Search current listings">
+    <form class="search-bar" onsubmit="return false">
+      <div class="search-input-wrap">
+        <input type="search" id="c-q" list="search-suggestions" placeholder="Search roles, venues, cities… (e.g. berlin licht -praktikum)" aria-label="Search current listings">
+        <kbd class="kbd-hint" title="Press / to search">/</kbd>
+      </div>
+      <select id="c-state" aria-label="State"><option value="" data-i18n="allStates">All states</option></select>
+      <select id="c-city" aria-label="City"><option value="" data-i18n="allCities">All cities</option></select>
       <select id="c-sort" aria-label="Sort">
-        <option value="venue">By city &amp; venue</option>
-        <option value="newest">Newest first</option>
+        <option value="auto" data-i18n="sortAuto">Smart sort</option>
+        <option value="venue" data-i18n="sortVenue">By city &amp; venue</option>
+        <option value="newest" data-i18n="sortNewest">Newest first</option>
+        <option value="deadline" data-i18n="sortDeadline">By deadline</option>
       </select>
-      <select id="c-state" aria-label="State"><option value="">All states</option></select>
-      <select id="c-city" aria-label="City"><option value="">All cities</option></select>
-      <select id="c-type" aria-label="Venue type"><option value="">All venue types</option></select>
-      <label class="check"><input type="checkbox" id="c-likely" checked> Likely jobs only</label>
-      <label class="check"><input type="checkbox" id="c-nocity"> Hide city-wide portals</label>
-      <button type="button" id="c-reset" class="btn-subtle" hidden>Reset filters</button>
+      <button type="button" id="c-toggle-filters" class="btn-filter" aria-expanded="false" aria-controls="c-drawer">
+        <span data-i18n="filters">Filters</span> <span class="badge-count" id="c-filter-badge" hidden></span>
+      </button>
+      <button type="button" id="c-save-search" class="btn-subtle" hidden data-i18n="saveSearch">Save search</button>
     </form>
-    <div class="facets" id="c-facets"></div>
-    <p class="count" id="c-count"></p>
+
+    <div id="c-drawer" class="filter-drawer" hidden>
+      <div class="drawer-controls">
+        <select id="c-type" aria-label="Venue type"><option value="" data-i18n="allTypes">All venue types</option></select>
+        <label class="check"><input type="checkbox" id="c-likely" checked> <span data-i18n="likelyOnly">Likely jobs only</span></label>
+        <label class="check"><input type="checkbox" id="c-nocity"> <span data-i18n="hideCityPortals">Hide city-wide portals</span></label>
+        <label class="check"><input type="checkbox" id="c-show-muted"> <span data-i18n="showHidden">Show hidden</span></label>
+      </div>
+      <div class="facets" id="c-facets"></div>
+    </div>
+
+    <div class="active-pills" id="c-pills" hidden></div>
+    <div class="toolbar-row">
+      <p class="count" id="c-count"></p>
+      <div class="toolbar-actions">
+        <button type="button" id="c-collapse-all" class="btn-link" hidden data-i18n="collapseAll">Collapse all</button>
+        <button type="button" id="c-reset" class="btn-link" hidden data-i18n="resetFilters">Reset filters</button>
+      </div>
+    </div>
     <div id="current"></div>
   </section>
 
+  <!-- Saved jobs shortlist (stored locally in browser localStorage) -->
+  <section id="tab-saved" class="tab" role="tabpanel" aria-labelledby="tabbtn-saved" hidden>
+    <div class="toolbar-row saved-head">
+      <p class="count" id="s-count"></p>
+      <div class="toolbar-actions">
+        <button type="button" id="s-copy" class="btn-subtle" hidden data-i18n="copyLinks">Copy links</button>
+        <button type="button" id="s-clear" class="btn-subtle" hidden data-i18n="clearSaved">Clear shortlist</button>
+      </div>
+    </div>
+    <div id="saved-list"></div>
+    <div id="muted-summary" class="muted-summary" hidden></div>
+  </section>
+
+  <!-- Venues table + city coverage -->
   <section id="tab-venues" class="tab" role="tabpanel" aria-labelledby="tabbtn-venues" hidden>
-    <form class="filters" onsubmit="return false">
-      <input type="search" id="v-q" placeholder="Search venue or city…" aria-label="Search venues">
-      <select id="v-state" aria-label="State"><option value="">All states</option></select>
-      <select id="v-type" aria-label="Venue type"><option value="">All venue types</option></select>
+    <div id="coverage-bar" class="coverage-bar" hidden></div>
+    <form class="search-bar" onsubmit="return false">
+      <div class="search-input-wrap">
+        <input type="search" id="v-q" placeholder="Search venue or city…" aria-label="Search venues">
+      </div>
+      <select id="v-state" aria-label="State"><option value="" data-i18n="allStates">All states</option></select>
+      <select id="v-type" aria-label="Venue type"><option value="" data-i18n="allTypes">All venue types</option></select>
       <select id="v-status" aria-label="Status">
-        <option value="">Any status</option>
-        <option value="watched">Job page watched</option>
-        <option value="failing">Job page currently failing</option>
-        <option value="none">No job page found</option>
+        <option value="" data-i18n="anyStatus">Any status</option>
+        <option value="watched" data-i18n="statusWatched">Job page watched</option>
+        <option value="failing" data-i18n="statusFailing">Job page currently failing</option>
+        <option value="none" data-i18n="statusNone">No job page found</option>
       </select>
       <select id="v-sort" aria-label="Sort venues">
-        <option value="default">By city &amp; name</option>
-        <option value="items">Most items first</option>
-        <option value="status">By status</option>
+        <option value="default" data-i18n="sortCityName">By city &amp; name</option>
+        <option value="items" data-i18n="sortItems">Most items first</option>
+        <option value="status" data-i18n="sortStatus">By status</option>
       </select>
-      <label class="check"><input type="checkbox" id="v-top" checked> Top-100 cities</label>
-      <label class="check"><input type="checkbox" id="v-outside" checked> Outside top-100</label>
-      <button type="button" id="v-reset" class="btn-subtle" hidden>Reset filters</button>
+      <label class="check"><input type="checkbox" id="v-top" checked> <span data-i18n="top100">Top-100 cities</span></label>
+      <label class="check"><input type="checkbox" id="v-outside" checked> <span data-i18n="outsideTop100">Outside top-100</span></label>
+      <button type="button" id="v-reset" class="btn-link" hidden data-i18n="resetFilters">Reset filters</button>
     </form>
     <p class="count" id="v-count"></p>
     <div class="table-wrap">
       <table class="venues">
-        <thead><tr><th>Venue</th><th>City</th><th>Type</th><th>Job page</th><th>Status</th></tr></thead>
+        <thead>
+          <tr>
+            <th data-i18n="colVenue">Venue</th>
+            <th data-i18n="colCity">City</th>
+            <th data-i18n="colType">Type</th>
+            <th data-i18n="colJobPage">Job page</th>
+            <th data-i18n="colStatus">Status</th>
+            <th></th>
+          </tr>
+        </thead>
         <tbody id="venues"></tbody>
       </table>
     </div>
   </section>
 
+  <!-- About & search tips -->
   <section id="tab-about" class="tab prose" role="tabpanel" aria-labelledby="tabbtn-about" hidden>
-    <h2>How it works</h2>
+    <h2 data-i18n="aboutHowTitle">How it works</h2>
     <p>Twice a day a GitHub Action loads the job page of every venue in the list, extracts the postings
       (links, headings, PDFs, applicant-system feeds) and compares them with the previous check.</p>
     <ul>
       <li><strong>New postings</strong> lists items that were not there at the previous check, by the day they were
-        first seen. The first check of a page is a baseline, so postings already online then are not shown as new.
-        You can also subscribe via the <a href="feed.xml">Atom feed</a>.</li>
+        first seen. Subscribe via the <a href="feed.xml">Atom feed</a>.</li>
       <li><strong>Current listings</strong> lists everything on the watched job pages at their latest successful check.
         "Listed since at least" means it was already there when that page was first checked.</li>
-      <li><strong>Likely jobs only</strong> hides items that do not look like a job, such as section headings or show
-        teasers on pages that mix jobs and news. Untick it to see everything.</li>
+      <li><strong>Smart search:</strong> combine multiple words (<code>berlin licht</code>), exclude terms
+        (<code>-praktikum</code>), use quotes for exact phrases (<code>"bühnenmeister"</code>), and search in either
+        German or English (synonyms like <em>Licht/Beleuchtung</em>, <em>Azubi/Ausbildung</em>, <em>NRW</em>,
+        <em>Kasse/Vorderhaus</em> expand automatically).</li>
+      <li><strong>Saved jobs &amp; watchlists:</strong> click <strong>☆</strong> on any posting to add it to your local
+        shortlist, or save a filter combination as a 1-click watchlist pill. Everything stays in your browser's
+        <code>localStorage</code>.</li>
+      <li><strong>Keyboard shortcuts:</strong> press <kbd>/</kbd> to focus search, <kbd>Esc</kbd> to clear, and
+        <kbd>1</kbd>–<kbd>5</kbd> to switch tabs.</li>
       <li><strong>Area</strong> and <strong>Type</strong> are worked out from the posting title, so they are a guide,
-        not a guarantee. A posting can be in several areas, and untagged ones are under "Other". Within a row the
-        chips combine with "or"; across rows with "and".</li>
-      <li><strong>Bookmarkable filters:</strong> the URL updates as you filter, so you can bookmark or share a search.</li>
-      <li>Highlighted rows were found since your last visit.</li>
+        not a guarantee. Within a row chips combine with "or"; across rows with "and".</li>
     </ul>
-    <h2>The venue list</h2>
+    <h2 data-i18n="aboutVenuesTitle">The venue list</h2>
     <p>Built from the member list of the Deutscher Bühnenverein (public and established private theatres, all of
       Germany), Wikidata (theatre buildings, opera houses, performing-arts centres; culture centres in the 100 largest
       cities), the Performing Arts Programm Berlin venue guide, and a hand-curated list of independent, experimental,
       dance, children's, puppet, cabaret/variety and musical venues in the 100 largest cities. Job pages were found
       automatically and can be corrected in <code>data/overrides.yaml</code>. Venue data © Wikidata contributors (CC0)
       and © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> (ODbL).</p>
-    <p>Missing a venue, or a wrong job page? See the
+    <p>Missing a venue, or a wrong job page? Use the <em>Fix</em> link in the Venues tab or see the
       <a href="https://github.com/recycled-pathos/TheaterSearch#readme" target="_blank" rel="noopener noreferrer">README on GitHub</a>.</p>
   </section>
 </main>

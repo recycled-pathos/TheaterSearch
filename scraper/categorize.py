@@ -29,9 +29,10 @@ AREAS: dict[str, tuple[str, str]] = {
         "Ensemble, dance & music",
         r"schauspieler|darsteller|statist|komparse|gesangserfahrung|\bensemble|tänzer|ballett(?!meister)|"
         r"\btanz(?!pädagog)|sänger|chor(?!eogra)|solist|musiker|orchester(?!wart)|korrepetit|repetitor|"
-        r"pianist|kapellmeister|dirigent|komponist|figurenspieler|puppenspiel|violin|geige|bratsch|viola|"
-        r"cello|kontrabass|\bharfe|flöte|oboe|klarinette|fagott|\bhorn\b|trompete|posaune|\btuba|pauke|"
-        r"schlagzeug|akademieplatz|akademieplätze|opernstudio|actor|actress|dancer|singer|musician",
+        r"pianist|kapellmeister|dirigent|komponist|figurenspieler|puppenspiel|artist\*?in|\bartist\b|akrobat|"
+        r"\beleven\b|violin|geige|bratsch|viola|cello|kontrabass|\bharfe|flöte|oboe|klarinette|fagott|"
+        r"\bhorn\b|trompete|posaune|\btuba|pauke|schlagzeug|akademieplatz|akademieplätze|opernstudio|"
+        r"actor|actress|dancer|singer|musician",
     ),
     "direction": (
         "Direction, dramaturgy & design",
@@ -116,10 +117,15 @@ ACTION = re.compile(
     r"hier\b|jetzt\b|online\s+bewerben|mehr\b|weitere\b|klingt\b|du\s+(hast|suchst)|haben\s+sie|"
     r"suchen\s+wir|fragen\b|bei\s+allen\s+ausschreibungen|zusammengefasst:|auch\s+hier\s+sind\s+wir|"
     r"wir\s+sind\s*\(?fast\s+immer\)?\s*auf\s+der\s+suche|bühne\s+frei\s+für\s+deine\s+karriere|"
-    r"die\s+bühne\s+für\s+deine\s+karriere)|"
+    r"die\s+bühne\s+für\s+deine\s+karriere|den\s+bewerbungsvorgang|bewerbung\s+fortsetzen|"
+    r"leistungen\s+für\s+unsere\s+mitarbeiter|update:\s*es\s+werden\s+keine|veröffentlicht\s+werden|"
+    r"chancengerechtigkeit|allgemeine\s+informationen\s+zu\s+bewerbung|link\s+zu\s+hauptstadt|"
+    r"hauptstadt\s+machen|vermietung\s+der\s+räume|sonstiges\s+praktikum|stellenangebote\s*\(\d+\)|"
+    r"praktikum\s*\(\d+\))|"
     r"bewerbungs(formular|portal|tipps|bogen|hinweise|prozess|fragebogen)|praktikumsdauer|ausbildungsverlauf|"
     r"career\s+service|als\s+pdf|ausschreibung\s+zum\s+download|\bpdf\b.*kb|^(für|zum)\s.*bewerben|"
     r"(hier|jetzt)\s+(mehr|bewerben)|bewerben\s*[→>»!]?$|^download|^initiativbewerbungen\s+für\s+folgende|"
+    r"hier\s+(finden\s+sie|erhalten\s+sie)\s+(alle|einen)|sie\s+suchen\s+kein\s+schüler|"
     r"^(un)?befristet(\s+bis\b.*)?$",
     re.I,
 )
@@ -135,6 +141,50 @@ SUBHEADING = re.compile(
 )
 
 _GENDER_TAG = re.compile(r"\(\s*[mwdfx]\s*/", re.I)
+
+# Obvious non-theatre municipal roles on shared city-wide job portals (e.g. Kindergarten, roadworks, waste)
+NON_THEATRE_MUNICIPAL = re.compile(
+    r"\b(erzieher|kita|kindertages|kindergarten|sozialassistent|sozialpädagog|sozialarbeit|sozialwesen|"
+    r"jugendtreff|jugendamt|heimerzieher|spielehaus|spielbus|gärtner|gartenbau|"
+    r"straßenbau|tiefbau|hochbau|stadtplanung|bauamt|bauhof|kläranlage|abwasser|feuerwehr|rettungsdienst|"
+    r"ordnungsamt|standesamt|bürgerbüro|einwohnermelde|pflegekraft|pflegefach|altenpflege|heilerziehung|"
+    r"senioren|lader/in|müllabfuhr|entsorgung|stadtwerke|forstwirt|veterinär|gesundheitsamt|schulsozial|"
+    r"bibliotheksangestellt|bademeister|schwimmmeister|bäderbetrieb)\b",
+    re.I,
+)
+THEATRE_CONTEXT = re.compile(
+    r"(theater|oper|bühne|schauspiel|orchester|philharmonie|chor|ballett|tanz|festspiel|kultur|"
+    r"veranstaltung|maske|kostüm|requisit|beleucht|tonmeister|dramaturg|regie|inspizi|souffl|"
+    r"malsaal|gewandmeister|vorderhaus|abenddienst|spielzeit)",
+    re.I,
+)
+DEADLINE_RE = re.compile(
+    r"(?:frist|bewerbungsfrist|bis(?:\s+zum)?)\s*:?\s*(\d{1,2})\.(\d{1,2})\.(\d{2,4})|"
+    r"\(\s*(?:frist|bis)\s+(\d{1,2})\.(\d{1,2})\.(\d{2,4})\s*\)",
+    re.I,
+)
+
+
+def is_municipal_noise(title: str) -> bool:
+    """True when a posting on a shared city-wide portal is clearly a non-theatre municipal role."""
+    t = title or ""
+    return bool(NON_THEATRE_MUNICIPAL.search(t) and not THEATRE_CONTEXT.search(t))
+
+
+def extract_deadline(title: str) -> str | None:
+    """Extract an ISO YYYY-MM-DD application deadline when explicitly stated in the title."""
+    m = DEADLINE_RE.search(title or "")
+    if not m:
+        return None
+    g = [x for x in m.groups() if x is not None]
+    if len(g) != 3:
+        return None
+    day, month, year = int(g[0]), int(g[1]), int(g[2])
+    if year < 100:
+        year += 2000
+    if not (1 <= month <= 12 and 1 <= day <= 31 and 2024 <= year <= 2035):
+        return None
+    return f"{year:04d}-{month:02d}-{day:02d}"
 
 
 def generic(title: str) -> bool:
