@@ -166,9 +166,10 @@ def _get(
             if hop >= MAX_REDIRECTS:
                 raise FetchError("too many redirects")
             nxt = urljoin(cur, loc)
+            if https_only and nxt.lower().startswith("http://"):
+                # Upgrade reverse-proxy http:// redirects to https:// so we never transmit plaintext HTTP
+                nxt = "https://" + nxt[7:]
             if not is_valid_url(nxt, require_https=https_only):
-                if https_only and nxt.lower().startswith("http://"):
-                    raise FetchError("redirect to non-HTTPS URL: " + nxt[:120])
                 raise FetchError("redirect to invalid URL: " + nxt[:120])
             if allow_redirect is not None and not allow_redirect(cur, nxt):
                 raise FetchError("redirect to untrusted site: " + host(nxt))

@@ -53,6 +53,7 @@ from scraper.discover import (
     city_tokens,
     is_ats,
     is_bad_page,
+    is_bare_portal_root,
     is_shared_city_portal,
 )
 
@@ -333,10 +334,10 @@ def _load_city_states() -> dict[str, str]:
 
 
 def _clean_ats_url(ats_url: str | None, city: str | None) -> str | None:
-    """Reject insecure, non-ATS, or single-posting ats_url entries (defense-in-depth for older venues.json)."""
+    """Reject insecure, non-ATS, bare-root, or single-posting ats_url entries."""
     if not ats_url or not is_valid_url(ats_url, require_https=True):
         return None
-    if SINGLE_POSTING_URL.search(ats_url):
+    if SINGLE_POSTING_URL.search(ats_url) or is_bare_portal_root(ats_url):
         return None
     if not is_ats(ats_url, city_tokens(city)):
         return None

@@ -125,15 +125,31 @@ class TestLinkScoringAndAts(unittest.TestCase):
         ats = discover.detect_ats(doc, "https://staatstheater.de/stellen", verify=False)
         self.assertEqual(ats, "https://staatstheater.softgarden.io/widgets/jobs")
 
-    def test_detect_ats_returns_none_if_only_single_postings(self):
+    def test_detect_ats_returns_none_if_only_single_postings_or_bare_roots(self):
         html = """
         <html><body>
           <a href="https://recruitingapp-5327.de.umantis.com/Vacancies/5572/Description/1">Job 1</a>
           <a href="https://karriere.trier.de/jobposting/701c1cffbff245de">Job 2</a>
+          <a href="https://www.muvac.com/">Muvac</a>
+          <a href="https://www.muvac.com/de/">Muvac DE</a>
+          <a href="https://www.muvac.com/de/vacancy/philharmonie-abc123">Single Audition</a>
         </body></html>
         """
         doc = common.soup(html)
         self.assertIsNone(discover.detect_ats(doc, "https://theater-bonn.de/karriere", {"bonn", "trier"}, verify=False))
+
+    def test_detect_ats_accepts_muvac_profile_vacancies(self):
+        html = """
+        <html><body>
+          <a href="https://www.muvac.com/">Muvac</a>
+          <a href="https://www.muvac.com/de/profile/staatsorchester-braunschweig/vacancies">Orchesterstellen</a>
+        </body></html>
+        """
+        doc = common.soup(html)
+        self.assertEqual(
+            discover.detect_ats(doc, "https://staatstheater-braunschweig.de/jobs", {"braunschweig"}, verify=False),
+            "https://www.muvac.com/de/profile/staatsorchester-braunschweig/vacancies",
+        )
 
     def test_dedupe_venues_merges_same_city_duplicates_only(self):
         venues = [

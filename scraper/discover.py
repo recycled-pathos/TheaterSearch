@@ -95,10 +95,26 @@ ATS_GENERIC = re.compile(r"^(karriere|jobs|stellen|bewerbung|stellenangebote|ste
 
 # URLs that point to a single job vacancy rather than an overview/board (never save as ats_url)
 SINGLE_POSTING_URL = re.compile(
-    r"(/vacancies/\d+|/jobposting/|/stelle\?|/job/\d+|-de-[fj]\d+\.html|"
+    r"(/vacancies/\d+|/vacancy/|/jobposting/|/stelle\?|/job/\d+|-de-[fj]\d+\.html|"
     r"/stellenangebot(e)?/\d+|/detail(s)?/\d+|/posting/\d+|/offer/\d+)",
     re.I,
 )
+# Multi-tenant platforms whose bare root (/, /de, /en) is the global site, not a single venue's job board
+MULTI_TENANT_PLATFORMS = re.compile(
+    r"^(muvac\.com|interamt\.de|mein-check-in\.de|theaterjobs\.de|kulturmanagement\.net|"
+    r"join\.com|onlyfy\.jobs|smartrecruiters\.com|service\.bund\.de|jobs\.bayern\.de|"
+    r"karriere\.nrw|stellenmarkt\.berlin\.de|karriere\.berlin\.de)$",
+    re.I,
+)
+
+
+def is_bare_portal_root(url: str) -> bool:
+    """True when a URL points only to the global homepage of a shared multi-tenant job board."""
+    h = host(url)
+    if not MULTI_TENANT_PLATFORMS.search(h):
+        return False
+    path = urlparse(url).path.strip("/").lower()
+    return path in ("", "de", "en", "fr", "it") and not urlparse(url).query
 PORTAL_LINK_TEXT = re.compile(
     r"\b(portal|karriere|stellen(angebote|portal|markt|börse)?|jobs?|alle\s+stellen|bewerbungsportal|"
     r"offene\s+stellen|vakanzen|careers?)\b",
@@ -336,14 +352,14 @@ def detect_ats(doc, base_url: str, ctoks=frozenset(), *, verify: bool = True):
 
     for f in doc.find_all("iframe", src=True):
         u = _force_https(urljoin(base_url, f["src"].strip()))
-        if is_ats(u, ctoks) and not SINGLE_POSTING_URL.search(u):
+        if is_ats(u, ctoks) and not SINGLE_POSTING_URL.search(u) and not is_bare_portal_root(u):
             candidates.append((20, u))
 
     for a, href in abs_links(doc, base_url):
         u = _force_https(href)
         if not is_ats(u, ctoks) or site_root(host(u)) == base_root:
             continue
-        if SINGLE_POSTING_URL.search(u) or NON_PAGE_HREF.search(u):
+        if SINGLE_POSTING_URL.search(u) or is_bare_portal_root(u) or NON_PAGE_HREF.search(u):
             continue
         txt = clean_text(element_text(a) or a.get("title", "") or a.get("aria-label", ""))
         sc = 10 if PORTAL_LINK_TEXT.search(txt) else 4
@@ -366,7 +382,8 @@ def detect_ats(doc, base_url: str, ctoks=frozenset(), *, verify: bool = True):
                 https_only=True,
                 allow_redirect=lambda _cur, nxt: site_root(host(nxt)) == base_root or is_ats(nxt, ctoks),
             )
-            if r.url.startswith("https://") and is_html_or_xml(r) and not SINGLE_POSTING_URL.search(r.url):
+            if (r.url.startswith("https://") and is_html_or_xml(r)
+                    and not SINGLE_POSTING_URL.search(r.url) and not is_bare_portal_root(r.url)):
                 return r.url
         except FetchError:
             continue

@@ -63,13 +63,13 @@ class TestCommonSafety(unittest.TestCase):
             with self.assertRaises(common.FetchError, msg=bad):
                 common._assert_public_host(bad)
 
-    def test_manual_redirect_blocks_http_downgrade_and_untrusted_host_before_request(self):
+    def test_manual_redirect_upgrades_http_to_https_and_blocks_untrusted_host_before_request(self):
         calls: list[str] = []
 
         def fake_get(url, timeout=None, allow_redirects=False, stream=True):
             calls.append(url)
             if url == "https://venue.de/start":
-                return FakeResponse(url, 302, {"location": "http://venue.de/downgraded"})
+                return FakeResponse(url, 302, {"location": "http://venue.de/upgraded"})
             if url == "https://venue.de/evil":
                 return FakeResponse(url, 302, {"location": "https://evil.example/payload"})
             return FakeResponse(url, 200)
@@ -78,10 +78,16 @@ class TestCommonSafety(unittest.TestCase):
         fake_sess.get.side_effect = fake_get
 
         with patch.object(common, "session", return_value=fake_sess), patch.object(common, "_assert_public_host"):
-            with self.assertRaises(common.FetchError) as cm1:
-                common._get("https://venue.de/start", https_only=True)
-            self.assertIn("non-HTTPS", str(cm1.exception))
-            self.assertEqual(calls, ["https://venue.de/start"])
+            # Initial plaintext HTTP URL is still blocked immediately
+            with self.assertRaises(common.FetchError) as cm0:
+                common._get("http://venue.de/plain", https_only=True)
+            self.assertIn("non-HTTPS", str(cm0.exception))
+            self.assertEqual(calls, [])
+
+            # Reverse-proxy http:// redirect is upgraded to https:// (never transmitted in plaintext)
+            r = common._get("https://venue.de/start", https_only=True)
+            self.assertEqual(r.url, "https://venue.de/upgraded")
+            self.assertEqual(calls, ["https://venue.de/start", "https://venue.de/upgraded"])
 
             calls.clear()
             with self.assertRaises(common.FetchError) as cm2:
