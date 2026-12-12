@@ -113,7 +113,61 @@ HEADING_CONTINUATION = re.compile(
     r"^(zum\s*/\s*zur|zum\s|zur\s|als\s|für\s|in\s|im\s|bereich\s|abteilung\s|\(\s*[mwdfx]\s*/)",
     re.I,
 )
+# Personnel/team/ensemble/box-office links that are not job postings unless the URL itself carries a job cue
+NON_JOB_LINK_URL = re.compile(
+    r"/(person|personen|menschen|team|mitarbeiter|mitarbeitende|ensemble|kuenstler|künstler|"
+    r"bio|biografie|vita|staff|people|darsteller|saenger|sänger|taenzer|tänzer|"
+    r"schauspieler|chor|orchester|ballett|ansprechpartner|karten|tickets?|spielplan|"
+    r"news-stories|news-artikel|technikportal|leitbild)(/|$|\?)",
+    re.I,
+)
+JOB_URL_HINT = re.compile(
+    r"(job|stelle|karriere|career|vakanz|ausschreib|praktik|ausbildung|bewerb|open-?call|mitarbeit)",
+    re.I,
+)
 _TRAILING_DECOR = re.compile(r"[\s.!?:>»→+–—\U00010000-\U0010ffff]+$")
+
+
+def is_personnel_or_non_job_url(url: str, page_url: str) -> bool:
+    """True if url points to a staff profile, ensemble directory, or box-office/news page rather than a job."""
+    if not url or norm_url(url) == norm_url(page_url):
+        return False
+    return bool(NON_JOB_LINK_URL.search(urlparse(url).path) and not JOB_URL_HINT.search(url))
+
+
+def _scope_to_fragment(doc, region, page_url: str):
+    """When jobs_url has a #fragment (e.g. /haus#stellen), narrow extraction to that section."""
+    frag = urlparse(page_url).fragment.strip()
+    if not frag:
+        return region
+    frag_low = frag.lower()
+    target = (
+        region.find(id=frag)
+        or region.find(id=lambda x: isinstance(x, str) and x.lower() == frag_low)
+        or region.find("a", attrs={"name": lambda x: isinstance(x, str) and x.lower() == frag_low})
+    )
+    if target is None:
+        return region
+    if target.name in ("section", "div", "article", "details", "li") and len(element_text(target)) >= 25:
+        return target
+    # If the fragment is on a heading or anchor inside a dedicated section container, use that section
+    if target.parent and target.parent.name in ("section", "article", "details") and target.parent is not region:
+        if len(element_text(target.parent)) >= 25:
+            return target.parent
+    # Otherwise collect following siblings from the fragment heading until the next heading of same/higher level
+    heading_level = int(target.name[1]) if re.fullmatch(r"h[1-6]", target.name or "") else 2
+    stop_tags = {f"h{i}" for i in range(1, heading_level + 1)}
+    wrapper = doc.new_tag("div")
+    nodes = [target]
+    for sib in target.find_next_siblings():
+        if getattr(sib, "name", None) in stop_tags:
+            break
+        nodes.append(sib)
+    if len(nodes) > 1 or len(element_text(target)) >= 25:
+        for n in nodes:
+            wrapper.append(n.extract())
+        return wrapper
+    return region
 
 
 def is_generic_link_text(text: str) -> bool:
@@ -250,13 +304,14 @@ def extract_items(html: str, page_url: str) -> dict[str, dict]:
     b = doc.find("base", href=True)               # <base href> lives in <head>, outside the region
     link_base = urljoin(page_url, b["href"].strip()) if b else page_url
     region = clean_region(doc)
+    region = _scope_to_fragment(doc, region, page_url)
     items: dict[str, dict] = {}
     page_norm = norm_url(page_url)
 
     for a, href in abs_links(region, link_base):
         text = clean_text(element_text(a) or a.get("title", "") or a.get("aria-label", ""))
         nu = norm_url(href)
-        if nu == page_norm or SKIP_TEXT.match(text or "x"):
+        if nu == page_norm or SKIP_TEXT.match(text or "x") or is_personnel_or_non_job_url(href, page_url):
             continue
         was_generic = not text or is_generic_link_text(text) or len(text) < 4
         if was_generic:
@@ -397,9 +452,9 @@ def structured_ats_items(url: str) -> dict[str, dict] | None:
 
 
 def classify(title: str, url: str, page_url: str, *, shared_city_portal: bool = False) -> dict:
-    """likely_job from the title, plus job areas, job types, and optional deadline."""
+    """likely_job from the title + personnel/non-job URL guard, plus job areas, job types, and optional deadline."""
     likely = bool(LIKELY_JOB.search(title))
-    if categorize.generic(title):
+    if categorize.generic(title) or is_personnel_or_non_job_url(url, page_url):
         likely = False
     if likely and shared_city_portal and categorize.is_municipal_noise(title):
         likely = False
@@ -555,13 +610,16 @@ def check_one(v: dict) -> tuple[dict | None, str | None]:
             if bad:
                 return None, "job page failed safety check: " + bad
 
-            items = extract_items(r.text, r.url)
+            frag = urlparse(url).fragment
+            extract_url = f"{r.url}#{frag}" if frag and "#" not in r.url else r.url
+            items = extract_items(r.text, extract_url)
             # If static extraction found nothing on a JS/SPA shell and Playwright fallback is enabled, render it
             if not items and not used_browser and browser_fetch.available() and browser_fetch.looks_js_rendered(r.text):
                 try:
                     br = browser_fetch.fetch_rendered(r.url, allow_redirect=allow_redir)
                     if br is not None and br.url.startswith("https://") and not is_bad_page(br.text, br.url):
-                        items = extract_items(br.text, br.url)
+                        b_url = f"{br.url}#{frag}" if frag and "#" not in br.url else br.url
+                        items = extract_items(br.text, b_url)
                 except FetchError:
                     pass
             # many sites show the job list only through an embedded applicant system: follow it too

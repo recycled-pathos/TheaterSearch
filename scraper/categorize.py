@@ -121,12 +121,27 @@ ACTION = re.compile(
     r"leistungen\s+für\s+unsere\s+mitarbeiter|update:\s*es\s+werden\s+keine|veröffentlicht\s+werden|"
     r"chancengerechtigkeit|allgemeine\s+informationen\s+zu\s+bewerbung|link\s+zu\s+hauptstadt|"
     r"hauptstadt\s+machen|vermietung\s+der\s+räume|sonstiges\s+praktikum|stellenangebote\s*\(\d+\)|"
-    r"praktikum\s*\(\d+\))|"
+    r"praktikum\s*\(\d+\)|externer\s+link:\s*onlinebewerbung|rubrik\s+|die\s+theaterkasse\s+ist|"
+    r"kassenzeiten:?$|bewerbungsschluss:|wir\s+sind\s+ausgezeichnet|wir\s+suchen\s+keine\s+mitarbeiter|"
+    r"wofür\s+engagierst\s+du\s+dich|leitbild\b|technikportal$)|"
     r"bewerbungs(formular|portal|tipps|bogen|hinweise|prozess|fragebogen)|praktikumsdauer|ausbildungsverlauf|"
     r"career\s+service|als\s+pdf|ausschreibung\s+zum\s+download|\bpdf\b.*kb|^(für|zum)\s.*bewerben|"
     r"(hier|jetzt)\s+(mehr|bewerben)|bewerben\s*[→>»!]?$|^download|^initiativbewerbungen\s+für\s+folgende|"
     r"hier\s+(finden\s+sie|erhalten\s+sie)\s+(alle|einen)|sie\s+suchen\s+kein\s+schüler|"
     r"^(un)?befristet(\s+bis\b.*)?$",
+    re.I,
+)
+
+# Personnel directory cards ("Nick Hartnagel, Hausregie Mehr erfahren") and employee story posts ("18. Juni 2026 Friederike, ...")
+PERSON_PROFILE = re.compile(
+    r"^[A-ZÄÖÜ][a-zäöüß-]+(?:\s+[A-ZÄÖÜ][a-zäöüß-]+){1,2}\s*,\s+.+\bmehr\s+erfahren\b|"
+    r"^\d{1,2}\.\s+[A-ZÄÖÜ][a-zäöüß]+\s+20\d\d\s+[A-ZÄÖÜ][a-zäöüß]+,",
+)
+# Bare single-word department/ensemble directory headings (no gender tag, no vacancy/role cue)
+BARE_DEPARTMENT = re.compile(
+    r"^(chor|maske|technik|bühnentechnik|haustechnik|requisite|verwaltung|theaterkasse|kasse|"
+    r"dramaturgie|regie|ballett|orchester|ensemble|service|mitarbeiten|"
+    r"(schauspieler|sänger|tänzer)([*:/_-]?innen)?)$",
     re.I,
 )
 
@@ -188,14 +203,18 @@ def extract_deadline(title: str) -> str | None:
 
 
 def generic(title: str) -> bool:
-    """Section headings ("Offene Stellen", "Jobs & Praktika", "Ausbildung") and sub-headings inside
-    a job ad ("Ihre Aufgaben", "Wir bieten") are not postings themselves."""
-    t = (title or "").strip()
+    """Section headings ("Offene Stellen", "Jobs & Praktika", "Ausbildung"), staff profile cards,
+    and sub-headings inside a job ad ("Ihre Aufgaben", "Wir bieten") are not postings themselves."""
+    t = (title or "").replace("\u00ad", "").replace("\u200b", "").strip()
     if not t:
         return True
-    if re.match(r"^(https?://|www\.)\S+$", t):
-        return True                                   # a bare URL: link to a portal, not a position
+    if re.match(r"^(https?://|www\.)\S+$", t) or re.match(r"^[\w.+-]+@[\w.-]+\.[a-z]{2,}$", t, re.I):
+        return True                                   # bare URL or email address, not a position
+    if re.match(r"^[a-z0-9.-]+\.[a-z]{2,}/\S*$", t, re.I):
+        return True                                   # bare domain/path link (e.g. muenchen.de/karriere)
     has_gender = bool(_GENDER_TAG.search(t))
+    if not has_gender and (PERSON_PROFILE.search(t) or BARE_DEPARTMENT.match(t)):
+        return True
     if SUBHEADING.search(t) or (ACTION.search(t) and not has_gender):
         return True
     if not has_gender and re.match(r"^jobs?\s*(&|und)\s*karriere\b", t, re.I) and area(t) == ["other"]:

@@ -10,7 +10,7 @@ from typing import Callable
 from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlunparse
 
 import requests
-from bs4 import BeautifulSoup, NavigableString, Tag
+from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 
 UA = "Mozilla/5.0 (compatible; TheaterJobWatch/1.0; +https://github.com/recycled-pathos/TheaterSearch)"
 HEADERS = {"User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9,en;q=0.6",
@@ -85,7 +85,7 @@ def is_valid_url(u: str | None, *, require_https: bool = False) -> bool:
     elif scheme not in ("http", "https"):
         return False
     h = p.hostname or ""
-    if not h or "." not in h or h.startswith(".") or h.endswith(".") or ".." in h:
+    if not h or "@" in p.netloc or "." not in h or h.startswith(".") or h.endswith(".") or ".." in h:
         return False
     try:
         # Reject invalid ports
@@ -278,16 +278,19 @@ def soup(html: str) -> BeautifulSoup:
 
 
 def clean_text(s: str) -> str:
-    return re.sub(r"\s+", " ", s or "").strip()
+    s = (s or "").replace("\u00ad", "").replace("\u200b", "")
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def element_text(el: Tag | NavigableString | None) -> str:
-    """Extract browser-like text: join inline spans directly (no split-letter spaces), add spaces at block tags."""
+    """Extract browser-like text: skip HTML comments, join inline spans directly, add spaces at block tags."""
     if el is None:
         return ""
     parts: list[str] = []
 
     def walk(node):
+        if isinstance(node, Comment):
+            return
         if isinstance(node, NavigableString):
             parts.append(str(node))
             return
@@ -312,5 +315,7 @@ def abs_links(doc: BeautifulSoup, base: str):
     for a in doc.find_all("a", href=True):
         href = a["href"].strip()
         if not href or href.startswith(("mailto:", "tel:", "javascript:", "#", "data:")):
+            continue
+        if re.match(r"^[^/?#]+@[^/?#]+$", href) or href.startswith("//") and "@" in href.split("/", 3)[2]:
             continue
         yield a, urljoin(base, href)

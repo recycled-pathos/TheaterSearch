@@ -106,6 +106,10 @@ class TestCommonSafety(unittest.TestCase):
         self.assertEqual(common.element_text(d2.div), "Line 1 Line 2")
         d3 = common.soup("<div><p>First</p><p>Second</p></div>")
         self.assertEqual(common.element_text(d3.div), "First Second")
+        # HTML comments (e.g. <!--[if BLOCK]><![endif]-->) and soft hyphens must be ignored
+        d4 = common.soup("<div><!--[if BLOCK]><![endif]-->Vorderhaus\u00adpersonal (m/w/d)</div>")
+        self.assertEqual(common.element_text(d4.div), "Vorderhauspersonal (m/w/d)")
+        self.assertFalse(common.is_valid_url("https://bewerbungen@buehnen-halle.de"))
 
 
 class TestYamlDataRules(unittest.TestCase):

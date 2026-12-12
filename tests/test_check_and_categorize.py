@@ -70,6 +70,41 @@ class TestCategorize(unittest.TestCase):
         self.assertEqual(c_stage.get("deadline"), "2026-11-30")
         self.assertEqual(categorize.extract_deadline("Dramaturg*in Bewerbungsfrist: 15.01.27"), "2027-01-15")
 
+    def test_personnel_profiles_emails_and_departments_rejected(self):
+        # Staff profile card from Theater Baden-Baden /haus#stellen
+        c_staff = check.classify(
+            "Nick Hartnagel, Hausregie Mehr erfahren",
+            "https://www.theater-baden-baden.de/person/nick-hartnagel",
+            "https://www.theater-baden-baden.de/haus#stellen",
+        )
+        self.assertFalse(c_staff["likely_job"])
+        # Ensemble directory link on Staatstheater Mainz /service/stellenangebote
+        c_chor = check.classify(
+            "Chor",
+            "https://www.staatstheater-mainz.com/menschen/chor",
+            "https://www.staatstheater-mainz.com/service/stellenangebote",
+        )
+        self.assertFalse(c_chor["likely_job"])
+        # Real choir vacancy link with #vakanzen must stay True
+        c_oper = check.classify(
+            "Vakanzen des Chores der Oper Frankfurt",
+            "https://oper-frankfurt.de/de/chor/#vakanzen",
+            "https://oper-frankfurt.de/de/jobs/",
+        )
+        self.assertTrue(c_oper["likely_job"])
+        # Bare emails, employee blog portraits, and bare departments rejected
+        for title in (
+            "bewerbung@gloria-theater.de",
+            "muenchen.de/karriere",
+            "18. Juni 2026 Friederike, Personalentwicklung Menschen befähigen",
+            "Theaterkasse",
+            "Technik",
+            "Requisite",
+            "Initiativ\u00adbewerbungen",
+            "Bewerbungsschluss: 13.12.2026",
+        ):
+            self.assertTrue(categorize.generic(title), f"Expected generic=True for {title!r}")
+
 
 class TestExtraction(unittest.TestCase):
     def test_generic_cta_resolves_scoped_heading_and_merges_split_headings(self):
@@ -135,6 +170,28 @@ class TestExtraction(unittest.TestCase):
             ci = check.mein_check_in_items("https://www.mein-check-in.de/bad-vilbel/")
         self.assertEqual(len(ci), 1)
         self.assertEqual(next(iter(ci.values()))["text"], "Veranstaltungstechniker*in (m/w/d)")
+
+    def test_fragment_scoping_and_personnel_url_exclusion(self):
+        html = """
+        <main>
+          <section id="team">
+            <h2>Team &amp; Ensemble</h2>
+            <a href="/person/nick-hartnagel">Nick Hartnagel, Hausregie Mehr erfahren</a>
+            <a href="/menschen/chor">Chor</a>
+          </section>
+          <section id="stellen">
+            <h2>Offene Stellen</h2>
+            <a href="/jobs/beleuchter.pdf">Beleuchtungsmeister*in (m/w/d)</a>
+            <a href="/person/kontakt-hr">Ansprechpartner HR</a>
+          </section>
+        </main>
+        """
+        items = check.extract_items(html, "https://www.theater-baden-baden.de/haus#stellen")
+        titles = [v["text"] for v in items.values()]
+        self.assertIn("Beleuchtungsmeister*in (m/w/d)", titles)
+        self.assertNotIn("Nick Hartnagel, Hausregie Mehr erfahren", titles)
+        self.assertNotIn("Chor", titles)
+        self.assertNotIn("Ansprechpartner HR", titles)
 
     def test_safe_link_and_check_one_safety(self):
         target = {
