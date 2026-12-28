@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy Policy / Datenschutzerklärung | Bühnenjobs</title>
+<meta name="description" content="Privacy and data collection policy (English & Deutsch) for Bühnenjobs (TheaterSearch).">
+<script>
+try {
+  var t = localStorage.getItem("buehnenjobs:theme");
+  if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+} catch (_) {}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="head-row">
+      <div class="brand">
+        <h1>Bühnenjobs <span class="sub">Privacy Policy / <span lang="de">Datenschutzerklärung</span></span></h1>
+        <p class="meta">Last updated / <span lang="de">Stand</span>: <time datetime="2026-12-28">2026-12-28</time></p>
+      </div>
+      <nav class="head-actions" aria-label="Policy navigation">
+        <a href="./" class="feed-link">&larr; Back to Bühnenjobs</a>
+        <a href="#privacy" class="feed-link">English</a>
+        <a href="#datenschutz" class="feed-link" lang="de">Deutsch</a>
+        <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer" class="feed-link">GitHub</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap prose policy-doc">
+  <section id="privacy">
+    <h2>Privacy &amp; Data Collection Policy (English)</h2>
+
+    <h3>1. Overview</h3>
+    <p><strong>Bühnenjobs</strong> (<code>TheaterSearch</code>) is a static website hosted on GitHub Pages that monitors publicly available job pages of German theatres and performance spaces. It requires no user account and uses <strong>no analytics, no tracking, no advertising, no cookies, and no external web fonts or third-party scripts</strong>.</p>
+
+    <h3>2. Data stored locally in your browser</h3>
+    <p>To support personal shortlists, watchlists, display preferences, and &ldquo;new&rdquo; highlights, the website stores data exclusively in your browser's <code>localStorage</code> on your device. None of this data is sent to any server:</p>
+    <div class="table-wrap policy-table-wrap">
+      <table class="venues policy-table">
+        <caption>Browser localStorage keys used by Bühnenjobs</caption>
+        <thead>
+          <tr>
+            <th scope="col">Key</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>buehnenjobs:savedJobs</code></td>
+            <td>Job postings you bookmark (☆) in your local shortlist.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:savedSearches</code></td>
+            <td>Filter combinations you save as watchlist pills.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:mutedItems</code></td>
+            <td>Individual postings you choose to hide.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:mutedVenues</code></td>
+            <td>Venues you choose to mute.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:lastVisit</code></td>
+            <td>Timestamp of your previous visit or &ldquo;Mark all seen&rdquo; action, used locally to highlight newer postings.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:lang</code></td>
+            <td>Your chosen interface language (<code>en</code> or <code>de</code>). On first visit, <code>navigator.language</code> is checked locally in your browser to pick the default language and is never transmitted.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:theme</code></td>
+            <td>Your chosen color scheme (<code>auto</code>, <code>light</code>, or <code>dark</code>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Active tabs and filters are reflected in the URL fragment (<code>#…</code>) so you can bookmark or share searches; fragments are handled locally by your browser.</p>
+
+    <h3>3. Clipboard access</h3>
+    <p>When you click <strong>Copy links</strong> in the Saved tab, the browser writes your bookmarked job titles and URLs to your system clipboard via <code>navigator.clipboard.writeText</code>.</p>
+
+    <h3>4. External links</h3>
+    <p>Clicking a posting, venue homepage, applicant portal (such as Personio, softgarden, or rexx), OpenStreetMap/Wikidata attribution link, or a <em>Fix</em> link opens an external HTTPS website in a new tab (<code>rel="noopener noreferrer"</code>). Those external sites operate under their own privacy policies.</p>
+
+    <h3>5. Publicly indexed job &amp; venue data</h3>
+    <p>The site displays publicly available job postings and venue metadata gathered automatically from public theatre websites, Deutscher Bühnenverein, Wikidata (CC0), OpenStreetMap (ODbL), and Performing Arts Programm Berlin. No visitor profiles are collected. If an organization or individual notices an error or inadvertent personal contact data in an indexed listing and requests correction or removal, please open an issue at <a href="https://github.com/recycled-pathos/TheaterSearch/issues" target="_blank" rel="noopener noreferrer">github.com/recycled-pathos/TheaterSearch/issues</a>.</p>
+
+    <h3>6. Hosting provider (GitHub Pages)</h3>
+    <p>This site is hosted statically on <strong>GitHub Pages</strong> (<code>recycled-pathos.github.io</code>). When your browser loads the site or its JSON/Atom files, GitHub (GitHub, Inc.) may process standard technical access logs (such as IP address, browser user agent, and request timestamps) to provide and secure GitHub Pages, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>.</p>
+
+    <h3>7. Deleting local data</h3>
+    <p>You can clear saved bookmarks (<strong>Saved → Clear shortlist</strong>), unhide items/venues (<strong>Unhide all</strong>), remove saved searches, or erase all stored keys at once by clearing browser site data (<code>localStorage</code>) for <code>recycled-pathos.github.io</code>.</p>
+
+    <h3>8. Source code &amp; contact</h3>
+    <p>The project is open source at <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer">github.com/recycled-pathos/TheaterSearch</a>. Privacy questions or correction/removal requests can be submitted via GitHub Issues.</p>
+  </section>
+
+  <hr class="policy-divider">
+
+  <section id="datenschutz" lang="de">
+    <h2>Datenschutzerklärung (Deutsch)</h2>
+
+    <h3>1. Überblick</h3>
+    <p><strong>Bühnenjobs</strong> (<code>TheaterSearch</code>) ist eine statische Website auf GitHub Pages, die öffentlich zugängliche Stellenseiten deutscher Theater und Spielstätten überwacht. Die Nutzung erfordert kein Benutzerkonto. Es werden <strong>keine Webanalyse-Tools, kein Tracking, keine Werbung, keine Cookies und keine externen Schriftarten oder Drittanbieter-Skripte</strong> eingesetzt.</p>
+
+    <h3>2. Lokale Speicherung im Browser (<code>localStorage</code>)</h3>
+    <p>Für Merkliste, gespeicherte Suchen, ausgeblendete Einträge, „Neu“-Markierungen sowie Sprach- und Darstellungs-Einstellungen speichert die Website Daten ausschließlich lokal im <code>localStorage</code> Ihres Browsers. Diese Daten werden nicht an Server übertragen:</p>
+    <div class="table-wrap policy-table-wrap">
+      <table class="venues policy-table">
+        <caption>Im Browser gespeicherte localStorage-Schlüssel von Bühnenjobs</caption>
+        <thead>
+          <tr>
+            <th scope="col">Schlüssel</th>
+            <th scope="col">Zweck</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>buehnenjobs:savedJobs</code></td>
+            <td>Stellenangebote, die Sie über ☆ auf Ihrer lokalen Merkliste speichern.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:savedSearches</code></td>
+            <td>Gespeicherte Filterkombinationen („Suche merken“).</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:mutedItems</code></td>
+            <td>Einzelne Stellenangebote, die Sie ausgeblendet haben.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:mutedVenues</code></td>
+            <td>Häuser/Spielstätten, die Sie ausgeblendet haben.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:lastVisit</code></td>
+            <td>Zeitstempel Ihres letzten Besuchs bzw. von „Alle als gesehen“, um neuere Stellen lokal hervorzuheben.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:lang</code></td>
+            <td>Gewählte Oberflächensprache (<code>de</code> oder <code>en</code>). Beim ersten Aufruf wird <code>navigator.language</code> nur lokal im Browser ausgelesen, ohne Übermittlung an Dritte.</td>
+          </tr>
+          <tr>
+            <td><code>buehnenjobs:theme</code></td>
+            <td>Gewähltes Farbschema (<code>auto</code>, <code>light</code> oder <code>dark</code>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Aktive Tabs und Filter werden im URL-Fragment (<code>#…</code>) abgebildet, um Suchen als Lesezeichen zu speichern; Fragmente werden ausschließlich lokal im Browser verarbeitet.</p>
+
+    <h3>3. Zwischenablage</h3>
+    <p>Wenn Sie im Tab <strong>Gespeichert</strong> auf <strong>Links kopieren</strong> klicken, werden Titel und URLs Ihrer Merkliste lokal über <code>navigator.clipboard.writeText</code> in Ihre Zwischenablage kopiert.</p>
+
+    <h3>4. Externe Links</h3>
+    <p>Links zu Stellenangeboten, Websites von Theatern, Bewerbungsportalen (z.&nbsp;B. Personio, softgarden, rexx), OpenStreetMap/Wikidata oder GitHub (<em>Melden</em>) führen zu externen Websites (<code>rel="noopener noreferrer"</code>). Für die Datenverarbeitung dort gelten die Datenschutzhinweise der jeweiligen Betreiber.</p>
+
+    <h3>5. Öffentlich indexierte Stellen- und Hausdaten</h3>
+    <p>Die Website zeigt öffentlich zugängliche Stellenausschreibungen und Hausdaten an, die automatisiert aus öffentlichen Stellenseiten, dem Deutschen Bühnenverein, Wikidata (CC0), OpenStreetMap (ODbL) sowie dem Performing Arts Programm Berlin zusammengestellt werden. Es werden keine Besucherprofile erstellt. Sollte ein indexierter Eintrag fehlerhaft sein oder unbeabsichtigt personenbezogene Kontaktdaten enthalten, die korrigiert oder entfernt werden sollen, kann dies über <a href="https://github.com/recycled-pathos/TheaterSearch/issues" target="_blank" rel="noopener noreferrer">github.com/recycled-pathos/TheaterSearch/issues</a> gemeldet werden.</p>
+
+    <h3>6. Hosting über GitHub Pages</h3>
+    <p>Diese Website wird statisch über <strong>GitHub Pages</strong> (<code>recycled-pathos.github.io</code>) bereitgestellt. Beim Abruf der Seiten sowie der JSON-/Atom-Dateien kann GitHub (GitHub, Inc.) technisch erforderliche Server-Zugriffsdaten (z.&nbsp;B. IP-Adresse, Browser-User-Agent, Zeitstempel) verarbeiten, um den Dienst bereitzustellen und abzusichern (Art. 6 Abs. 1 lit. f DSGVO). Weitere Informationen finden Sie in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
+
+    <h3>7. Löschen lokal gespeicherter Daten</h3>
+    <p>Sie können Ihre Merkliste (<strong>Gespeichert → Merkliste leeren</strong>), ausgeblendete Einträge/Häuser (<strong>Alle einblenden</strong>) und gespeicherte Suchen direkt auf der Seite entfernen oder sämtliche lokalen Daten über die Browser-Einstellungen („Websitedaten / <code>localStorage</code> löschen“ für <code>recycled-pathos.github.io</code>) löschen.</p>
+
+    <h3>8. Quellcode &amp; Kontakt</h3>
+    <p>Der gesamte Quellcode ist öffentlich einsehbar unter <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer">github.com/recycled-pathos/TheaterSearch</a>. Datenschutzfragen sowie Korrektur- oder Löschhinweise können über GitHub Issues in diesem Repository übermittelt werden.</p>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <a href="./">&larr; Back to Bühnenjobs</a>
+  · <a href="feed.xml">Atom</a>
+  · <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer">GitHub</a>
+</footer>
+</body>
+</html>

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Bühnenjobs – job postings at German theatres</title>
 <link rel="alternate" type="application/atom+xml" title="Bühnenjobs – New postings" href="feed.xml">
 <link rel="stylesheet" href="style.css">
@@ -20,6 +21,7 @@
         <button type="button" id="lang-toggle" class="btn-subtle" title="Switch interface language (DE / EN)">DE</button>
         <button type="button" id="theme-toggle" class="btn-subtle" title="Switch color theme">Theme</button>
         <a href="feed.xml" class="feed-link" title="Subscribe to new postings via Atom/RSS">Atom</a>
+        <a href="privacy.html" class="feed-link" data-i18n="privacyLink">Privacy</a>
         <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer" class="feed-link">GitHub</a>
       </div>
     </div>
@@ -222,8 +224,16 @@
       and © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> (ODbL).</p>
     <p>Missing a venue, or a wrong job page? Use the <em>Fix</em> link in the Venues tab or see the
       <a href="https://github.com/recycled-pathos/TheaterSearch#readme" target="_blank" rel="noopener noreferrer">README on GitHub</a>.</p>
+    <h2 data-i18n="aboutPrivacyTitle">Privacy &amp; data</h2>
+    <p>No tracking, no analytics, no cookies, and no external fonts. Saved jobs, watchlists, hidden items, language, and theme stay in your browser's <code>localStorage</code>. Read the full policy: <a href="privacy.html" data-i18n="privacyLink">Privacy</a> (English &amp; <span lang="de">Deutsch</span>).</p>
   </section>
 </main>
+
+<footer class="site-footer wrap">
+  <a href="privacy.html" data-i18n="privacyLink">Privacy</a>
+  · <a href="feed.xml">Atom</a>
+  · <a href="https://github.com/recycled-pathos/TheaterSearch" target="_blank" rel="noopener noreferrer">GitHub</a>
+</footer>
 
 <script src="app.js"></script>
 </body>
