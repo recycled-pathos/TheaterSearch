@@ -5,7 +5,15 @@
   <id>https://recycled-pathos.github.io/TheaterSearch/</id>
   <link href="https://recycled-pathos.github.io/TheaterSearch/" rel="alternate" type="text/html"/>
   <link href="https://recycled-pathos.github.io/TheaterSearch/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-29T13:30:22+00:00</updated>
+  <updated>2026-12-29T21:50:25+00:00</updated>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:karlstorbahnhof-heidelberg:c6db07f394ccb397</id>
+    <title>Stellenausschreibung: Geschäftsführung (m/w/d) — Karlstorbahnhof (Heidelberg)</title>
+    <link href="https://www.karlstorbahnhof.de/news/stellenausschreibung-geschaeftsfuehrung/" rel="alternate"/>
+    <updated>2026-12-29T21:50:25+00:00</updated>
+    <author><name>Karlstorbahnhof</name></author>
+    <summary>Karlstorbahnhof (Heidelberg) — Administration &amp; management</summary>
+  </entry>
   <entry>
     <id>tag:recycled-pathos.github.io,2026:buehnenjobs:tafelhalle-im-kunstkulturquartier-nuernberg:94f96e2cb4443b79</id>
     <title>Stellenanzeige Verwaltungsfachkraft (w/m/d) — Tafelhalle im KunstKulturQuartier (Nürnberg)</title>
@@ -797,13 +805,5 @@
     <updated>2026-12-18T11:17:15+00:00</updated>
     <author><name>Sorbisches National-Ensemble Bautzen</name></author>
     <summary>Sorbisches National-Ensemble Bautzen (Bautzen)</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:oldenburgisches-staatstheater-oldenburg:6367baa7fe61e6cc</id>
-    <title>Ankleider:in im Abenddienst (w/m/d) — Oldenburgisches Staatstheater (Oldenburg)</title>
-    <link href="https://staatstheater.softgarden.io/job/69498233/Ankleider-in-im-Abenddienst-w-m-d-?jobDbPVId=293980293&amp;l=de" rel="alternate"/>
-    <updated>2026-12-18T11:17:15+00:00</updated>
-    <author><name>Oldenburgisches Staatstheater</name></author>
-    <summary>Oldenburgisches Staatstheater (Oldenburg) — Costume, make-up &amp; workshops, Front of house &amp; service</summary>
   </entry>
 </feed>
