@@ -5,7 +5,23 @@
   <id>https://recycled-pathos.github.io/TheaterSearch/</id>
   <link href="https://recycled-pathos.github.io/TheaterSearch/" rel="alternate" type="text/html"/>
   <link href="https://recycled-pathos.github.io/TheaterSearch/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T20:39:56+00:00</updated>
+  <updated>2026-12-29T13:30:22+00:00</updated>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:tafelhalle-im-kunstkulturquartier-nuernberg:94f96e2cb4443b79</id>
+    <title>Stellenanzeige Verwaltungsfachkraft (w/m/d) — Tafelhalle im KunstKulturQuartier (Nürnberg)</title>
+    <link href="https://www.kunstkulturquartier.de/news-detail/blog/1825?cHash=72be93c799bb2ea7ac9d2f71f18db7d4ede3b3b440f397aea3f7d7fa898dae9c" rel="alternate"/>
+    <updated>2026-12-29T13:30:22+00:00</updated>
+    <author><name>Tafelhalle im KunstKulturQuartier</name></author>
+    <summary>Tafelhalle im KunstKulturQuartier (Nürnberg) — Administration &amp; management</summary>
+  </entry>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:stadttheater-bremerhaven-bremerhaven:39be12a0f00fb260</id>
+    <title>Beleuchtungsmeister:in (w/m/d) — Stadttheater Bremerhaven (Bremerhaven)</title>
+    <link href="https://stadttheaterbremerhaven.de/jobs-und-ausbildung/" rel="alternate"/>
+    <updated>2026-12-29T13:30:22+00:00</updated>
+    <author><name>Stadttheater Bremerhaven</name></author>
+    <summary>Stadttheater Bremerhaven (Bremerhaven) — Stage &amp; technical</summary>
+  </entry>
   <entry>
     <id>tag:recycled-pathos.github.io,2026:buehnenjobs:theater-koblenz-koblenz:781ad64c2a004b00</id>
     <title>Maskenbildner:in (w/m/d) — Theater Koblenz (Koblenz)</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-18T11:17:15+00:00</updated>
     <author><name>Oldenburgisches Staatstheater</name></author>
     <summary>Oldenburgisches Staatstheater (Oldenburg) — Costume, make-up &amp; workshops, Front of house &amp; service</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:buehnen-koeln-koeln:ffcb7fd160bf817d</id>
-    <title>Leiter*in der Requisite und Rüstkammer (m/w/d) (pdf) — Bühnen Köln (Köln)</title>
-    <link href="https://buehnen.koeln/sites/default/files/2026-12/2026%2011%2024%20Ausschreibungstext%20extern%20Leitung%20Requisite.pdf" rel="alternate"/>
-    <updated>2026-12-18T11:17:15+00:00</updated>
-    <author><name>Bühnen Köln</name></author>
-    <summary>Bühnen Köln (Köln) — Stage &amp; technical</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:staatstheater-augsburg-augsburg:fbd6945beaa9ede7</id>
-    <title>Reinigungskraft (m/w/d) in Teilzeit 19,25 Std. — Staatstheater Augsburg (Augsburg)</title>
-    <link href="https://staatstheater-augsburg.de/stellenangebote" rel="alternate"/>
-    <updated>2026-12-17T19:44:56+00:00</updated>
-    <author><name>Staatstheater Augsburg</name></author>
-    <summary>Staatstheater Augsburg (Augsburg) — Front of house &amp; service, Part-time</summary>
   </entry>
 </feed>
