@@ -5,7 +5,31 @@
   <id>https://recycled-pathos.github.io/TheaterSearch/</id>
   <link href="https://recycled-pathos.github.io/TheaterSearch/" rel="alternate" type="text/html"/>
   <link href="https://recycled-pathos.github.io/TheaterSearch/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-30T12:52:21+00:00</updated>
+  <updated>2026-12-30T21:19:48+00:00</updated>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:theater-freiburg-freiburg-im-breisgau:702ec5774671f5ec</id>
+    <title>Lichtdesigner*in/ Meister*in für Veranstaltungstechnik — Theater Freiburg (Freiburg im Breisgau)</title>
+    <link href="https://theater.freiburg.de/de_DE/jobs" rel="alternate"/>
+    <updated>2026-12-30T21:19:48+00:00</updated>
+    <author><name>Theater Freiburg</name></author>
+    <summary>Theater Freiburg (Freiburg im Breisgau) — Stage &amp; technical, Direction, dramaturgy &amp; design</summary>
+  </entry>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:ntm-nationaltheater-mannheim-mannheim:9da32c5829122473</id>
+    <title>Kraftfahrer (m/w/d) — NTM - Nationaltheater Mannheim (Mannheim)</title>
+    <link href="https://www.nationaltheater-mannheim.de/das-theater/jobs/" rel="alternate"/>
+    <updated>2026-12-30T21:19:48+00:00</updated>
+    <author><name>NTM - Nationaltheater Mannheim</name></author>
+    <summary>NTM - Nationaltheater Mannheim (Mannheim) — Front of house &amp; service</summary>
+  </entry>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:maxim-gorki-theater-berlin:228ff3b3b113daa3</id>
+    <title>Veranstaltungstechniker*in (w/m/d) / Fachrichtung Beleuchtung — Maxim Gorki Theater (Berlin)</title>
+    <link href="https://www.gorki.de/api/media/file/2027-01-12_Stellenausschreibung_Beleuchtung.pdf?prefix=staging" rel="alternate"/>
+    <updated>2026-12-30T21:19:48+00:00</updated>
+    <author><name>Maxim Gorki Theater</name></author>
+    <summary>Maxim Gorki Theater (Berlin) — Stage &amp; technical</summary>
+  </entry>
   <entry>
     <id>tag:recycled-pathos.github.io,2026:buehnenjobs:staatstheater-augsburg-augsburg:c126a24821f580b7</id>
     <title>Mitarbeiter:in (m/w/d) Theatervermittlung (Schwerpunkt Schauspiel oder Musiktheater) befristet als Elternzeitvertretung — Staatstheater Augsburg (Augsburg)</title>
@@ -781,29 +805,5 @@
     <updated>2026-12-18T11:17:15+00:00</updated>
     <author><name>Theater Lübeck</name></author>
     <summary>Theater Lübeck (Lübeck) — Front of house &amp; service, Full-time</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:theater-heilbronn-heilbronn:eae77984ee4065cf</id>
-    <title>Aushilfe im Außendienst auf Minijob-Basis (m/w/d) — Theater Heilbronn (Heilbronn)</title>
-    <link href="https://www.theater-heilbronn.de/theater/jobs.php" rel="alternate"/>
-    <updated>2026-12-18T11:17:15+00:00</updated>
-    <author><name>Theater Heilbronn</name></author>
-    <summary>Theater Heilbronn (Heilbronn) — Student job / Minijob</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:theater-heilbronn-heilbronn:da608d0ec2ae0f54</id>
-    <title>Du möchtest Teil unseres Theaterteams werden und dazu beitragen, das Theater im Stadtleben noch sichtbarer zu machen? Dann freuen wir uns auf deine Bewerbung! — Theater Heilbronn (Heilbronn)</title>
-    <link href="https://www.theater-heilbronn.de/theater/jobs.php" rel="alternate"/>
-    <updated>2026-12-18T11:17:15+00:00</updated>
-    <author><name>Theater Heilbronn</name></author>
-    <summary>Theater Heilbronn (Heilbronn)</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:theater-heilbronn-heilbronn:ba5e6624f68bf9b0</id>
-    <title>Bitte sende deine vollständigen Bewerbungsunterlagen (bevorzugt per E-Mail und zusammengefasst in einem PDF-Dokument, alternativ postalisch) bis zum 08.01.2027 an das: — Theater Heilbronn (Heilbronn)</title>
-    <link href="https://www.theater-heilbronn.de/theater/jobs.php" rel="alternate"/>
-    <updated>2026-12-18T11:17:15+00:00</updated>
-    <author><name>Theater Heilbronn</name></author>
-    <summary>Theater Heilbronn (Heilbronn)</summary>
   </entry>
 </feed>
