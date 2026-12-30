@@ -5,7 +5,23 @@
   <id>https://recycled-pathos.github.io/TheaterSearch/</id>
   <link href="https://recycled-pathos.github.io/TheaterSearch/" rel="alternate" type="text/html"/>
   <link href="https://recycled-pathos.github.io/TheaterSearch/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-29T21:50:25+00:00</updated>
+  <updated>2026-12-30T12:52:21+00:00</updated>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:staatstheater-augsburg-augsburg:c126a24821f580b7</id>
+    <title>Mitarbeiter:in (m/w/d) Theatervermittlung (Schwerpunkt Schauspiel oder Musiktheater) befristet als Elternzeitvertretung — Staatstheater Augsburg (Augsburg)</title>
+    <link href="https://staatstheater-augsburg.de/stellenangebote" rel="alternate"/>
+    <updated>2026-12-30T12:52:21+00:00</updated>
+    <author><name>Staatstheater Augsburg</name></author>
+    <summary>Staatstheater Augsburg (Augsburg) — Education &amp; outreach, Temporary / cover</summary>
+  </entry>
+  <entry>
+    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:buehnen-und-orchester-der-stadt-bielefeld-bielefeld:80fd1039b26460de</id>
+    <title>Abschnittsleitung Service-Center, Abfallberatung und Vertrieb — Bühnen und Orchester der Stadt Bielefeld (Bielefeld)</title>
+    <link href="https://karriere.bielefeld.de/Abschnittsleitung-Service-Center-Abfallberatung-und-Vertri-de-j3795.html" rel="alternate"/>
+    <updated>2026-12-30T12:52:21+00:00</updated>
+    <author><name>Bühnen und Orchester der Stadt Bielefeld</name></author>
+    <summary>Bühnen und Orchester der Stadt Bielefeld (Bielefeld) — Administration &amp; management, Front of house &amp; service</summary>
+  </entry>
   <entry>
     <id>tag:recycled-pathos.github.io,2026:buehnenjobs:karlstorbahnhof-heidelberg:c6db07f394ccb397</id>
     <title>Stellenausschreibung: Geschäftsführung (m/w/d) — Karlstorbahnhof (Heidelberg)</title>
@@ -789,21 +805,5 @@
     <updated>2026-12-18T11:17:15+00:00</updated>
     <author><name>Theater Heilbronn</name></author>
     <summary>Theater Heilbronn (Heilbronn)</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:sorbisches-national-ensemble-bautzen-bautzen:ce1021cd431043b4</id>
-    <title>Ausführliche Stellenausschreibung deutsch — Sorbisches National-Ensemble Bautzen (Bautzen)</title>
-    <link href="https://www.ansambl.de/fileadmin/media/pdf/Stellenausschreibung_Dirigent.pdf" rel="alternate"/>
-    <updated>2026-12-18T11:17:15+00:00</updated>
-    <author><name>Sorbisches National-Ensemble Bautzen</name></author>
-    <summary>Sorbisches National-Ensemble Bautzen (Bautzen)</summary>
-  </entry>
-  <entry>
-    <id>tag:recycled-pathos.github.io,2026:buehnenjobs:sorbisches-national-ensemble-bautzen-bautzen:74bf8bf0db66a6d8</id>
-    <title>Job advertisement english — Sorbisches National-Ensemble Bautzen (Bautzen)</title>
-    <link href="https://www.ansambl.de/fileadmin/media/pdf/SNE_Job_Advertisement_Conductor_EN.pdf" rel="alternate"/>
-    <updated>2026-12-18T11:17:15+00:00</updated>
-    <author><name>Sorbisches National-Ensemble Bautzen</name></author>
-    <summary>Sorbisches National-Ensemble Bautzen (Bautzen)</summary>
   </entry>
 </feed>
