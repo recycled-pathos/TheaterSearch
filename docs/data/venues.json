@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T23:03:10+00:00",
+ "generated": "2027-01-01T11:59:39+00:00",
  "venues": [
   {
    "name": "Das-Da-Theater",
@@ -736,7 +736,7 @@
    "id": "berliner-ensemble-berlin",
    "homepage_final": "https://www.berliner-ensemble.de/",
    "homepage_verified": true,
-   "jobs_url": "https://www.berliner-ensemble.de/jobs",
+   "jobs_url": "https://www.berliner-ensemble.de/index.php/jobs",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Jobs & Ausschreibungen')",
    "shared_city_portal": false,
@@ -2336,7 +2336,7 @@
    ],
    "in_top100": true,
    "id": "schaubude-berlin-berlin",
-   "homepage_final": "https://schaubude.berlin/de/",
+   "homepage_final": "https://schaubude.berlin/",
    "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
@@ -3660,7 +3660,7 @@
    "homepage_verified": true,
    "jobs_url": "https://www.ruhrtriennale.de/de/stellenausschreibungen",
    "ats_url": null,
-   "jobs_found_via": "homepage link ('[Jobs]')",
+   "jobs_found_via": "homepage link ('Jobs')",
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
@@ -4254,7 +4254,7 @@
    "homepage_verified": true,
    "jobs_url": "https://schwankhalle.de/de/haus/jobs",
    "ats_url": null,
-   "jobs_found_via": "homepage link ('Jobs')",
+   "jobs_found_via": "common path",
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
@@ -4941,7 +4941,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='die-buehne.tu-dresden.de', port=443) at 0x7e907c549e20>, 'Connection to die-buehne.tu-dresden.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='die-buehne.tu-dresden.de', port=443) at 0x7eff2c98c350>, 'Connection to die-buehne.tu-dresden.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "DIE HERKULESKEULE Dresdens Kabarett-Theater",
@@ -5266,7 +5266,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": null
+   "note": "kept from previous discovery (now: no_jobs_page_found)"
   },
   {
    "name": "Gebläsehalle",
@@ -5385,7 +5385,7 @@
    ],
    "in_top100": true,
    "id": "alte-farbwerke-duesseldorf",
-   "homepage_final": "https://www.altefarbwerke.de/",
+   "homepage_final": "https://altefarbwerke.de/",
    "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
@@ -5965,7 +5965,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: homepage_unreachable)"
+   "note": null
   },
   {
    "name": "Experimentiertheater Erlangen",
@@ -6594,15 +6594,15 @@
    ],
    "in_top100": true,
    "id": "freies-theaterhaus-frankfurt-frankfurt-am-main",
-   "homepage_final": null,
-   "homepage_verified": false,
+   "homepage_final": "https://www.theaterhaus-frankfurt.de/",
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
    "shared_city_portal": false,
    "js_rendered": false,
-   "status": "homepage_unreachable",
-   "note": "ConnectionError: NewConnectionError(\"HTTPSConnection(host='www.theaterhaus-frankfurt.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Fritz Rémond Theater",
@@ -6815,7 +6815,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: homepage_unreachable)"
+   "note": null
   },
   {
    "name": "Oper Frankfurt",
@@ -6831,9 +6831,9 @@
    "id": "oper-frankfurt-frankfurt-am-main",
    "homepage_final": "https://oper-frankfurt.de/",
    "homepage_verified": true,
-   "jobs_url": "https://oper-frankfurt.de/de/jobs/",
-   "ats_url": null,
-   "jobs_found_via": "homepage link ('Jobs')",
+   "jobs_url": "https://oper-frankfurt.de/de/das-frankfurter-opern-und-museumsorchester/stellenangebote-des-orchesters/",
+   "ats_url": "https://www.muvac.com/de/profile/oper-frankfurt",
+   "jobs_found_via": "homepage link ('Stellenangebote Orchester und Akademie')",
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
@@ -7113,12 +7113,12 @@
    "id": "theater-im-marienbad-freiburg-im-breisgau",
    "homepage_final": "https://www.marienbad.org/",
    "homepage_verified": true,
-   "jobs_url": null,
+   "jobs_url": "https://www.marienbad.org/stellenmarkt",
    "ats_url": null,
-   "jobs_found_via": null,
+   "jobs_found_via": "homepage link ('Stellenmarkt')",
    "shared_city_portal": false,
    "js_rendered": false,
-   "status": "no_jobs_page_found",
+   "status": "jobs_page_found",
    "note": null
   },
   {
@@ -7162,7 +7162,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": null
+   "note": "kept from previous discovery (now: no_jobs_page_found)"
   },
   {
    "name": "Comödie Fürth",
@@ -7179,7 +7179,7 @@
    "homepage_verified": true,
    "jobs_url": "https://comoedie.de/news/offene-stellen",
    "ats_url": null,
-   "jobs_found_via": "homepage link ('OFFENE STELLEN')",
+   "jobs_found_via": "homepage link ('Offene Stellen')",
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
@@ -7858,7 +7858,7 @@
    ],
    "in_top100": true,
    "id": "deichtorhallen-hamburg",
-   "homepage_final": "https://www.deichtorhallen.de/de/",
+   "homepage_final": "https://www.deichtorhallen.de/de",
    "homepage_verified": true,
    "jobs_url": "https://www.deichtorhallen.de/de/jobs/",
    "ats_url": null,
@@ -8957,7 +8957,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": null
+   "note": "kept from previous discovery (now: homepage_unreachable)"
   },
   {
    "name": "Theater in der List",
@@ -9159,15 +9159,15 @@
    ],
    "in_top100": true,
    "id": "zimmertheater-heidelberg-heidelberg",
-   "homepage_final": "https://www.zimmertheaterhd.de/",
-   "homepage_verified": true,
+   "homepage_final": null,
+   "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
    "shared_city_portal": false,
    "js_rendered": false,
-   "status": "no_jobs_page_found",
-   "note": null
+   "status": "homepage_unreachable",
+   "note": "HTTP 500"
   },
   {
    "name": "Theater Heilbronn",
@@ -9358,7 +9358,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": "kept from previous discovery (now: jobs_page_error)"
+   "note": null
   },
   {
    "name": "Altstadttheater Ingolstadt",
@@ -10787,7 +10787,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": null
+   "note": "kept from previous discovery (now: jobs_page_error)"
   },
   {
    "name": "Hellraiser",
@@ -11128,7 +11128,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='schulzentrum.de', port=443) at 0x7e90685d0aa0>, 'Connection to schulzentrum.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='schulzentrum.de', port=443) at 0x7eff1c989f40>, 'Connection to schulzentrum.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Werk 2",
@@ -11339,7 +11339,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": null
+   "note": "kept from previous discovery (now: homepage_unreachable)"
   },
   {
    "name": "Theater Combinale",
@@ -11954,7 +11954,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='theater.marl.de', port=443) at 0x7e9058873b60>, 'Connection to theater.marl.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='theater.marl.de', port=443) at 0x7eff2c36d160>, 'Connection to theater.marl.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Bollwerk 107",
@@ -12253,7 +12253,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.gaertnerplatztheater.de', port=443) at 0x7e9018fa50d0>, 'Connection to www.gaertnerplatztheater.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.gaertnerplatztheater.de', port=443) at 0x7eff3cf19a90>, 'Connection to www.gaertnerplatztheater.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "HochX",
@@ -13298,15 +13298,15 @@
    ],
    "in_top100": true,
    "id": "theater-t-raum-offenbach-am-main",
-   "homepage_final": null,
-   "homepage_verified": false,
+   "homepage_final": "https://www.of-t-raum.de/home/",
+   "homepage_verified": true,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
    "shared_city_portal": false,
    "js_rendered": false,
-   "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.of-t-raum.de', port=443) at 0x7e90487af6b0>, 'Connection to www.of-t-raum.de timed out. (connect timeout=10)'))"
+   "status": "no_jobs_page_found",
+   "note": null
   },
   {
    "name": "Theateratelier Bleichstraße 14H",
@@ -13448,15 +13448,8 @@
    ],
    "in_top100": true,
    "id": "lagerhalle-osnabrueck-osnabrueck",
-   "homepage_final": "https://www.lagerhalle-osnabrueck.de/",
-   "homepage_verified": false,
-   "jobs_url": null,
-   "ats_url": null,
-   "jobs_found_via": null,
-   "shared_city_portal": false,
-   "js_rendered": false,
-   "status": "homepage_unverified",
-   "note": "venue name not on homepage"
+   "status": "error",
+   "note": "TimeoutError: "
   },
   {
    "name": "Theater Osnabrück",
@@ -13749,10 +13742,10 @@
    "id": "stadttheater-ratingen-ratingen",
    "homepage_final": "https://www.stadt-ratingen.de/",
    "homepage_verified": true,
-   "jobs_url": "https://www.stadt-ratingen.de/musikschule/staedtische-musikschule-ratingen/offene-stellen",
+   "jobs_url": "https://www.stadt-ratingen.de/stadtverwaltung/stadt-ratingen-als-arbeitgeberin/stellenangebote",
    "ats_url": null,
-   "jobs_found_via": "link on https://www.stadt-ratingen.de/musikschule/staedtische-musikschule-ratingen/kontakt ('Offene Stellen')",
-   "shared_city_portal": false,
+   "jobs_found_via": "homepage link ('Stellenangebote')",
+   "shared_city_portal": true,
    "js_rendered": false,
    "status": "jobs_page_found",
    "note": null
@@ -13831,15 +13824,15 @@
    ],
    "in_top100": true,
    "id": "alte-maelzerei-regensburg",
-   "homepage_final": "https://alte-maelzerei.de/",
+   "homepage_final": null,
    "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
    "shared_city_portal": false,
    "js_rendered": false,
-   "status": "homepage_unverified",
-   "note": "city not mentioned on homepage"
+   "status": "homepage_unreachable",
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='alte-maelzerei.de', port=443) at 0x7eff1cfce3f0>, 'Connection to alte-maelzerei.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Ehemaliges Velodrom des Simon Oberdorfer",
@@ -14045,15 +14038,15 @@
    ],
    "in_top100": true,
    "id": "frieda-23-rostock",
-   "homepage_final": "https://frieda23.de/",
-   "homepage_verified": true,
+   "homepage_final": null,
+   "homepage_verified": false,
    "jobs_url": null,
    "ats_url": null,
    "jobs_found_via": null,
    "shared_city_portal": false,
    "js_rendered": false,
-   "status": "no_jobs_page_found",
-   "note": null
+   "status": "homepage_unreachable",
+   "note": "HTTP 500"
   },
   {
    "name": "Palais und Barocksaal",
@@ -16159,7 +16152,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
-   "note": null
+   "note": "kept from previous discovery (now: homepage_unreachable)"
   },
   {
    "name": "Kurtheater Bad Homburg",
@@ -16430,7 +16423,7 @@
    "homepage_verified": true,
    "jobs_url": "https://www.festspielhaus.de/de/karriere",
    "ats_url": null,
-   "jobs_found_via": "homepage link ('[Karriere]')",
+   "jobs_found_via": "homepage link ('Karriere')",
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "jobs_page_found",
@@ -16455,7 +16448,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.schwetzinger-swr-festspiele.de', port=443) at 0x7e90384ba6c0>, 'Connection to www.schwetzinger-swr-festspiele.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.schwetzinger-swr-festspiele.de', port=443) at 0x7efefc9bce30>, 'Connection to www.schwetzinger-swr-festspiele.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Theater Baden-Baden",
@@ -16942,7 +16935,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.crimmitschau.de', port=443) at 0x7e904821f830>, 'Connection to www.crimmitschau.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.crimmitschau.de', port=443) at 0x7eff54933a40>, 'Connection to www.crimmitschau.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Anhaltisches Theater Dessau",
@@ -17345,7 +17338,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.stadthalle-friedberg.de', port=443) at 0x7e9028b3f920>, 'Connection to www.stadthalle-friedberg.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.stadthalle-friedberg.de', port=443) at 0x7eff0c532ed0>, 'Connection to www.stadthalle-friedberg.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Graf-Zeppelin-Haus",
@@ -17471,7 +17464,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.glauchau.de', port=443) at 0x7e908411aea0>, 'Connection to www.glauchau.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.glauchau.de', port=443) at 0x7eff0ceceab0>, 'Connection to www.glauchau.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Odeon-Theater",
@@ -17492,7 +17485,7 @@
    "shared_city_portal": false,
    "js_rendered": false,
    "status": "homepage_unreachable",
-   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.odeon-theater.de', port=443) at 0x7e90686842f0>, 'Connection to www.odeon-theater.de timed out. (connect timeout=10)'))"
+   "note": "ConnectTimeout: ConnectTimeoutError(<HTTPSConnection(host='www.odeon-theater.de', port=443) at 0x7eff4c51d700>, 'Connection to www.odeon-theater.de timed out. (connect timeout=10)'))"
   },
   {
    "name": "Ekhof-Theater Gotha",
@@ -18940,9 +18933,9 @@
    ],
    "in_top100": false,
    "id": "uckermaerkische-buehnen-schwedt-schwedt-oder",
-   "homepage_final": "https://www.theater-schwedt.de/",
+   "homepage_final": "https://theater-schwedt.de/",
    "homepage_verified": true,
-   "jobs_url": "https://www.theater-schwedt.de/ubs/page/186/",
+   "jobs_url": "https://theater-schwedt.de/ubs/page/186/",
    "ats_url": null,
    "jobs_found_via": "homepage link ('Stellenangebote')",
    "shared_city_portal": false,
